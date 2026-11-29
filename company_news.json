@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28",
+ "updated_at": "2026-11-29",
  "companies": [
   {
    "name": "紫金矿业",
@@ -18,6 +18,13 @@
    "rank": 1,
    "items": [
     {
+     "t": "说图08 | 翠拥博尔城",
+     "d": "2026-11-27",
+     "u": "https://www.zjky.cn/news/news-detail-123045.htm",
+     "s": "2018年来，塞紫铜按“边生产边修复”推进治理，植绿复垦与清污治河同步，累计复垦绿化448公顷，种植苗木140.3万株。从Robule“红湖”治理，到VK尾矿库干滩覆土植绿，再到博尔老排土场生态恢复，博尔市的“翠绿”，随时间一点一点生长起来。",
+     "k": "news"
+    },
+    {
      "t": "院士谈“新”丨唐菊兴：紫金物探助力全国新一轮找矿突破",
      "d": "2026-11-25",
      "u": "https://www.zjky.cn/news/news-detail-123044.htm",
@@ -35,13 +42,6 @@
      "t": "院士谈“新”丨沈政昌：紫金走出了一条依靠科技进步推动高质量发展之路",
      "d": "2026-11-19",
      "u": "https://www.zjky.cn/news/news-detail-123039.htm",
-     "s": "",
-     "k": "news"
-    },
-    {
-     "t": "紫金携手建发开启秋日青年交友之旅",
-     "d": "2026-11-15",
-     "u": "https://www.zjky.cn/news/news-detail-123037.htm",
      "s": "",
      "k": "news"
     },
@@ -498,7 +498,7 @@
    "origin": "official",
    "home": "https://www.chalco.com.cn/",
    "news_url": "https://www.chalco.com.cn/",
-   "method": "chrome",
+   "method": "html",
    "unreach": "spa",
    "stale": true,
    "rank": 2,
@@ -639,6 +639,13 @@
    "rank": 13,
    "items": [
     {
+     "t": "云铝股份：将制定合理利润分配方案维护投资者利益",
+     "d": "2026-11-27",
+     "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-11-27/doc-inkaefwk5547793.shtml",
+     "s": "您好，首先感谢您对云铝股份的关心、支持和信任。一直以来云铝股份高度重视和维护投资者利益，近年来公司的现金分红稳步提升，未来，公司会综合平衡当期分红和长期持续发展的关系，制定合理的利润分配方案，维护广大投资者的利益。",
+     "k": "news"
+    },
+    {
      "t": "云铝股份：按规定披露定期报告 截至9月末股东数17.77万户",
      "d": "2026-11-25",
      "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-11-25/doc-inizykpy8478326.shtml",
@@ -650,13 +657,6 @@
      "d": "2026-11-25",
      "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-11-25/doc-inizykpy8476191.shtml",
      "s": "投资者提问：董秘您好！请问目前最新股东人数是多少？董秘回答(云铝股份SZ000807)：您好，首先感谢您对云铝股份的关心、支持和信任。关于股东人数，公司按照信息披露相关规定，在定期报告中予以披露，截至2026年9月末最后一个交易日的股东人数...",
-     "k": "news"
-    },
-    {
-     "t": "云铝股份：将制定合理利润分配方案维护投资者利益",
-     "d": "2026-11-20",
-     "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-11-20/doc-inizitcn7299850.shtml",
-     "s": "投资者提问：尊敬的董秘您好，今年公司收益较好，账上现金较多，且负债率远低于行业平均，是否会增加股东回报？董秘回答(云铝股份SZ000807)：您好，首先感谢您对云铝股份的关心、支持和信任。一直以来云铝股份高度重视和维护投资者利益，近年来公司...",
      "k": "news"
     },
     {
@@ -685,27 +685,6 @@
      "d": "2026-10-31",
      "u": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/846802466918/index.phtml",
      "s": "",
-     "k": "news"
-    },
-    {
-     "t": "云铝股份：平陆运河开通对公司物流优化及市场拓展有促进作用",
-     "d": "2026-10-30",
-     "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-10-30/doc-iniwywtu2299841.shtml",
-     "s": "投资者提问：董秘你好！平陆运河的开通是否会有效降低公司的物流成本，并对公司产品出口东盟国家带来益处董秘回答(云铝股份SZ000807)：您好，首先感谢您对云铝股份的关心、支持和信赖。平陆运河的开通，对公司物流成本优化和市场拓展有促进作用。查...",
-     "k": "news"
-    },
-    {
-     "t": "云铝股份(000807)：高盈利持续兑现 充裕现金支撑回报",
-     "d": "2026-10-30",
-     "u": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/846673132876/index.phtml",
-     "s": "",
-     "k": "news"
-    },
-    {
-     "t": "云铝股份(000807.SZ)发布前三季度业绩，归母净利润116.12亿元，同比增长164.01%",
-     "d": "2026-10-30",
-     "u": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-10-30/doc-iniwxzqe2401000.shtml",
-     "s": "云铝股份(000807.SZ)发布2026年第三季度报告，公司前三季度实现营业收入526.16亿元，同比增长19.39%;归属于上市公司股东的净利润116.12亿元，同比增长164.01%;归属于上市公司股东的扣除非经常性损益的净利润115...",
      "k": "news"
     }
    ]
@@ -1136,56 +1115,56 @@
      "t": "赣锋锂业《可持续发展之路》系列纪录短片正式上线",
      "d": "2025-05-26",
      "u": "https://www.ganfenglithium.com/new_detail/id/186.html",
-     "s": "",
+     "s": "如今，Mariana项目已顺利投产，成为推动全球能源可持续发展的重要力量。对于一面是地球赋予的矿产资源，一面是自然赋予的珍稀物种，赣锋如何解算这道生态难题？南美高原的可持续发展承诺如何践行？",
      "k": "news"
     },
     {
      "t": "赣锋锂业正式加入联合国全球契约组织",
      "d": "2025-05-26",
      "u": "https://www.ganfenglithium.com/new_detail/id/184.html",
-     "s": "",
+     "s": "近日，赣锋锂业正式加入联合国全球契约组织（United Nations Global Compact, UNGC），以更坚定的承诺推进企业社会责任与可持续发展，助力联合国可持续发展目标实现。",
      "k": "news"
     },
     {
      "t": "赣锋锂业锂生态产业链一体化产品亮相2025CLNB新能源产业博览会",
      "d": "2025-05-26",
      "u": "https://www.ganfenglithium.com/new_detail/id/183.html",
-     "s": "",
+     "s": "赣锋持续推进固态锂电池的研发、生产和商业化应用，积极布局和开发高能量密度、高功率的动力电芯与电源系统产品，以满足不同领域需求。氧化物路线的高能量密度电源产品已经应用于低空经济领域，原理样件已经通过审核。",
      "k": "news"
     },
     {
      "t": "ESIE2025圆满收官！赣锋全新6.25MWh储能系统成焦点，储能...",
      "d": "2025-05-26",
      "u": "https://www.ganfenglithium.com/new_detail/id/182.html",
-     "s": "",
+     "s": "在展会期间中关村储能产业技术联盟发布的2024年度中国储能企业系列榜单中，赣锋锂电入围2024年度全球市场储能电池出货量排行榜top10。",
      "k": "news"
     },
     {
      "t": "丰城赣锋入选江西省2025年首批“数智工厂”示范企业",
      "d": "2025-05-26",
      "u": "https://www.ganfenglithium.com/new_detail/id/181.html",
-     "s": "",
+     "s": "在数字化领域，丰城赣锋基于集团统一的数据采集平台，通过遍布于各个环节的先进传感器、条码等组件，实时采集工厂各项数据，为工厂运行“把脉”；",
      "k": "news"
     },
     {
      "t": "赣锋锂业一体化布局固态电池，关键原料硫化锂已具备量产能力",
      "d": "2025-05-26",
      "u": "https://www.ganfenglithium.com/new_detail/id/180.html",
-     "s": "",
+     "s": "在负极层面， 赣锋超薄锂带同样具备量产能力，可针对循环性能、加工性能、电化学稳定性等各类需求提供定制化解决方案。赣锋已实现300mm宽度的超宽幅超薄锂带量产，铜锂复合带中锂箔厚度可达到3微米。",
      "k": "news"
     },
     {
      "t": "赣锋锂业推出长续航全地形机器人电池",
      "d": "2025-05-26",
      "u": "https://www.ganfenglithium.com/new_detail/id/179.html",
-     "s": "",
+     "s": "在阿西莫夫写出《机器人系列》的80年后，科幻作品中的机器人时代已在我们面前。四足机器人、人形机器人等新品层出不穷，具身智能产业发展不断提速，2025年《政府工作报告》中也明文指出：“大力发展智能机器人等新一代智能终端以及智能制造装备”。",
      "k": "news"
     },
     {
      "t": "赣锋锂业牵头制定的这项标准入选工信部标准应用推广典型案例",
      "d": "2025-05-26",
      "u": "https://www.ganfenglithium.com/new_detail/id/178.html",
-     "s": "",
+     "s": "近期，国家工信部发布2024年百项团体标准应用推广典型案例名单，由赣锋锂业主持制定的团体标准《锂盐加工行业绿色工厂评价要求》（T/CNIA0159-2022）经过专家层层遴选成功入选。",
      "k": "news"
     }
    ]
@@ -1666,15 +1645,6 @@
      "t_en": "Newmont beats quarterly profit estimates on higher gold prices"
     },
     {
-     "t": "纽蒙特报告2026年第三季度业绩，第三季度调整后净收入创纪录；",
-     "d": "2026-10-22",
-     "u": "https://www.stocktitan.net/news/NEM/newmont-reports-third-quarter-2026-results-with-record-third-quarter-ldp1hb4lilt7.html",
-     "s": "有望实现全年指引；提供红色Chris Block洞穴项目的最新情况| NEM股票新闻",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income; Positioned to Achieve Full-Year Guidance; Provides Update on Red Chris Block Cave Project | NEM Stock News"
-    },
-    {
      "t": "SEC 10-Q（季度报告）",
      "d": "2026-10-22",
      "u": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000043/",
@@ -1700,24 +1670,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Newmont CEO urges discipline in gold industry despite higher prices"
-    },
-    {
-     "t": "纽蒙特宣布2026年第三季度业绩电话会议| NEM股票新闻",
-     "d": "2026-09-24",
-     "u": "https://www.stocktitan.net/news/NEM/newmont-announces-third-quarter-2026-results-conference-4lzn26njfi30.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Newmont Announces Third Quarter 2026 Results Conference Call | NEM Stock News"
-    },
-    {
-     "t": "Newmont任命Peter Beaven为董事会成员| NEM股票新闻",
-     "d": "2026-08-20",
-     "u": "https://www.stocktitan.net/news/NEM/newmont-appoints-peter-beaven-to-board-of-x4qyau1twtcs.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Newmont Appoints Peter Beaven to Board of Directors | NEM Stock News"
     },
     {
      "t": "Newmont在内华达州第三个黄金项目上支持探险家Headwater",
@@ -1756,24 +1708,6 @@
      "t_en": "Newmont tops profit estimates on higher gold prices, sees steady output"
     },
     {
-     "t": "纽蒙特公布强劲的2026年第二季度业绩；仍有望实现全年指引| NEM股票新闻",
-     "d": "2026-07-23",
-     "u": "https://www.stocktitan.net/news/NEM/newmont-reports-robust-second-quarter-2026-results-remains-on-track-q08iit98n9be.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Newmont Reports Robust Second Quarter 2026 Results; Remains on Track to Achieve Full Year Guidance | NEM Stock News"
-    },
-    {
-     "t": "纽蒙特宣布2026年第二季度业绩电话会议| NEM股票新闻",
-     "d": "2026-07-01",
-     "u": "https://www.stocktitan.net/news/NEM/newmont-announces-second-quarter-2026-results-conference-jd2504ptc0xj.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Newmont Announces Second Quarter 2026 Results Conference Call | NEM Stock News"
-    },
-    {
      "t": "纽蒙特的红色克里斯地下扩建项目获得监管绿灯",
      "d": "2026-06-19",
      "u": "https://www.mining.com/newmonts-red-chris-underground-expansion-gets-regulatory-green-light-in-bc/",
@@ -1781,6 +1715,51 @@
      "k": "news",
      "src": "mining",
      "t_en": "Newmont’s Red Chris underground expansion gets regulatory green light"
+    },
+    {
+     "t": "主要Newmont矿Cadia在地震后停止：报告",
+     "d": "2026-06-19",
+     "u": "https://www.mining.com/major-newmont-mine-cadia-halted-after-earthquake-report/",
+     "s": "据美国广播公司报道，当地时间周五凌晨5点45分左右，卡迪亚矿区发生了3.4级地震。随之而来的是3级。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Major Newmont mine Cadia halted after earthquake: report"
+    },
+    {
+     "t": "Newmont支持的Awalé在科特迪瓦的Odienné钻探新的黄金",
+     "d": "2026-05-04",
+     "u": "https://www.mining.com/newmont-backed-awale-drills-new-gold-discovery-at-odienne-in-cote-divoire/",
+     "s": "Fremen的新发现凸显了Odienné的前景，它位于Birimian绿岩带相对未开发的部分……",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Newmont-backed Awalé drills new gold discovery at Odienné in Côte d’Ivoire"
+    },
+    {
+     "t": "纽蒙特第一季度利润因金价上涨而超出预期",
+     "d": "2026-04-23",
+     "u": "https://www.mining.com/web/newmont-q1-profit-beats-on-higher-gold-prices/",
+     "s": "本季度，由于避险需求和降息预期，黄金价格创下历史新高，但在美国-以色列与伊朗的冲突引发……后有所回落。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Newmont Q1 profit beats on higher gold prices"
+    },
+    {
+     "t": "加纳指示纽蒙特、AngloGold、紫金矿业在12月前将采矿业务移交给当地公司",
+     "d": "2026-04-22",
+     "u": "https://www.mining.com/web/ghana-directs-newmont-anglogold-zijin-to-shift-mining-ops-to-local-firms-by-december/",
+     "s": "目前，这三家公司均由自己的员工运营矿山。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Ghana directs Newmont, AngloGold, Zijin to shift mining ops to local firms by December"
+    },
+    {
+     "t": "纽蒙特公司在地震后暂停卡迪亚金矿的运营",
+     "d": "2026-04-15",
+     "u": "https://www.mining.com/newmont-halts-cadia-gold-mine-after-earthquake/",
+     "s": "新南威尔士州的地震活动迫使该矿场停产并进行检查，导致这家黄金巨头的股价在早盘交易中走低。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Newmont halts Cadia gold mine after earthquake"
     }
    ]
   },
@@ -1819,15 +1798,6 @@
      "t_en": "Barrick International CEO meets Mali PM in first visit since standoff"
     },
     {
-     "t": "巴里克建议股东拒绝New York Stock and Bond LLC对普通股发出的低于市价的“迷你要约收购” | B股新闻",
-     "d": "2026-11-20",
-     "u": "https://www.stocktitan.net/news/B/barrick-recommends-shareholders-reject-new-york-stock-and-bond-llc-s-hlejdj4tlvzf.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Barrick Recommends Shareholders Reject New York Stock and Bond LLC’s Below-Market “Mini-Tender” Offer for Common Shares | B Stock News"
-    },
-    {
      "t": "出于对埃博拉疫情的担忧，巴里克黄金公司让刚果部分矿山员工休假",
      "d": "2026-11-17",
      "u": "https://www.mining.com/web/barrick-furloughing-some-congo-mine-personnel-over-ebola-concerns/",
@@ -1835,15 +1805,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Barrick furloughing some Congo mine personnel over Ebola concerns"
-    },
-    {
-     "t": "巴里克宣布根据与Hercules Metals的投资者权利协议行使反摊薄权 | B股新闻",
-     "d": "2026-11-16",
-     "u": "https://www.stocktitan.net/news/B/barrick-announces-exercise-of-anti-dilution-rights-under-investor-nk1bodczpzob.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Barrick Announces Exercise of Anti-Dilution Rights Under Investor Rights Agreement With Hercules Metals | B Stock News"
     },
     {
      "t": "SEC 6-K（外资发行人报告）",
@@ -1882,15 +1843,6 @@
      "t_en": "Barrick’s Marquee gold project faces hazy study timing"
     },
     {
-     "t": "Barrick宣布为拟议的首次公开募股提交美国Barrick和S-1申请| B股新闻",
-     "d": "2026-11-10",
-     "u": "https://www.stocktitan.net/news/B/barrick-announces-american-barrick-and-s-1-filing-for-proposed-7aptt53vwfbg.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Barrick Announces American Barrick and S-1 Filing for Proposed Initial Public Offering | B Stock News"
-    },
-    {
      "t": "Barrick计划于11月提交北美IPO申请",
      "d": "2026-11-09",
      "u": "https://www.mining.com/barrick-targets-november-filing-for-north-american-ipo/",
@@ -1898,33 +1850,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Barrick targets November filing for North American IPO"
-    },
-    {
-     "t": "Barrick公布2026年第三季度业绩| B股新闻",
-     "d": "2026-11-09",
-     "u": "https://www.stocktitan.net/news/B/barrick-reports-third-quarter-2026-0jiyarujpwqk.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Barrick Reports Third Quarter 2026 Results | B Stock News"
-    },
-    {
-     "t": "Barrick宣布第三季度股息| B股新闻",
-     "d": "2026-11-09",
-     "u": "https://www.stocktitan.net/news/B/barrick-declares-q3-kmaqn90pyzfk.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Barrick Declares Q3 Dividend | B Stock News"
-    },
-    {
-     "t": "Barrick将于11月9日公布2026年第三季度业绩| B股新闻",
-     "d": "2026-10-09",
-     "u": "https://www.stocktitan.net/news/B/barrick-to-report-third-quarter-2026-results-on-november-myy5xzslmc4k.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Barrick to Report Third Quarter 2026 Results on November 9 | B Stock News"
     },
     {
      "t": "Barrick在坦桑尼亚获得15年北马拉采矿许可证",
@@ -1943,6 +1868,51 @@
      "k": "news",
      "src": "mining",
      "t_en": "Barrick Mining flags potential delay for North American IPO"
+    },
+    {
+     "t": "巴里克矿业与马里金矿工会达成协议，缓解罢工威胁",
+     "d": "2026-09-27",
+     "u": "https://www.mining.com/web/barrick-mining-reaches-deal-with-unions-at-mali-gold-mine-easing-strike-threat/",
+     "s": "发言人说： “我们确认我们已与LG工会签署了新的集体谈判协议。”",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Barrick Mining reaches deal with unions at Mali gold mine, easing strike threat"
+    },
+    {
+     "t": "Barrick ，道明考恩最佳股票精选中的Equinox",
+     "d": "2026-09-22",
+     "u": "https://www.mining.com/barrick-equinox-among-td-cowens-best-stock-picks/",
+     "s": "与此同时， Equinox在收购加拿大较小的生产商Orla Mining后，有可能“成为投资者的核心控股公司”。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Barrick, Equinox among TD Cowen’s best stock picks"
+    },
+    {
+     "t": "文件显示，多个工会威胁对巴里克的旗舰马里金矿进行罢工",
+     "d": "2026-09-20",
+     "u": "https://www.mining.com/web/multiple-unions-threaten-strikes-at-barricks-flagship-mali-gold-mine-documents-show/",
+     "s": "",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Multiple unions threaten strikes at Barrick’s flagship Mali gold mine, documents show"
+    },
+    {
+     "t": "Agnico Eagle没有加入Barrick IPO的计划",
+     "d": "2026-09-15",
+     "u": "https://www.mining.com/agnico-eagle-has-no-plans-to-join-barricks-ipo/",
+     "s": "Agnico Eagle 是全球三大黄金生产商之一，无意参与Barrick Mining",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Agnico Eagle has no plans to join Barrick’s IPO"
+    },
+    {
+     "t": "据称，巴里克将把北美黄金IPO推迟到2027年",
+     "d": "2026-09-02",
+     "u": "https://www.mining.com/web/barrick-is-said-to-weigh-delaying-north-america-gold-ipo-to-2027/",
+     "s": "",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Barrick is said to weigh delaying North America gold IPO to 2027"
     }
    ]
   },
@@ -1963,24 +1933,6 @@
    "rank": 26,
    "items": [
     {
-     "t": "PT Freeport Indonesia宣布赎回2027年到期的4.763%优先票据 | FCX股票新闻",
-     "d": "2026-11-24",
-     "u": "https://www.stocktitan.net/news/FCX/pt-freeport-indonesia-announces-redemption-of-4-763-senior-notes-due-0bd59rp1azx8.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "PT Freeport Indonesia Announces Redemption of 4.763% Senior Notes Due 2027 | FCX Stock News"
-    },
-    {
-     "t": "PT Freeport Indonesia完成7.5亿美元优先票据的出售|FCX股票新闻",
-     "d": "2026-11-24",
-     "u": "https://www.stocktitan.net/news/FCX/pt-freeport-indonesia-completes-sale-of-u-s-750-0-million-of-senior-a64lhmjt6t1b.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "PT Freeport Indonesia Completes Sale of U.S.$750.0 Million of Senior Notes | FCX Stock News"
-    },
-    {
      "t": "SEC 8-K（重大事项披露）",
      "d": "2026-11-24",
      "u": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000055/",
@@ -1988,24 +1940,6 @@
      "src": "edgar",
      "k": "reg",
      "t_en": ""
-    },
-    {
-     "t": "PT Freeport Indonesia发行7.5亿美元优先票据 | FCX股票新闻",
-     "d": "2026-11-17",
-     "u": "https://www.stocktitan.net/news/FCX/pt-freeport-indonesia-prices-u-s-750-0-million-of-senior-jhb3i31oqea6.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "PT Freeport Indonesia Prices U.S.$750.0 Million of Senior Notes | FCX Stock News"
-    },
-    {
-     "t": "PT Freeport Indonesia宣布发行高级票据 | FCX股票新闻",
-     "d": "2026-11-16",
-     "u": "https://www.stocktitan.net/news/FCX/pt-freeport-indonesia-announces-senior-notes-mo97o65i9t9j.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "PT Freeport Indonesia Announces Senior Notes Offering | FCX Stock News"
     },
     {
      "t": "TDG Gold Corp. 同意以1.1亿加元的价格向Freeport-McMoRan Mineral Properties",
@@ -2017,15 +1951,6 @@
      "t_en": "TDG Gold Corp. agrees to sell 51% interest in Aurora West Property to Freeport-McMoRan Mineral Properties Canada Inc. for C$110 million and to grant certain additional earn-in rights upon funding of C$80 million of expenditures and upon C$40 million cash payment"
     },
     {
-     "t": "强劲的铜价出现在矿工的季度业绩中，同时还有新的产能计划| FCX股票新闻",
-     "d": "2026-11-10",
-     "u": "https://www.stocktitan.net/news/FCX/strong-copper-prices-show-up-in-miners-quarterly-results-alongside-egezopm1abf9.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Strong Copper Prices Show Up in Miners' Quarterly Results Alongside New Capacity Plans | FCX Stock News"
-    },
-    {
      "t": "SEC 10-Q（季度报告）",
      "d": "2026-11-06",
      "u": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/",
@@ -2033,15 +1958,6 @@
      "src": "edgar",
      "k": "reg",
      "t_en": ""
-    },
-    {
-     "t": "Freeport宣布计划提高美国铜和钼产量| FCX股票新闻",
-     "d": "2026-11-04",
-     "u": "https://www.stocktitan.net/news/FCX/freeport-announces-plans-to-boost-u-s-copper-molybdenum-u9wh3s7sqygu.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Freeport Announces Plans to Boost U.S. Copper & Molybdenum Production | FCX Stock News"
     },
     {
      "t": "图：格拉斯伯格斜坡加速延迟上的Freeport-McMoRan库存陨石坑",
@@ -2096,6 +2012,33 @@
      "k": "news",
      "src": "mining",
      "t_en": "Freeport-McMoRan still waiting for US copper tariff details, CEO says"
+    },
+    {
+     "t": "Freeport-McMoRan首席执行官在美国加征关税之际标志着对全球经济增长的担忧",
+     "d": "2025-04-07",
+     "u": "https://www.mining.com/web/freeport-mcmoran-ceo-flags-concern-over-global-growth-amid-us-tariffs/",
+     "s": "铜生产商Freeport-McMoRan的首席执行官周一表示，她担心全球经济的健康状况以及经济衰退的可能性。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Freeport-McMoRan CEO flags concern over global growth amid US tariffs"
+    },
+    {
+     "t": "Freeport-McMoRan下调第一季度黄金销售预期",
+     "d": "2025-03-31",
+     "u": "https://www.mining.com/web/freeport-mcmoran-lowers-first-quarter-gold-sales-forecast/",
+     "s": "周一，矿业公司Freeport-McMoRan下调了第一季度黄金销售的预期，此前由于印度尼西亚的装运时间问题导致……",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Freeport-McMoRan lowers first-quarter gold sales forecast"
+    },
+    {
+     "t": "由于铜价上涨，Freeport-McMoRan的利润超过预期",
+     "d": "2025-01-23",
+     "u": "https://www.mining.com/web/freeport-mcmoran-beats-q4-profit-estimates-helped-by-higher-copper-prices/",
+     "s": "本季度，受中国加大刺激力度的迹象提振，铜价上涨。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Freeport-McMoRan’s profit beats estimates due to rising copper prices"
     }
    ]
   },
@@ -2251,15 +2194,6 @@
    "rank": 30,
    "items": [
     {
-     "t": "强劲的铜价出现在矿工的季度业绩中，同时还有新的产能计划| TECK股票新闻",
-     "d": "2026-11-10",
-     "u": "https://www.stocktitan.net/news/TECK/strong-copper-prices-show-up-in-miners-quarterly-results-alongside-egezopm1abf9.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Strong Copper Prices Show Up in Miners' Quarterly Results Alongside New Capacity Plans | TECK Stock News"
-    },
-    {
      "t": "SEC 6-K（外资发行人报告）",
      "d": "2026-11-05",
      "u": "https://www.sec.gov/Archives/edgar/data/886986/000095014226002959/",
@@ -2276,15 +2210,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Teck Resources tops profit estimates on stronger copper production and prices"
-    },
-    {
-     "t": "随着军事技术繁荣将市场推向40亿美元，锑需求激增| TECK股票新闻",
-     "d": "2026-03-09",
-     "u": "https://www.stocktitan.net/news/TECK/antimony-demand-surges-as-military-tech-boom-pushes-market-toward-4-kcr4egy67us2.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Antimony Demand Surges as Military Tech Boom Pushes Market Toward $4 Billion | TECK Stock News"
     },
     {
      "t": "由于铜价上涨， Teck Resources的季度利润高于季度利润，产量",
@@ -2341,33 +2266,6 @@
      "t_en": ""
     },
     {
-     "t": "AGNICO EAGLE报告2026年第三季度业绩-稳健的运营业绩推动了强劲的自由现金流生成；",
-     "d": "2026-10-28",
-     "u": "https://www.stocktitan.net/news/AEM/agnico-eagle-reports-third-quarter-2026-results-strong-free-cash-hew7o0uvs8fv.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "AGNICO EAGLE REPORTS THIRD QUARTER 2026 RESULTS - STRONG FREE CASH FLOW GENERATION DRIVEN BY SOLID OPERATIONAL PERFORMANCE; ON TRACK TO ACHIEVE 2026 PRODUCTION AND COST GUIDANCE | AEM Stock News"
-    },
-    {
-     "t": "AGNICO EAGLE提供2026年第三季度业绩发布通知和电话会议| AEM股票新闻",
-     "d": "2026-09-28",
-     "u": "https://www.stocktitan.net/news/AEM/agnico-eagle-provides-notice-of-release-of-third-quarter-2026-ilsfs6lqllhj.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "AGNICO EAGLE PROVIDES NOTICE OF RELEASE OF THIRD QUARTER 2026 RESULTS AND CONFERENCE CALL | AEM Stock News"
-    },
-    {
-     "t": "Scout Discoveries宣布Agnico Eagle进行14.9%的战略投资，并在爱达荷州达成盈利协议；",
-     "d": "2026-09-18",
-     "u": "https://www.stocktitan.net/news/AEM/scout-discoveries-announces-14-9-strategic-investment-by-agnico-nrbu6avw4pxv.html",
-     "s": "Electrum在2500万美元私募中的持股比例增至30% | AEM股票新闻",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Scout Discoveries Announces 14.9% Strategic Investment by Agnico Eagle and an Earn-In Agreement in Idaho; Electrum Increases to 30% Ownership in Combined US$25 Million Private Placement | AEM Stock News"
-    },
-    {
      "t": "Agnico Eagle没有加入Barrick IPO的计划",
      "d": "2026-09-15",
      "u": "https://www.mining.com/agnico-eagle-has-no-plans-to-join-barricks-ipo/",
@@ -2375,33 +2273,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Agnico Eagle has no plans to join Barrick’s IPO"
-    },
-    {
-     "t": "AGNICO EAGLE宣布处置DELTA和Helm BAY项目以及对VIZSLA铜的投资| AEM股票新闻",
-     "d": "2026-09-08",
-     "u": "https://www.stocktitan.net/news/AEM/agnico-eagle-announces-disposition-of-delta-and-helm-bay-projects-knsbvfl6yiff.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "AGNICO EAGLE ANNOUNCES DISPOSITION OF DELTA AND HELM BAY PROJECTS AND INVESTMENT IN VIZSLA COPPER | AEM Stock News"
-    },
-    {
-     "t": "AVENIR MINERALS LIMITED对加拿大NICKEL COMPANY INC.的额外投资| AEM股票新闻",
-     "d": "2026-08-28",
-     "u": "https://www.stocktitan.net/news/AEM/additional-investment-in-canada-nickel-company-inc-by-avenir-caaqihf97lve.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "ADDITIONAL INVESTMENT IN CANADA NICKEL COMPANY INC. BY AVENIR MINERALS LIMITED | AEM Stock News"
-    },
-    {
-     "t": "AGNICO EAGLE宣布投资RADISSON Mining RESOURCES Inc. | AEM股票新闻",
-     "d": "2026-08-24",
-     "u": "https://www.stocktitan.net/news/AEM/agnico-eagle-announces-investment-in-radisson-mining-resources-308fu3uov5ut.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "AGNICO EAGLE ANNOUNCES INVESTMENT IN RADISSON MINING RESOURCES INC. | AEM Stock News"
     },
     {
      "t": "Agnico Eagle保持2026年的目标，尽管亏损37万盎司",
@@ -2456,6 +2327,60 @@
      "k": "news",
      "src": "mining",
      "t_en": "Agnico Eagle launches $130M Avenir unit for critical minerals"
+    },
+    {
+     "t": "摩根大通和Agnico Eagle向Perpetua Resources注资2.55亿美元",
+     "d": "2025-10-27",
+     "u": "https://www.mining.com/jpmorgan-agnico-eagle-pour-255m-into-perpetua/",
+     "s": "美国进出口银行也在考虑为该项目提供贷款，该项目预计每年将产出45万盎司黄金，并满足美国超过35%的……",
+     "k": "news",
+     "src": "mining",
+     "t_en": "JPMorgan, Agnico Eagle pour $255M into Perpetua Resources"
+    },
+    {
+     "t": "LaRonde：铸就Agnico Eagle的深层矿山",
+     "d": "2025-08-13",
+     "u": "https://www.mining.com/laronde-the-deep-mine-that-built-agnico-eagle/",
+     "s": "LaRonde mine in Quebec transformed Agnico Eagle from a small gold producer into a global mining leader through risk and innovation.",
+     "k": "news",
+     "src": "mining",
+     "t_en": "LaRonde: The deep mine that built Agnico Eagle"
+    },
+    {
+     "t": "视频：Agnico Eagle首席执行官承诺返还未动用现金，不追逐疲软的交易",
+     "d": "2025-07-19",
+     "u": "https://www.mining.com/video-agnico-eagle-ceo-vows-to-return-unused-cash-not-chase-weak-deals/",
+     "s": "Agnico报告称，2025年第一季度净利润创纪录地达到8.15亿美元，自由现金流接近6亿美元。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Video: Agnico Eagle CEO vows to return unused cash, not chase weak deals"
+    },
+    {
+     "t": "Agnico Eagle首席执行官认为只有一种理由值得买入黄金股",
+     "d": "2025-06-23",
+     "u": "https://www.mining.com/web/agnico-eagle-ceo-sees-only-one-reason-to-buy-a-gold-stock/",
+     "s": "Agnico是去年少数几只跑赢金条的大盘黄金矿业股之一。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Agnico Eagle CEO sees only one reason to buy a gold stock"
+    },
+    {
+     "t": "Agnico Eagle成为最有价值的黄金股，助力保尔森",
+     "d": "2025-05-27",
+     "u": "https://www.mining.com/web/agnico-eagles-ascent-to-most-valuable-gold-stock-lifts-paulson/",
+     "s": "当Paulson & Co.入股Agnico Eagle时，该公司的市值约为79亿美元。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Agnico Eagle’s ascent to most valuable gold stock lifts Paulson"
+    },
+    {
+     "t": "Agnico Eagle向Fury Gold Mines注资300万美元",
+     "d": "2025-05-27",
+     "u": "https://www.mining.com/agnico-eagle-backs-fury-gold-mines-with-3m-investment/",
+     "s": "大部分投资将用于Fury在努纳武特基蒂克梅特地区的Committee Bay项目勘探。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Agnico Eagle backs Fury Gold Mines with $3M investment"
     }
    ]
   },
@@ -2472,14 +2397,14 @@
    "news_url": "https://www.albemarle.com/news",
    "method": "html",
    "unreach": "",
-   "stale": false,
+   "stale": true,
    "rank": 31,
    "items": [
     {
      "t": "新闻稿2026年11月4日Albemarle公布2026年第三季度业绩北卡罗来纳州夏洛特2026年11月4日",
      "d": "2026-11-04",
      "u": "https://www.albemarle.com/global/en/news/albemarle-reports-third-quarter-2026-results",
-     "s": "归属于Albemarle的净收入为$ 2.97亿，同比增长$ 4.57亿。",
+     "s": "归属于Albemarle的净收入为2.97亿美元，同比增长4.57亿美元。",
      "k": "news",
      "t_en": "Press Releases November 04, 2026 Albemarle Reports Third Quarter 2026 Results CHARLOTTE, N.C., Nov. 4, 2026 /PRNewswire/ -- Albemarle Corpor"
     },
@@ -2562,20 +2487,6 @@
      "d": "2026-11-26",
      "u": "http://www.sinomine.cn/xwdti/440.html",
      "s": "入库“育苗”企业，意味着公司将获得来自合作区服务、资金、场景等多维度支持。服务方面，企业将纳入“一个服务工作专班+一名育苗经理+多方资源嵌入”的陪伴式服务体系，享受一对一全流程对接、政策精准辅导与诉求快速响应服务；",
-     "k": "news"
-    },
-    {
-     "t": "中矿锂业14.8MWp分布式光伏项目开工，绿电降本再落一子",
-     "d": "2026-11-19",
-     "u": "http://www.sinomine.cn/xwdti/439.html",
-     "s": "本次开工的14.8MWp项目由中矿锂业统筹推进，选址于新余市高新区生产基地厂区屋顶及附属场地。项目设计装机容量14.8MWp，建成后预计年发电量将满足生产基地大部分用电需求，采用“自发自用、余电上网”模式消纳，优先保障锂盐生产环节用电。",
-     "k": "news"
-    },
-    {
-     "t": "中矿资源集团副总裁王治伟在赞比亚开展系列拜访",
-     "d": "2026-11-12",
-     "u": "http://www.sinomine.cn/xwdti/438.html",
-     "s": "会谈中，王治伟对各位部长履新表示祝贺，对赞比亚各政府部门长期以来给予卡通巴项目的大力支持表示感谢，并详细介绍项目整体建设推进情况。",
      "k": "news"
     }
    ]
@@ -3539,7 +3450,7 @@
    "news_url": "https://www.first-quantum.com/rss",
    "method": "rss",
    "unreach": "",
-   "stale": false,
+   "stale": true,
    "rank": 99,
    "items": [
     {
@@ -3562,7 +3473,7 @@
      "t": "第一批Quantum Minerals公布2026年第三季度业绩",
      "d": "2026-10-28",
      "u": "https://www.first-quantum.com/news/first-quantum-minerals-reports-third-quarter-2026-results/",
-     "s": "安大略省多伦多（ 2026年10月28日） – First Quantum Minerals Ltd.",
+     "s": "安大略省多伦多（2026年10月28日）– First Quantum Minerals Ltd.",
      "k": "news",
      "t_en": "First Quantum Minerals Reports Third Quarter 2026 Results"
     },
@@ -3578,7 +3489,7 @@
      "t": "First Quantum公布2026年第三季度业绩",
      "d": "2026-09-29",
      "u": "https://www.first-quantum.com/news/first-quantum-provides-notice-of-third-quarter-2026-results/",
-     "s": "安大略省多伦多（ 2026年9月29日） - First Quantum Minerals Ltd.",
+     "s": "安大略省多伦多（ 2026年年9月月29日日） - First Quantum Minerals Ltd.",
      "k": "news",
      "t_en": "First Quantum Provides Notice of Third Quarter 2026 Results"
     },
@@ -3594,7 +3505,7 @@
      "t": "First Quantum发布2026年第二季度业绩公告",
      "d": "2026-06-30",
      "u": "https://www.first-quantum.com/news/first-quantum-provides-notice-of-second-quarter-2026-results/",
-     "s": "安大略省多伦多（ 2026年6月30日） - First Quantum Minerals Ltd.",
+     "s": "安大略省多伦多（ 2026年年6月月30日日） - First Quantum Minerals Ltd.",
      "k": "news",
      "t_en": "First Quantum Provides Notice of Second Quarter 2026 Results"
     },
@@ -3614,6 +3525,6 @@
   "hk": 2,
   "foreign": 13,
   "total": 43,
-  "items": 364
+  "items": 353
  }
 }
