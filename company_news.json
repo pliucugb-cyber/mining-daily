@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30",
+ "updated_at": "2026-12-01",
  "companies": [
   {
    "name": "紫金矿业",
@@ -498,7 +498,7 @@
    "origin": "official",
    "home": "https://www.chalco.com.cn/",
    "news_url": "https://www.chalco.com.cn/",
-   "method": "html",
+   "method": "chrome",
    "unreach": "spa",
    "stale": true,
    "rank": 2,
@@ -1542,28 +1542,28 @@
      "t": "喜报！云锡首位大国工匠人才获得认定！",
      "d": "2026-11-16",
      "u": "https://www.ytc.cn/info/1024/16368.htm",
-     "s": "",
+     "s": "近日，中华全国总工会新认定一批大国工匠人才，云锡大屯锡矿三坑掘进工马三处被认定为2026年大国工匠人才，成为云锡首位大国工匠人才，实现了百年云锡在“大国工匠”领域零的突破。",
      "k": "news"
     },
     {
      "t": "云南锡业集团（控股）有限责任公司总部办公地址变更告知",
      "d": "2026-11-16",
      "u": "https://www.ytc.cn/info/1024/16370.htm",
-     "s": "",
+     "s": "感谢各有关单位一直以来对云南锡业集团（控股）有限责任公司的关注与支持，欢迎莅临指导。因迁址带来的不便，敬请见谅。",
      "k": "news"
     },
     {
      "t": "云锡锡业分公司入选国家“卓越级智能工厂”",
      "d": "2026-11-16",
      "u": "https://www.ytc.cn/info/1024/16371.htm",
-     "s": "",
+     "s": "云锡锡业分公司以数智工厂支撑、生产变革提质、安全绿色筑基，构建了可复制、可推广的现代化智能生产体系。在数据指标上，单位产品综合能耗保持行业领先水平；在数智化转型上，实现运营成本有效下降、管理效率持续提升、人力结构持续优化、仓储智能化水平显著提高、关键工序数控化水平大幅提升；",
      "k": "news"
     },
     {
      "t": "网络大V走进化合锡世界：沉浸式解码“锡化工新材料”百变密码",
      "d": "2026-11-16",
      "u": "https://www.ytc.cn/info/1024/16369.htm",
-     "s": "",
+     "s": "在技术沙龙环节，众人共同观看了《云心向党、锡营华章——云南锡业新材料产业园（华东）38900吨/年锡基新材料建设项目纪实》专题片。镜头里，这个立足“3815”战略打造的重点项目已轮廓清晰：一期设计产能3.89万吨、总投资5.",
      "k": "news"
     },
     {
@@ -2528,7 +2528,7 @@
    "origin": "rss",
    "home": "https://www.first-quantum.com/rss",
    "news_url": "https://www.first-quantum.com/rss",
-   "method": "html",
+   "method": "rss",
    "unreach": "",
    "stale": true,
    "rank": 99,
@@ -2585,7 +2585,7 @@
      "t": "First Quantum发布2026年第二季度业绩公告",
      "d": "2026-06-30",
      "u": "https://www.first-quantum.com/news/first-quantum-provides-notice-of-second-quarter-2026-results/",
-     "s": "安大略省多伦多（ 2026年年年6月月月30日日日） - First Quantum Minerals Ltd.",
+     "s": "安大略省多伦多（ 2026年年年年6月月月月30日日日日） - First Quantum Minerals Ltd.",
      "k": "news",
      "t_en": "First Quantum Provides Notice of Second Quarter 2026 Results"
     },
