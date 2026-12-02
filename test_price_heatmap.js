@@ -400,15 +400,32 @@ if (!JSDOM) {
         if (!top || pct < top.pct) top = { slug, pct, name: s.name };
       });
       ok(!!top, '能算出周榜跌幅第一的品种');
+      // 2026-12-02：全线上涨周跌幅榜为空，原断言「跌幅第一必上榜」必然误报
+      // → 此时改抽样涨幅榜第一（同款算法），断言强度不变。
+      const _allUp = !!top && top.pct >= 0;
+      if (_allUp) {
+        let gain = null;
+        Object.keys(H.series).forEach(slug => {
+          const s = H.series[slug];
+          const p = (s && s.points) || [];
+          if (p.length < 5) return;
+          const u = p.slice(-5);
+          const pct = (u[4][1] - u[0][1]) / u[0][1] * 100;
+          if (!gain || pct > gain.pct) gain = { slug, pct, name: s.name };
+        });
+        if (gain) top = gain;
+      }
       if (top) {
         const row = rbox.querySelector('.rk-row[data-slug="' + top.slug + '"]');
-        ok(!!row, '周榜跌幅第一（' + top.name + '）必然出现在榜上', 'slug=' + top.slug);
+        ok(!!row, (_allUp ? '周榜涨幅第一（' : '周榜跌幅第一（') + top.name + '）必然出现在榜上',
+          'slug=' + top.slug + (_allUp ? '（全线上涨周，改抽样涨榜）' : ''));
         if (row) {
           const got = parseFloat((row.querySelector('.rk-pct').textContent || '').replace(/[+%]/g, ''));
           ok(Math.abs(got - top.pct) < 0.02,
             '该品种涨跌幅与 PRICE_HISTORY 原始数据一致（界面 ' + got + ' vs 计算 ' + top.pct.toFixed(2) + '）');
-          const idx = rbox.querySelector('.rk-dn .rk-row').getAttribute('data-slug');
-          ok(idx === top.slug, '跌幅榜第一行就是跌幅最大者（排序正确）', idx + ' vs ' + top.slug);
+          const _firstRow = rbox.querySelector(_allUp ? '.rk-up .rk-row' : '.rk-dn .rk-row');
+          const idx = _firstRow && _firstRow.getAttribute('data-slug');
+          ok(idx === top.slug, (_allUp ? '涨幅榜' : '跌幅榜') + '第一行就是排第一者（排序正确）', idx + ' vs ' + top.slug);
         }
       }
     }
