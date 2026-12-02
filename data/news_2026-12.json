@@ -1,8 +1,156 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-01T11:17:28+08:00",
-  "count": 12,
+  "updated_at": "2026-12-02T21:42:24+08:00",
+  "count": 32,
   "news": [
+    {
+      "id": "be6cb061b002",
+      "title": "奋进矿业塞内加尔金矿新增200万盎司黄金资源",
+      "url": "https://www.mining.com/endeavour-hits-gold-jackpot-at-senegals-biggest-mine",
+      "source": "MINING.COM",
+      "orig_date": "12-02",
+      "orig_date_full": "2026-12-02",
+      "report_date": "2026-12-02",
+      "category": "技术与勘查",
+      "is_new": true,
+      "summary": "奋进矿业（Endeavour Mining）在塞内加尔萨博达拉—马萨瓦（Sabodala-Massawa）金矿获得 200 万盎司黄金资源发现，资源量提升 39%，有望提高产量并延长这座塞内加尔最大金矿的矿山寿命。（原题：Endeavour hits gold jackpot at Senegal’s biggest mine）",
+      "embed": "ok",
+      "tags": [
+        "金",
+        "市场"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "国际矿业动态",
+      "region": "国际"
+    },
+    {
+      "id": "545211855819",
+      "title": "GAM注资1000万澳元入股恩康特，锁定西澳艾雷隆铌矿10%产量",
+      "url": "https://geoglobal.mnr.gov.cn/zx/kcykf/kfjs/202612/t20261202_10382338.htm",
+      "source": "全球矿产资源信息系统",
+      "orig_date": "12-02",
+      "orig_date_full": "2026-12-02",
+      "report_date": "2026-12-02",
+      "category": "并购与投资",
+      "is_new": true,
+      "summary": "美国环球现代金属公司（GAM）同意以每股 20.5 澳分、合计 1000 万澳元认购恩康特资源公司约 4900 万股，持股 8%，同时获得艾雷隆铌矿全部产量 10% 的购买权并成为下游加工伙伴。该矿已圈定铌资源量 1.2 亿吨、品位 0.77%，其中高品位矿 2600 万吨、品位 1.7%；选冶试验回收率 51%—53%，精矿品位可达 57%。",
+      "embed": "ok",
+      "tags": [
+        "铌",
+        "市场",
+        "国际"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "找矿成果与勘查技术",
+      "region": "国际"
+    },
+    {
+      "id": "4ffd653b6fab",
+      "title": "AI相关股票走强 沪锡继续反弹（12月2日SHFE收盘）",
+      "url": "https://news.smm.cn/news/CUHB6WRAILT3VKNTISPC6OECN545QMQUMGDPWRQ",
+      "source": "上海有色网",
+      "orig_date": "12-02",
+      "orig_date_full": "2026-12-02",
+      "report_date": "2026-12-02",
+      "category": "市场与价格",
+      "is_new": true,
+      "summary": "12 月 2 日沪锡主力合约收于 324,010 元/吨，领涨国内金属市场。隔夜英伟达带动 AI 相关股票与费城半导体指数大涨（费半涨 4.71%），算力金属锡情绪回暖；锡矿加工费持稳，缅甸、印尼供应端仍有扰动，社会库存处低位，短期走势更依赖宏观与科技板块。",
+      "embed": "ok",
+      "tags": [
+        "锡",
+        "市场",
+        "国际"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "市场与价格",
+      "region": "国内"
+    },
+    {
+      "id": "3cb6281a20c6",
+      "title": "现金紧张 北方石墨魁北克矿维持停产",
+      "url": "https://www.mining.com/cash-crunch-keeps-northern-graphites-quebec-mine-idle",
+      "source": "MINING.COM",
+      "orig_date": "12-02",
+      "orig_date_full": "2026-12-02",
+      "report_date": "2026-12-02",
+      "category": "项目与产能",
+      "is_new": true,
+      "summary": "北方石墨公司（Northern Graphite）因资金紧张，其魁北克石墨矿继续停产，公司正与加拿大联邦及魁北克省政府磋商重启所需的支持。（原题：Cash crunch keeps Northern Graphite’s Quebec mine idle）",
+      "embed": "ok",
+      "tags": [
+        "金"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "国际矿业动态",
+      "region": "国际"
+    },
+    {
+      "id": "244a44213678",
+      "title": "伦铜库存升至35.2万吨，创五个半月新高",
+      "url": "https://news.smm.cn/news/7J3AOXFKM5S35O55MGMSV2CDU6BEQF2UQ7CDBHQ",
+      "source": "上海有色网",
+      "orig_date": "12-02",
+      "orig_date_full": "2026-12-02",
+      "report_date": "2026-12-02",
+      "category": "市场与价格",
+      "is_new": true,
+      "summary": "伦敦金属交易所铜库存最新为 352,275 吨，创五个半月新高，10 月底以来明显回升、11 月累计增加 26.3%，其中超七成存放于美国仓库。同期 COMEX 铜库存增至 809,982 短吨、刷新历史新高；上期所铜库存周增 15.01% 至 35,477 吨，仍处近三年相对低位。",
+      "embed": "ok",
+      "tags": [
+        "铜",
+        "市场"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "市场与价格",
+      "region": "国际"
+    },
+    {
+      "id": "22ede99fabb3",
+      "title": "西澳FOB氧化铝价升至402美元/吨，高出国内指数735元",
+      "url": "https://news.metal.com/newscontent/COSEX5BFV3BXBYAXRGBK7VLAULTIM5KVGJ7JHUQ-western-australia-fob-alumina-price-reaches-usd-402-ton-surpassing-do",
+      "source": "SMM 国际站",
+      "orig_date": "12-02",
+      "orig_date_full": "2026-12-02",
+      "report_date": "2026-12-02",
+      "category": "市场与价格",
+      "is_new": true,
+      "summary": "截至 12 月 2 日，西澳 FOB 氧化铝价格为 402 美元/吨，海运费 33.95 美元/吨。按美元兑人民币 6.68 折算，运至国内主要港口的外部售价约 3,373.09 元/吨，较国内氧化铝指数高 735.08 元/吨。（原题：Western Australia FOB Alumina Price Reaches USD 402/ton, Surpassing Domestic Index by 735.08 yuan/ton）",
+      "embed": "ok",
+      "tags": [
+        "铝",
+        "市场",
+        "国际"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "市场与价格",
+      "region": "国际"
+    },
+    {
+      "id": "1e851639a97e",
+      "title": "班岩资源育空金矿项目估值23亿美元",
+      "url": "https://www.mining.com/banyan-puts-2-3-billion-value-on-yukon-gold-project",
+      "source": "MINING.COM",
+      "orig_date": "12-02",
+      "orig_date_full": "2026-12-02",
+      "report_date": "2026-12-02",
+      "category": "技术与勘查",
+      "is_new": true,
+      "summary": "班岩资源（Banyan）对其育空地区金矿项目给出 23 亿美元估值，并计划于 2027 年启动育空环境与社会经济评估委员会（YESAB）审查程序。（原题：Banyan puts $2.3 billion value on Yukon gold project）",
+      "embed": "ok",
+      "tags": [
+        "金"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "并购与投资",
+      "region": "国际"
+    },
     {
       "id": "e682742be247",
       "title": "中稀有色拟挂牌转让森阳科技16.88%股权",
@@ -10,9 +158,9 @@
       "source": "巨潮资讯网",
       "orig_date": "12-01",
       "orig_date_full": "2026-12-01",
-      "report_date": "2026-12-01",
+      "report_date": "2026-12-02",
       "category": "并购与投资",
-      "is_new": true,
+      "is_new": false,
       "summary": "中稀有色（600259）拟在广东联合产权交易中心以公开挂牌方式转让所持江西森阳科技 16.88% 股权，挂牌价格不低于 6,152.78 万元，对应评估值以 2026 年 3 月 31 日为基准、森阳公司股东全部权益评估值 36,450.14 万元。转让完成后公司不再持有森阳公司股权，本次交易不构成重大资产重组。",
       "embed": "ok",
       "tags": [
@@ -20,9 +168,9 @@
         "市场"
       ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "orig_category": "并购与投资",
-      "region": "国内"
+      "last_seen": "2026-12-02",
+      "region": "国内",
+      "orig_category": "并购与投资"
     },
     {
       "id": "dc2bc2b910f8",
@@ -31,9 +179,9 @@
       "source": "长江有色网",
       "orig_date": "12-01",
       "orig_date_full": "2026-12-01",
-      "report_date": "2026-12-01",
+      "report_date": "2026-12-02",
       "category": "项目与产能",
-      "is_new": true,
+      "is_new": false,
       "summary": "印尼寒锐首船高冰镍自中苏拉威西省华宝工业园万吨码头顺利启运，这是其年产 2 万吨镍金属量高冰镍项目产出的首批外销产品，标志该项目正式进入供货阶段。",
       "embed": "ok",
       "tags": [
@@ -42,9 +190,9 @@
         "国际"
       ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "orig_category": "行业动态",
-      "region": "国际"
+      "last_seen": "2026-12-02",
+      "region": "国际",
+      "orig_category": "行业动态"
     },
     {
       "id": "c463cc50dfc4",
@@ -53,18 +201,80 @@
       "source": "长江有色网",
       "orig_date": "12-01",
       "orig_date_full": "2026-12-01",
-      "report_date": "2026-12-01",
+      "report_date": "2026-12-02",
       "category": "市场与价格",
-      "is_new": true,
+      "is_new": false,
       "summary": "摩根大通发布 2027/2028 年金属市场展望报告，判断实物白银市场将终结连续五年的供应短缺格局，2026 年转为约 3,000 万盎司的供应过剩，过剩规模还将在 2027 年进一步扩大至 5,400 万盎司。",
       "embed": "ok",
       "tags": [
         "银"
       ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "orig_category": "市场与价格",
-      "region": "国际"
+      "last_seen": "2026-12-02",
+      "region": "国际",
+      "orig_category": "市场与价格"
+    },
+    {
+      "id": "c3276e010a84",
+      "title": "五矿二十三冶承建国城锂业20万吨/年锂盐项目一期投产",
+      "url": "https://www.cnmn.com.cn/ShowNews1.aspx?id=475718",
+      "source": "中国有色金属报",
+      "orig_date": "12-01",
+      "orig_date_full": "2026-12-01",
+      "report_date": "2026-12-02",
+      "category": "项目与产能",
+      "is_new": true,
+      "summary": "五矿二十三冶承建的国城锂业 20 万吨/年锂盐项目一期在四川绵竹投产，一期年产碳酸锂 6 万吨，产能体量居国内锂盐项目之首。项目钢结构总重 1.2 万吨、厂房最大跨度 42 米，累计形成 15 项技术成果、5 项省部级工法。",
+      "embed": "ok",
+      "tags": [
+        "锂",
+        "技术"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "行业动态",
+      "region": "国内"
+    },
+    {
+      "id": "be3df6028dcb",
+      "title": "五矿二十三冶张家洞金矿深部探矿竖井工程开工",
+      "url": "https://www.cnmn.com.cn/ShowNews1.aspx?id=475708",
+      "source": "中国有色金属报",
+      "orig_date": "12-01",
+      "orig_date_full": "2026-12-01",
+      "report_date": "2026-12-02",
+      "category": "项目与产能",
+      "is_new": true,
+      "summary": "五矿二十三冶承建的张家洞金矿深部探矿竖井工程正式开工。深部竖井是追索深部矿体、验证资源延伸的关键工程，将为后续资源量升级与开发方案编制提供工程依据。",
+      "embed": "ok",
+      "tags": [
+        "金",
+        "政策"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "找矿成果与勘查技术",
+      "region": "国内"
+    },
+    {
+      "id": "bdd657a50c57",
+      "title": "江西赣县芭蕉佡金矿勘查探矿权挂牌出让，起始价9.07万元",
+      "url": "https://ky.mnr.gov.cn/kyqcrgg/tkq/202612/t20261202_10379966.htm",
+      "source": "矿业权市场",
+      "orig_date": "12-01",
+      "orig_date_full": "2026-12-01",
+      "report_date": "2026-12-02",
+      "category": "矿权交易",
+      "is_new": true,
+      "summary": "江西省自然资源厅以网上挂牌方式出让赣州市赣县区芭蕉佡金矿勘查探矿权（赣自然资网交矿〔2026〕46 号），勘查矿种为金矿，区块面积 4.12 平方千米，拟出让年限 5 年，起始价 9.07 万元，增价幅度 5 万元。",
+      "embed": "ok",
+      "tags": [
+        "金",
+        "找矿",
+        "矿权"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
     },
     {
       "id": "b871025bd392",
@@ -73,9 +283,9 @@
       "source": "全球矿产资源信息系统",
       "orig_date": "12-01",
       "orig_date_full": "2026-12-01",
-      "report_date": "2026-12-01",
+      "report_date": "2026-12-02",
       "category": "行业动态",
-      "is_new": true,
+      "is_new": false,
       "summary": "秘鲁新政府上台叠加矿产品价格上涨，该国矿业投资环境改善，目前采矿项目 66 个（其中绿地项目 30 个）、总投资 640 亿美元，勘查项目 69 个、勘查预算 7.57 亿美元。官僚程序繁冗、非法采矿与监管不确定性等结构性问题，仍可能限制其把握当前有利形势的能力。",
       "embed": "ok",
       "tags": [
@@ -84,7 +294,25 @@
         "国际"
       ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
+      "region": "国际",
+      "orig_category": "国际矿业动态"
+    },
+    {
+      "id": "b0eedb4c442f",
+      "title": "BMI：AI数据中心投资加剧美中关键矿产争夺",
+      "url": "https://www.mining.com/ai-boom-opens-new-front-in-us-china-critical-minerals-race",
+      "source": "MINING.COM",
+      "orig_date": "12-01",
+      "orig_date_full": "2026-12-01",
+      "report_date": "2026-12-02",
+      "category": "行业动态",
+      "is_new": true,
+      "summary": "咨询机构 BMI 最新报告指出，数据中心投资激增正推动西方加大争取战略资源的力度，美中在关键矿产领域的竞争由此开辟新的战线。（原题：AI boom opens new front in US-China critical minerals race）",
+      "embed": "ok",
+      "tags": [],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
       "orig_category": "国际矿业动态",
       "region": "国际"
     },
@@ -95,9 +323,9 @@
       "source": "自然资源部",
       "orig_date": "12-01",
       "orig_date_full": "2026-12-01",
-      "report_date": "2026-12-01",
+      "report_date": "2026-12-02",
       "category": "政策与监管",
-      "is_new": true,
+      "is_new": false,
       "summary": "自然资源部办公厅印发《红树林生态系统碳储量调查评估和碳汇监测核算技术规程》《海草床生态系统碳储量调查评估和碳汇监测核算技术规程》《滨海盐沼生态系统碳储量调查评估和碳汇监测核算技术规程》（自然资办函〔2026〕1806 号）。通知要求沿海省份及计划单列市自然资源、海洋主管部门参照执行，落实海洋碳汇核算试点（2026—2028 年）任务。",
       "embed": "ok",
       "tags": [
@@ -105,9 +333,183 @@
         "技术"
       ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "orig_category": "政策与监管",
+      "last_seen": "2026-12-02",
+      "region": "国内",
+      "orig_category": "政策与监管"
+    },
+    {
+      "id": "87558781e781",
+      "title": "内蒙古化德县土城子金多金属矿详查探矿权转让公示",
+      "url": "https://ky.mnr.gov.cn/zrgs/tkzrgs/202612/t20261202_10379959.htm",
+      "source": "矿业权市场",
+      "orig_date": "12-01",
+      "orig_date_full": "2026-12-01",
+      "report_date": "2026-12-02",
+      "category": "矿权交易",
+      "is_new": true,
+      "summary": "乌兰察布市自然资源局公示化德县土城子金多金属矿详查探矿权转让信息（内自然资探转示〔2026〕039 号），转让人为内蒙古自治区第七地质矿产勘查开发院，区块面积 1.21 平方千米，公示期 10 个工作日。",
+      "embed": "ok",
+      "tags": [
+        "金",
+        "政策",
+        "找矿",
+        "矿权"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "86679b54e629",
+      "title": "重庆市秀山县大竹园锑矿勘查探矿权出让结果公示",
+      "url": "https://ky.mnr.gov.cn/jggs/jjgs/202612/t20261202_10379960.htm",
+      "source": "矿业权市场",
+      "orig_date": "12-01",
+      "orig_date_full": "2026-12-01",
+      "report_date": "2026-12-02",
+      "category": "矿权交易",
+      "is_new": true,
+      "summary": "自然资源部组织、重庆市公共资源交易中心承办的秀山县大竹园锑矿勘查探矿权挂牌出让结果公示（ZRZYBKYQCR〔2026〕12-2 号），勘查矿种为锑矿，区块面积 17.349 平方千米，拟出让年限 5 年。",
+      "embed": "ok",
+      "tags": [
+        "锑",
+        "政策",
+        "找矿",
+        "矿权"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "83d071d33151",
+      "title": "中铝猫场铝矿成贵州首家地下全自主开采铝土矿山",
+      "url": "https://www.cnmn.com.cn/ShowNews1.aspx?id=475702",
+      "source": "中国有色金属报",
+      "orig_date": "12-01",
+      "orig_date_full": "2026-12-01",
+      "report_date": "2026-12-02",
+      "category": "企业经营",
+      "is_new": true,
+      "summary": "中铝股份贵州分公司猫场铝矿完成采掘队伍自建转型，成为中铝集团及贵州省首家地下全自主开采铝土矿山。自采量由 7 月的 4.34 万吨升至 10 月的 7.50 万吨、增幅超过七成；资源回采率突破 82%，较国内同类地下铝土矿山约 65% 的平均水平高 17 个百分点；月均减少外委费用约 260 万元。",
+      "embed": "ok",
+      "tags": [
+        "铝",
+        "找矿"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "行业动态",
       "region": "国内"
+    },
+    {
+      "id": "7e8b9805b545",
+      "title": "泛美银业拟出售南美非核心资产筹资3亿美元",
+      "url": "https://www.mining.com/pan-american-silver-targets-300-million-from-non-core-sales",
+      "source": "MINING.COM",
+      "orig_date": "12-01",
+      "orig_date_full": "2026-12-01",
+      "report_date": "2026-12-02",
+      "category": "并购与投资",
+      "is_new": true,
+      "summary": "加拿大矿企泛美银业（Pan American Silver）计划出售南美非核心矿山资产与权益金，目标筹资 3 亿美元，用于强化资产负债表并为增长项目提供资金。（原题：Pan American Silver targets $300 million from non-core sales）",
+      "embed": "ok",
+      "tags": [
+        "金",
+        "银"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "并购与投资",
+      "region": "国际"
+    },
+    {
+      "id": "7cd75153030a",
+      "title": "内蒙古赤峰市巴林左旗架子山沟铅锌多金属矿勘探探矿权转让公示",
+      "url": "https://ky.mnr.gov.cn/zrgs/tkzrgs/202612/t20261202_10379957.htm",
+      "source": "矿业权市场",
+      "orig_date": "12-01",
+      "orig_date_full": "2026-12-01",
+      "report_date": "2026-12-02",
+      "category": "矿权交易",
+      "is_new": true,
+      "summary": "赤峰市自然资源局公示巴林左旗海力图村架子山沟铅锌多金属矿勘探探矿权转让信息，勘查矿种为铅矿，区块面积 5.1319 平方千米，公示期 10 个工作日，异议可书面送达赤峰市自然资源局办公室。",
+      "embed": "ok",
+      "tags": [
+        "铅",
+        "锌",
+        "政策",
+        "找矿",
+        "矿权"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "6b28fe576c2c",
+      "title": "BDO：澳大利亚铜、铀勘查融资三季度激增",
+      "url": "https://geoglobal.mnr.gov.cn/zx/kydt/hyyxdt/202612/t20261201_10379955.htm",
+      "source": "全球矿产资源信息系统",
+      "orig_date": "12-01",
+      "orig_date_full": "2026-12-01",
+      "report_date": "2026-12-02",
+      "category": "市场与价格",
+      "is_new": true,
+      "summary": "德宝国际（BDO）最新勘探企业现金报告显示，澳交所上市勘探企业手持现金 140 亿澳元；三季度铜矿融资由 1650 万澳元增至 5.734 亿澳元、增长近 35 倍，铀矿融资由 0.37 亿澳元增至 2.79 亿澳元、增长 7 倍多。金矿仍为最大融资目标，19 笔大型融资合计 15.4 亿澳元、环比增长 144%。",
+      "embed": "ok",
+      "tags": [
+        "铜",
+        "金",
+        "铀",
+        "找矿",
+        "国际"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "找矿成果与勘查技术",
+      "region": "国际"
+    },
+    {
+      "id": "6799af74c0fb",
+      "title": "中铝西南铝研制出直径13米整体铝合金锻环",
+      "url": "https://www.cnmn.com.cn/ShowNews1.aspx?id=475694",
+      "source": "中国有色金属报",
+      "orig_date": "12-01",
+      "orig_date_full": "2026-12-01",
+      "report_date": "2026-12-02",
+      "category": "技术与勘查",
+      "is_new": true,
+      "summary": "中铝西南铝业研制出直径 13 米整体铝合金锻环，刷新该公司 2016 年创造的直径 10 米世界级整体铝合金锻环纪录，已形成直径 2 米至 13 米特种环件产业化制造能力。",
+      "embed": "ok",
+      "tags": [
+        "铝",
+        "金"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "行业动态",
+      "region": "国内"
+    },
+    {
+      "id": "5aeb88f0140e",
+      "title": "内蒙古额济纳旗格日勒图铜铅锌多金属矿详查探矿权转让公示",
+      "url": "https://ky.mnr.gov.cn/zrgs/tkzrgs/202612/t20261202_10379958.htm",
+      "source": "矿业权市场",
+      "orig_date": "12-01",
+      "orig_date_full": "2026-12-01",
+      "report_date": "2026-12-02",
+      "category": "矿权交易",
+      "is_new": true,
+      "summary": "阿拉善盟自然资源局公示额济纳旗格日勒图铜铅锌多金属矿详查探矿权转让信息（内自然资探转示〔2026〕040 号），转让人为阿拉善盟融拓铜业开发有限公司，勘查矿种为铜矿，区块面积 19.9416 平方千米。",
+      "embed": "ok",
+      "tags": [
+        "铜",
+        "铅",
+        "锌",
+        "政策",
+        "找矿",
+        "矿权"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
     },
     {
       "id": "53c3abbcbb1d",
@@ -116,18 +518,18 @@
       "source": "全球矿产资源信息系统",
       "orig_date": "12-01",
       "orig_date_full": "2026-12-01",
-      "report_date": "2026-12-01",
+      "report_date": "2026-12-02",
       "category": "技术与勘查",
-      "is_new": true,
+      "is_new": false,
       "summary": "雷索卢申矿产公司在美国爱达荷州马宫项目戈登盖特南矿体钻探见到厚大钨矿体：28 米深处见矿 18 米、钨品位 0.11%，34 米深处见矿 16 米、品位 0.24%，另有 0.5 米厚、品位 2.72% 的高品位段。10 个钻孔沿 400 米走向分布，位于 2,200 米长的土壤异常带内，公司计划 2027 年验证南北矿体间 2,000 米间隙。",
       "embed": "ok",
       "tags": [
         "钨"
       ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "orig_category": "找矿成果与勘查技术",
-      "region": "国际"
+      "last_seen": "2026-12-02",
+      "region": "国际",
+      "orig_category": "找矿成果与勘查技术"
     },
     {
       "id": "3d1693cc8d2c",
@@ -136,9 +538,9 @@
       "source": "巨潮资讯网",
       "orig_date": "12-01",
       "orig_date_full": "2026-12-01",
-      "report_date": "2026-12-01",
+      "report_date": "2026-12-02",
       "category": "并购与投资",
-      "is_new": true,
+      "is_new": false,
       "summary": "红星发展（600367）及所属公司拟继续在青岛产权交易所以公开挂牌方式转让所持万山鹏程矿业全部股权及截至评估基准日全部债权，转让底价 113,455,097.73 元。截至 2026 年 6 月 30 日，万山鹏程尚欠公司借款本息 7,450 万元、欠大龙锰业借款及货款 940.99 万元、欠松桃电化借款 50 万元。",
       "embed": "ok",
       "tags": [
@@ -146,9 +548,9 @@
         "矿权"
       ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "orig_category": "并购与投资",
-      "region": "国内"
+      "last_seen": "2026-12-02",
+      "region": "国内",
+      "orig_category": "并购与投资"
     },
     {
       "id": "28701c2059f9",
@@ -177,9 +579,9 @@
       "source": "全球矿产资源信息系统",
       "orig_date": "12-01",
       "orig_date_full": "2026-12-01",
-      "report_date": "2026-12-01",
+      "report_date": "2026-12-02",
       "category": "企业经营",
-      "is_new": true,
+      "is_new": false,
       "summary": "2026 年前三季度，智利国家铜业公司（Codelco）自有铜产量 85.3 万吨，较上年同期的 93.7 万吨下降 9%；加上权益产量后总产量 93.3 万吨、减少 8.3 万吨。特尼恩特、哈雷斯、丘基卡玛塔三矿合计减产约 9.5 万吨；铜价上涨推动 Ebitda 增长 80% 至 75.0 亿美元、上缴国库 19.5 亿美元，但 48.2 亿美元减值费用使公司净亏损。",
       "embed": "ok",
       "tags": [
@@ -188,9 +590,9 @@
         "国际"
       ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "orig_category": "国际矿业动态",
-      "region": "国际"
+      "last_seen": "2026-12-02",
+      "region": "国际",
+      "orig_category": "国际矿业动态"
     },
     {
       "id": "2578dc9e7ac6",
@@ -221,17 +623,38 @@
       "source": "自然资源部",
       "orig_date": "12-01",
       "orig_date_full": "2026-12-01",
-      "report_date": "2026-12-01",
+      "report_date": "2026-12-02",
       "category": "会议会展",
-      "is_new": true,
+      "is_new": false,
       "summary": "11 月 26 日，中国地质事业 110 周年暨中国地质调查所旧址保护利用座谈会在京召开，会议回顾百余年来地质工作奋斗历程，研讨旧址保护利用工作。与会代表听取旧址保护利用方案报告，共同倡议将旧址打造为集文物保护、历史研究、科普宣教、行业文化于一体的公益科普基地。",
       "embed": "ok",
       "tags": [
         "政策"
       ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "orig_category": "行业动态",
+      "last_seen": "2026-12-02",
+      "region": "国内",
+      "orig_category": "行业动态"
+    },
+    {
+      "id": "020892cb443a",
+      "title": "有色协会支持商务部就欧盟CBAM扩围提案公开征求意见",
+      "url": "https://www.cnmn.com.cn/ShowNews1.aspx?id=475749",
+      "source": "中国有色金属报",
+      "orig_date": "12-01",
+      "orig_date_full": "2026-12-01",
+      "report_date": "2026-12-02",
+      "category": "政策与监管",
+      "is_new": true,
+      "summary": "中国有色金属工业协会 12 月 1 日发表声明，支持商务部就欧盟碳边境调节机制（CBAM）及其扩大适用范围提案对中国贸易的影响公开征求意见。CBAM 已于 2026 年 1 月生效，覆盖铝、水泥、化肥、氢气、钢铁等产品，欧方另行发布扩围提案；协会呼吁铝行业企业积极提出客观真实的意见建议。",
+      "embed": "ok",
+      "tags": [
+        "铝",
+        "铁"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "orig_category": "政策与监管",
       "region": "国内"
     },
     {
@@ -241,9 +664,9 @@
       "source": "长江有色网",
       "orig_date": "12-01",
       "orig_date_full": "2026-12-01",
-      "report_date": "2026-12-01",
+      "report_date": "2026-12-02",
       "category": "市场与价格",
-      "is_new": true,
+      "is_new": false,
       "summary": "受市场担忧美国即将开征铜进口关税影响，大量铜资源提前流入美国，COMEX 与 LME 在美国仓库的铜库存总量首次突破 100 万吨关口。库存向美国集中，进一步加剧了全球铜库存的地理错配。",
       "embed": "ok",
       "tags": [
@@ -253,9 +676,9 @@
         "国际"
       ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "orig_category": "市场与价格",
-      "region": "国际"
+      "last_seen": "2026-12-02",
+      "region": "国际",
+      "orig_category": "市场与价格"
     }
   ]
 }
