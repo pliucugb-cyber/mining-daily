@@ -1,8 +1,25 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "has_history": true,
- "history_days": 14,
- "alerts": [],
- "summary": "15 个品种单日涨跌幅均未超过 3%，无显著异动。",
- "max_severity": "none"
+ "history_days": 15,
+ "alerts": [
+  {
+   "commodity": "白银",
+   "market": "上金所 Ag(T+D)",
+   "move": "+6.71%",
+   "severity": "high",
+   "detail": "白银（上金所 Ag(T+D)）最新收报 10,967.00，单日 +6.71%（数据日期 2026-12-03）。",
+   "type": "price"
+  },
+  {
+   "commodity": "碳酸锂",
+   "market": "GFEX 主连",
+   "move": "+3.07%",
+   "severity": "medium",
+   "detail": "碳酸锂（GFEX 主连）最新收报 88,520.00，单日 +3.07%（数据日期 2026-12-03）。",
+   "type": "price"
+  }
+ ],
+ "summary": "今日异动 2 项：白银 +6.71%（上金所 Ag(T+D)）；碳酸锂 +3.07%（GFEX 主连）。",
+ "max_severity": "high"
 }
