@@ -41,6 +41,7 @@ import sys
 import threading
 import time
 import urllib.request
+import zlib
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -149,12 +150,16 @@ def today_cn():
 
 # ────────────────────────────── 带 IO 的取数 ──────────────────────────────
 
-def fetch(url, timeout=20, attempts=2, deadline=45):
+def fetch(url, timeout=30, attempts=2, deadline=120, max_bytes=400000):
     """直连抓取（带 cache-buster）。整体墙钟硬上限 deadline 秒，超时抛 TimeoutError。
 
     ⚠️ 实测（2026-10-10）：在 Windows **计划任务**上下文中，DNS/连接可能无视
     socket timeout 长时间挂起（进程活着但不耗 CPU）。故用 daemon 线程做**硬墙钟**
     保护——线程超时后主流程照常返回/退出，不会被永久卡住。
+
+    只读到「build-version + date-badge 都齐」为止（max_bytes 兜底）：整页约 630KB，
+    慢网直连时 45s 墙钟只拉到 294KB，全站会被误判 UNREACHABLE（2026-12-05 实测）；
+    加 Accept-Encoding: gzip 并早停后约 7s 即可取齐头部两处元数据。
     """
     box = {}
 
@@ -165,9 +170,25 @@ def fetch(url, timeout=20, attempts=2, deadline=45):
             u = '%s%st=%d' % (url, sep, int(time.time() * 1000))
             try:
                 req = urllib.request.Request(u, headers={
-                    'User-Agent': UA, 'Cache-Control': 'no-cache', 'Pragma': 'no-cache'})
+                    'User-Agent': UA, 'Cache-Control': 'no-cache', 'Pragma': 'no-cache',
+                    'Accept-Encoding': 'gzip'})
                 with _OPENER.open(req, timeout=timeout) as r:
-                    box['html'] = r.read().decode('utf-8', 'replace')
+                    gz = (r.headers.get('Content-Encoding') or '').lower() == 'gzip'
+                    dec = zlib.decompressobj(16 + zlib.MAX_WBITS) if gz else None
+                    buf = bytearray()
+                    txt = ''
+                    while len(buf) < max_bytes:
+                        chunk = r.read(32768)
+                        if not chunk:
+                            if dec is not None:
+                                buf += dec.flush()
+                            break
+                        buf += dec.decompress(chunk) if dec is not None else chunk
+                        txt = bytes(buf).decode('utf-8', 'ignore')
+                        if (_BUILD_RE_A.search(txt) or _BUILD_RE_B.search(txt)) and \
+                                _BADGE_RE.search(txt):
+                            break
+                    box['html'] = txt or bytes(buf).decode('utf-8', 'ignore')
                     return
             except Exception as e:      # 网络异常（含 WinError 10061 死代理）
                 last = e
