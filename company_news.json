@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04",
+ "updated_at": "2026-12-05",
  "companies": [
   {
    "name": "紫金矿业",
@@ -17,6 +17,13 @@
    "stale": false,
    "rank": 1,
    "items": [
+    {
+     "t": "从填补空白到反向出海，紫金龙净纯电矿卡规模化应用提速",
+     "d": "2026-12-04",
+     "u": "https://www.zjky.cn/news/news-detail-123053.htm",
+     "s": "紫金矿业遍布全球的矿山场景，为矿卡结构优化提供了最丰富、最真实的工况样本。研发期间，紫金龙净团队先后十多次走进紫金山金铜矿、新疆乌恰铅锌矿等矿山现场，建立起覆盖多种矿山环境的工况数据库，为产品结构设计、性能匹配与持续优化提供了可靠依据。",
+     "k": "news"
+    },
     {
      "t": "院士谈“新”| 王国法：以数字技术赋能紫金矿业新质生产力发展",
      "d": "2026-11-30",
@@ -50,13 +57,6 @@
      "d": "2026-11-25",
      "u": "https://www.zjky.cn/news/news-detail-123043.htm",
      "s": "2020 年，紫金矿业收购奥罗拉金矿，同年启动生物多样性管理专项：投入自有资金60万美元，联合圭亚那环保部门、当地高校及专业机构，在矿区布设28个固定监测点位，通过红外相机、样线调查和网捕等方式，定期为这片土地“体检”——追踪鸟类、哺乳动物、两栖爬行类和鱼类的踪迹，同步记录水质与栖息地变化，监测数据…",
-     "k": "news"
-    },
-    {
-     "t": "说图06｜亭台映翠 矿在景中",
-     "d": "2026-08-26",
-     "u": "https://www.zjky.cn/news/news-detail-123041.htm",
-     "s": "他们没有看错风景，只是认错了地方。这里不是公园，是一座铜矿——只不过，这座铜矿围绕“森林式、公园式、花园式”矿山目标而建设。",
      "k": "news"
     }
    ]
@@ -144,6 +144,20 @@
    "stale": false,
    "rank": 11,
    "items": [
+    {
+     "t": "产业研究院通过国家高新技术企业复审",
+     "d": "2026-12-04",
+     "u": "http://www.tlys.cn/news.aspx?cid=26783&classid=383",
+     "s": "日前，产业研究院通过国家高新技术企业复审，成功延续高新技术企业资质。近年来，产业研究院不断加大研发投入，在关键技术攻关、人才引进、产学研协同、成果孵化等方面取得积极成效，累计授权专利与软件著作权114项，承担省部级以上重点科研项目4项，获得省部级以上科技进步奖8项，多项成果实现转化落地。",
+     "k": "news"
+    },
+    {
+     "t": "天马山矿强化物资库存管理",
+     "d": "2026-12-04",
+     "u": "http://www.tlys.cn/news.aspx?cid=26782&classid=383",
+     "s": "一是部署库存目标，召开二级库存常态化管控工作部署会，明确年底物资库存下降的目标任务与具体措施。二是聚焦二级库管理薄弱环节，抓实库房安全治理，为年末资产盘点筑牢基础。三是健全工作机制，做好月度报送和季度盘点，规范账实管理和物资收发流程，稳步推进库房标准化建设。",
+     "k": "news"
+    },
     {
      "t": "铜冠铜箔信息披露获A评级并入选创业板50指数",
      "d": "2026-12-03",
@@ -234,20 +248,6 @@
      "u": "http://www.tlys.cn/news.aspx?cid=26754&classid=383",
      "s": "日前，厄瓜多尔国家海关总署批准同意将米拉多铜矿投资建设的40.6MWp光伏发电项目所需进口设备及材料按“功能单元”归类。根据决定，该项目相关设备及材料可按“功能单元”办理进口清关，无需提交INEN符合性认可文件和钢铁制品进口管制特殊前置许可等，预计将进一步节约关税，降低建设成本。",
      "k": "news"
-    },
-    {
-     "t": "安庆铜矿持续加强顶帮板管理",
-     "d": "2026-11-25",
-     "u": "http://www.tlys.cn/news.aspx?cid=26750&classid=383",
-     "s": "一是严格落实顶帮板管理制度，抓实支护工序管控和工程验收，动态跟踪围岩变化，及时修复失效支护，筑牢安全防护屏障。二是健全隐患排查机制，完善巷道巡回检查制度，采取工区自查、专业督查相结合的方式，常态化开展顶帮板检查，推动隐患闭环销号。",
-     "k": "news"
-    },
-    {
-     "t": "铜冠铜箔谋划部署防寒防冻工作",
-     "d": "2026-11-25",
-     "u": "http://www.tlys.cn/news.aspx?cid=26749&classid=383",
-     "s": "一是强化物资储备，按实际需求提前摸底，备足防寒防冻、消防、融雪防滑等物资，分类存放、专人管理，定期核查补充。二是抓实设备防护，对管路闸阀、电气、供配电等设施落实保温防冻措施，加强维护保养，加密易冻部位巡检，发现问题当场处置。",
-     "k": "news"
     }
    ]
   },
@@ -267,6 +267,13 @@
    "stale": false,
    "rank": 19,
    "items": [
+    {
+     "t": "五年笃行，云南铜业信息披露再获A级",
+     "d": "2026-12-04",
+     "u": "https://finance.sina.com.cn/stock/s/2026-12-04/doc-inkaxxmt2537381.shtml",
+     "s": "（来源：云南铜业股份有限公司）近日，上市公司2025—2026年度信息披露考评结果发布，云南铜业（000878）获评A级。深交所主板本次参评1486家、A级277家、占18.64%；沪深北三所连续五年及以上获评A级的323家、占5.92%。...",
+     "k": "news"
+    },
     {
      "t": "云南铜业：截至11月30日最新股东户数21.87万户，较上期减少0.37%",
      "d": "2026-12-02",
@@ -341,7 +348,7 @@
      "t": "云南铜业股份有限公司2026年第三季度报告",
      "d": "2026-10-27",
      "u": "https://finance.sina.com.cn/roll/2026-10-27/doc-iniwqtpi5126691.shtml",
-     "s": "2026-10-27 02:17 图解云南铜业三季报：第三季度单季净利润同比增长143.77%",
+     "s": "证券代码：000878 证券简称：云南铜业 公告编号：2026-073本公司及董事会全体成员保证信息披露的内容真实、准确、完整，没有虚假记载、误导性陈述或重大遗漏。重要内容提示：1.董事会及董事、高级管理人员保证季度报告的真实、准确、完整...",
      "k": "news"
     }
    ]
@@ -600,6 +607,20 @@
    "rank": 14,
    "items": [
     {
+     "t": "中国企业500强出炉！南山集团双榜跃升，强势进位！",
+     "d": "2026-12-01",
+     "u": "https://www.nanshan.com.cn/News_1/514.html",
+     "s": "近年来，南山坚持“突出主业、链式运作、稳步发展、做强做实”，在强链补链中不断锻造产业硬实力。高端铝业依托全球稀缺的短距离完整产业链，产品深度服务航空、汽车、轨道交通等国家重点领域；南山智尚传统纺织以及超高分子量聚乙烯、锦纶等新材料业务加快突破；石化化工、临港物流等重点项目稳步推进。",
+     "k": "news"
+    },
+    {
+     "t": "2026赤泥综合利用国际论坛召开 南山铝业特邀协办",
+     "d": "2026-11-27",
+     "u": "https://www.nanshan.com.cn/News_1/513.html",
+     "s": "11月22日至25日，由中国有色金属工业协会、国际铝业协会主办，相关企业发起和支持，山东南山铝业股份有限公司特邀协办的“2026赤泥综合利用国际论坛”在烟台举行。",
+     "k": "news"
+    },
+    {
      "t": "南山智尚亮相上海国际功能性纺织品展览会",
      "d": "2026-11-23",
      "u": "https://www.nanshan.com.cn/News_1/512.html",
@@ -639,6 +660,20 @@
    "rank": 13,
    "items": [
     {
+     "t": "云铝股份：铝产品售价以铝基价加加工费形式确定",
+     "d": "2026-12-04",
+     "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-12-04/doc-inkayctk9606016.shtml",
+     "s": "投资者提问：公司的电解铝销售价是参考同期期货价还是现货价或者是其他确定的？董秘回答(云铝股份SZ000807)：您好，首先感谢您对云铝股份的关心、支持和信任。公司铝产品的销售价格以铝基价加加工费的形式确定，铝基价按照行业惯例视销售区域选择广...",
+     "k": "news"
+    },
+    {
+     "t": "云铝股份：将制定合理利润分配方案维护投资者利益",
+     "d": "2026-12-04",
+     "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-12-04/doc-inkayctk9603315.shtml",
+     "s": "您好，首先感谢您对云铝股份的关心、支持和信任。一直以来云铝股份高度重视和维护投资者利益，近年来公司的现金分红稳步提升，未来，公司会综合平衡当期分红和长期持续发展的关系，制定合理的利润分配方案，维护广大投资者的利益。",
+     "k": "news"
+    },
+    {
      "t": "云铝股份：将结合多方面情况统筹考虑回购注销事宜",
      "d": "2026-12-02",
      "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-12-02/doc-inkauaaw6813638.shtml",
@@ -660,13 +695,6 @@
      "k": "news"
     },
     {
-     "t": "云铝股份：将制定合理利润分配方案维护投资者利益",
-     "d": "2026-11-27",
-     "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-11-27/doc-inkaefwk5547793.shtml",
-     "s": "您好，首先感谢您对云铝股份的关心、支持和信任。一直以来云铝股份高度重视和维护投资者利益，近年来公司的现金分红稳步提升，未来，公司会综合平衡当期分红和长期持续发展的关系，制定合理的利润分配方案，维护广大投资者的利益。",
-     "k": "news"
-    },
-    {
      "t": "云铝股份：按规定披露定期报告 截至9月末股东数17.77万户",
      "d": "2026-11-25",
      "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-11-25/doc-inizykpy8478326.shtml",
@@ -678,13 +706,6 @@
      "d": "2026-11-25",
      "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-11-25/doc-inizykpy8476191.shtml",
      "s": "投资者提问：董秘您好！请问目前最新股东人数是多少？董秘回答(云铝股份SZ000807)：您好，首先感谢您对云铝股份的关心、支持和信任。关于股东人数，公司按照信息披露相关规定，在定期报告中予以披露，截至2026年9月末最后一个交易日的股东人数...",
-     "k": "news"
-    },
-    {
-     "t": "云铝股份(000807)：价升本降推动Q3净利同比高增",
-     "d": "2026-11-04",
-     "u": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/846989982604/index.phtml",
-     "s": "",
      "k": "news"
     }
    ]
@@ -1003,6 +1024,20 @@
      "d": "2026-11-05",
      "u": "https://finance.sina.com.cn/stock/aigc/wenxun/2026-11-05/doc-inixsvxn8740002.shtml",
      "s": "该估值方式符合矿业权评估准则要求，且有A股同行业可比案例支撑，与 山东黄金 此前整合西岭金矿探矿权与三山岛采矿权的操作逻辑一致。经可行性研究论证，一体化开发后矿山达产年平均利润总额可达8.87亿元，不存在上市公司收购亏损矿业权的情况。",
+     "k": "news"
+    },
+    {
+     "t": "湖南黄金(002155)：价格波动影响业绩 外延并购拓展成长曲线",
+     "d": "2026-10-29",
+     "u": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/846339410041/index.phtml",
+     "s": "",
+     "k": "news"
+    },
+    {
+     "t": "实地探访“北京水贝”黄金市场： 首饰金大幅回落 投资金条重返“8”字头",
+     "d": "2026-10-27",
+     "u": "https://finance.sina.com.cn/stock/relnews/cn/2026-10-27/doc-iniwrecf1665332.shtml",
+     "s": "2026-10-26 15:30 湖南黄金(002155)：价格波动影响业绩 外延并购拓展成长曲线",
      "k": "news"
     }
    ]
@@ -1744,6 +1779,24 @@
    "rank": 27,
    "items": [
     {
+     "t": "武装分子袭击巴里克矿业在巴基斯坦的Reko Diq项目",
+     "d": "2026-12-04",
+     "u": "https://www.mining.com/militants-attack-barrick-minings-reko-diq-project-in-pakistan/",
+     "s": "俾路支省首席部长萨尔弗拉兹·布格蒂（Sarfraz Bugti）周五表示，武装分子袭击了雷科迪克（Reko Diq）的一个营地，并劫持了几名人质，其中包括外国……",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Militants attack Barrick Mining’s Reko Diq project in Pakistan"
+    },
+    {
+     "t": "巴里克确认巴基斯坦Reko Diq项目发生安全事件 | B股新闻",
+     "d": "2026-12-04",
+     "u": "https://www.stocktitan.net/news/B/barrick-confirms-security-incident-at-reko-diq-project-in-0893kq8tgrtd.html",
+     "s": "",
+     "k": "news",
+     "src": "agg",
+     "t_en": "Barrick Confirms Security Incident at Reko Diq Project in Pakistan | B Stock News"
+    },
+    {
      "t": "巴里克让矿场经理在目标方面拥有更多发言权",
      "d": "2026-11-27",
      "u": "https://www.mining.com/barrick-gives-mine-managers-more-say-on-targets/",
@@ -1861,15 +1914,6 @@
      "t_en": "Barrick Declares Q3 Dividend | B Stock News"
     },
     {
-     "t": "Barrick将于11月9日公布2026年第三季度业绩| B股新闻",
-     "d": "2026-10-09",
-     "u": "https://www.stocktitan.net/news/B/barrick-to-report-third-quarter-2026-results-on-november-myy5xzslmc4k.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Barrick to Report Third Quarter 2026 Results on November 9 | B Stock News"
-    },
-    {
      "t": "Barrick在坦桑尼亚获得15年北马拉采矿许可证",
      "d": "2026-10-05",
      "u": "https://www.mining.com/barrick-secures-15-year-north-mara-mining-licences-in-tanzania/",
@@ -1877,15 +1921,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Barrick secures 15-year North Mara mining licences in Tanzania"
-    },
-    {
-     "t": "Barrick Mining标志着北美IPO的潜在延迟",
-     "d": "2026-09-29",
-     "u": "https://www.mining.com/web/barrick-mining-flags-potential-delay-for-north-american-ipo/",
-     "s": "这家总部位于多伦多的矿业公司今年早些时候宣布计划分离其北美资产，并在2026年底之前在纽约上市。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Barrick Mining flags potential delay for North American IPO"
     }
    ]
   },
@@ -2059,6 +2094,15 @@
    "rank": 28,
    "items": [
     {
+     "t": "南方铜业表示，秘鲁Los Chancas项目的启动取决于非法采矿者的驱逐",
+     "d": "2026-12-03",
+     "u": "https://www.mining.com/web/southern-copper-says-perus-los-chancas-start-hinges-on-removal-of-illegal-miners/",
+     "s": "该露天矿项目计划每年生产13万吨铜和7500吨钼，使其成为一个潜在的重要增量……",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Southern Copper says Peru’s Los Chancas start hinges on removal of illegal miners"
+    },
+    {
      "t": "SEC 10-Q（季度报告）",
      "d": "2026-10-30",
      "u": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/",
@@ -2165,15 +2209,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Southern Copper eyes $10.2B Mexico investment pending talks"
-    },
-    {
-     "t": "南方铜业警告美中贸易战可能在短期内打击铜",
-     "d": "2025-07-30",
-     "u": "https://www.mining.com/web/southern-copper-expects-turmoil-from-us-china-trade-war-to-hit-copper/",
-     "s": "南方铜业是秘鲁第三大铜生产商，秘鲁本身也是全球第三大红色金属生产商。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Southern Copper warns US-China trade war could hit copper in short-term"
     }
    ]
   },
@@ -2593,6 +2628,13 @@
      "k": "news"
     },
     {
+     "t": "文岗与金昌市委书记王方太举行会谈",
+     "d": "2026-12-01",
+     "u": "http://www.nfc.com.cn/cnmc/xwzx/jtxw/2026/12/I1578332891341914112.html",
+     "s": "12月3日，中国有色集团党委书记、董事长文岗在北京总部与来访的金昌市委书记王方太举行会谈，双方就推动有色金属资源高效利用及新材料产业合作开展深入交流。",
+     "k": "news"
+    },
+    {
      "t": "中色股份承建印尼阿曼铜选矿厂扩建项目签署PAC证书",
      "d": "2026-11-01",
      "u": "http://www.nfc.com.cn/jsjs/xwzx/gsxw/2026/11/I1575794681889947648.html",
@@ -2611,13 +2653,6 @@
      "d": "2026-11-01",
      "u": "http://www.nfc.com.cn/cnmc/xwzx/jtxw/2026/11/I1575440374371975168.html",
      "s": "11月24日，中国有色集团与华为公司在东莞签署战略合作框架协议，标志着双方合作迈入全方位、深层次、宽领域的新阶段，共同开启产业资源与数智技术深度融合的崭新篇章。",
-     "k": "news"
-    },
-    {
-     "t": "中国有色集团与缅甸民族团结与实现和平协商...",
-     "d": "2026-11-01",
-     "u": "http://www.nfc.com.cn/cnmc/xwzx/jtxw/2026/11/I1575436025595953152.html",
-     "s": "文岗对代表团到访表示欢迎，并简要介绍了集团近年发展和在缅业务开展情况。他表示，中缅两国正在加快推进中缅命运共同体建设，中国有色集团达贡山镍矿项目是迄今为止两国矿业领域最大的合作项目之一，长期以来得到两国政府的重视支持，在促进当地就业、服务社会公益、推动经济社会发展等方面发挥了积极作用。",
      "k": "news"
     },
     {
@@ -2792,13 +2827,6 @@
      "u": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-10-22/doc-iniwchpc5226837.shtml",
      "s": "中国有色矿业(01258)公布，截至2026年9月30日止九个月，该集团累计生产阴极铜(含铜产品代加工服务)约10.5万吨，同比下降约3%，完成年度产量指引约78%;累计生产粗铜和阳极铜(含铜产品代加工服务)约28.06万吨，同比下降约9%...",
      "k": "news"
-    },
-    {
-     "t": "【券商聚焦】中邮证券维持中国有色矿业（01258）买入评级 指铜价硫酸双驱业绩超预期",
-     "d": "2026-09-15",
-     "u": "https://finance.sina.com.cn/stock/relnews/hk/2026-09-15/doc-inirwwmu8616643.shtml",
-     "s": "金吾财讯 | 中邮证券发布研报指，中国有色矿业（01258）2026年上半年实现营业收入22.61亿美元，同比+29.1%，归母净利润4.34亿美元，同比+64.7%，略超7月正面盈利预告指引4.20亿美元。铜价与硫酸双轮驱动下毛利率跃升至...",
-     "k": "news"
     }
    ]
   },
@@ -2963,6 +2991,24 @@
    "rank": 99,
    "items": [
     {
+     "t": "为何必和必拓在西方撤退之际投资于铜冶炼？",
+     "d": "2026-12-04",
+     "u": "https://www.mining.com/web/why-bhp-is-investing-in-copper-smelting-as-the-west-retreats/",
+     "s": "必和必拓正在考虑在其他地方建设新的选矿产能。本文首次报道了该公司对这些机会的思考。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Why BHP is investing in copper smelting as the West retreats"
+    },
+    {
+     "t": "智利环境监管机构对必和必拓的Cerro Colorado提出五项指控",
+     "d": "2026-12-03",
+     "u": "https://www.mining.com/chiles-environmental-regulator-files-five-charges-against-bhps-cerro-colorado/",
+     "s": "该矿山的运营商Compañía Minera Cerro Colorado Ltd面临高达1780万美元的罚款。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Chile’s environmental regulator files five charges against BHP’s Cerro Colorado"
+    },
+    {
      "t": "尽管成本增加了16亿美元，必和必拓和伦丁仍支持阿根廷项目",
      "d": "2026-12-03",
      "u": "https://www.mining.com/bhp-lundin-back-argentina-project-despite-1-6-billion-cost-increase/",
@@ -3069,24 +3115,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Supervisors at BHP’s Escondida mine in Chile to strike after contract talks fail"
-    },
-    {
-     "t": "必和必拓将关闭的澳大利亚镍厂出售给Gold Fields",
-     "d": "2026-10-07",
-     "u": "https://www.mining.com/web/bhp-sells-shuttered-australian-nickel-plant-to-gold-fields/",
-     "s": "Gold Fields一直在寻求收购该地区的黄金开采基础设施和矿山。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "BHP sells shuttered Australian nickel plant to Gold Fields"
-    },
-    {
-     "t": "必和必拓智利Escondida矿的主管拒绝了报价，为罢工铺平了道路",
-     "d": "2026-09-30",
-     "u": "https://www.mining.com/web/supervisors-at-bhps-escondida-mine-in-chile-reject-offer-paving-the-way-for-a-strike/",
-     "s": "根据智利法律，双方现在必须进入强制性的为期五天的政府主导的调解程序，该程序可以通过双方协议延长，以...",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Supervisors at BHP’s Escondida mine in Chile reject offer, paving the way for a strike"
     }
    ]
   },
@@ -3107,6 +3135,15 @@
    "rank": 99,
    "items": [
     {
+     "t": "SEC 6-K（外资发行人报告）",
+     "d": "2026-12-04",
+     "u": "https://www.sec.gov/Archives/edgar/data/917851/000129281426005458/",
+     "s": "",
+     "src": "edgar",
+     "k": "reg",
+     "t_en": ""
+    },
+    {
      "t": "随着对铜的雄心壮志日益高涨，淡水河谷下调了铁矿石前景展望",
      "d": "2026-12-01",
      "u": "https://www.mining.com/vale-trims-iron-ore-outlook-as-copper-ambitions-grow/",
@@ -3114,15 +3151,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Vale trims iron ore outlook as copper ambitions grow"
-    },
-    {
-     "t": "SEC 6-K（外资发行人报告）",
-     "d": "2026-12-01",
-     "u": "https://www.sec.gov/Archives/edgar/data/917851/000129281426005434/",
-     "s": "",
-     "src": "edgar",
-     "k": "reg",
-     "t_en": ""
     },
     {
      "t": "淡水河谷将恢复Viga铁矿的运营",
@@ -3529,6 +3557,6 @@
   "hk": 2,
   "foreign": 13,
   "total": 43,
-  "items": 352
+  "items": 356
  }
 }
