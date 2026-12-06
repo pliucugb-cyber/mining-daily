@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-06T10:33:25+08:00",
-  "count": 90,
+  "updated_at": "2026-12-06T10:53:49+08:00",
+  "count": 91,
   "news": [
     {
       "id": "eb6633433dde",
@@ -66,8 +66,8 @@
       ],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "行业动态",
-      "region": "国内"
+      "region": "国内",
+      "orig_category": "行业动态"
     },
     {
       "id": "cb05b17faa3d",
@@ -87,8 +87,8 @@
       ],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "行业动态",
-      "region": "国内"
+      "region": "国内",
+      "orig_category": "行业动态"
     },
     {
       "id": "c6331a39c111",
@@ -108,8 +108,8 @@
       ],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "行业动态",
-      "region": "国内"
+      "region": "国内",
+      "orig_category": "行业动态"
     },
     {
       "id": "b6510cde18d9",
@@ -131,8 +131,8 @@
       ],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "国际矿业动态",
-      "region": "国际"
+      "region": "国际",
+      "orig_category": "国际矿业动态"
     },
     {
       "id": "a6a0cbe825fe",
@@ -152,8 +152,29 @@
       ],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "市场与价格",
-      "region": "国际"
+      "region": "国际",
+      "orig_category": "市场与价格"
+    },
+    {
+      "id": "92f0834e670a",
+      "title": "2026年中国再生铜产业绿色发展大会在赤峰召开",
+      "url": "https://www.cnmn.com.cn/ShowNews1.aspx?id=475772",
+      "source": "中国有色金属报",
+      "orig_date": "12-05",
+      "orig_date_full": "2026-12-05",
+      "report_date": "2026-12-06",
+      "category": "会议会展",
+      "is_new": true,
+      "summary": "2026 年中国再生铜产业绿色发展大会在赤峰召开。会议披露前三季度我国再生铜产量 375 万吨、同比增长 4.2%，全年有望超 510 万吨，可替代逾 2,000 万吨铜精矿资源；赤峰铜冶炼产能居北方城市前列。",
+      "embed": "ok",
+      "tags": [
+        "铜",
+        "市场"
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "orig_category": "行业动态",
+      "region": "国内"
     },
     {
       "id": "7dd250c24b61",
@@ -194,8 +215,8 @@
       ],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "市场与价格",
-      "region": "国内"
+      "region": "国内",
+      "orig_category": "市场与价格"
     },
     {
       "id": "6b8ba2ae91d4",
@@ -238,8 +259,8 @@
       ],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "行业动态",
-      "region": "国内"
+      "region": "国内",
+      "orig_category": "行业动态"
     },
     {
       "id": "2e631a21437a",
@@ -259,8 +280,8 @@
       ],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "市场与价格",
-      "region": "国际"
+      "region": "国际",
+      "orig_category": "市场与价格"
     },
     {
       "id": "21bbb970bd70",
@@ -281,8 +302,8 @@
       ],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "市场与价格",
-      "region": "国际"
+      "region": "国际",
+      "orig_category": "市场与价格"
     },
     {
       "id": "01e7911ea27c",
@@ -305,8 +326,8 @@
       ],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "行业动态",
-      "region": "国内"
+      "region": "国内",
+      "orig_category": "行业动态"
     },
     {
       "id": "fd416c468010",
@@ -323,8 +344,8 @@
       "tags": [],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "国际矿业动态",
-      "region": "国际"
+      "region": "国际",
+      "orig_category": "国际矿业动态"
     },
     {
       "id": "f56b21a36e63",
@@ -494,8 +515,8 @@
       ],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "找矿成果与勘查技术",
-      "region": "国际"
+      "region": "国际",
+      "orig_category": "找矿成果与勘查技术"
     },
     {
       "id": "7f935f179e09",
@@ -731,8 +752,8 @@
       ],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "市场与价格",
-      "region": "国际"
+      "region": "国际",
+      "orig_category": "市场与价格"
     },
     {
       "id": "1e0c351906c8",
@@ -879,8 +900,8 @@
       ],
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "orig_category": "市场与价格",
-      "region": "国际"
+      "region": "国际",
+      "orig_category": "市场与价格"
     },
     {
       "id": "ec4666108892",

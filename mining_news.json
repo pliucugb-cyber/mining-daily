@@ -1,12 +1,12 @@
 {
   "meta": {
     "report_date": "2026-12-06",
-    "generated_at": "2026-12-06T10:33:25+08:00",
-    "total": 338,
-    "new_today": 16,
+    "generated_at": "2026-12-06T10:53:49+08:00",
+    "total": 339,
+    "new_today": 17,
     "archive": 322,
-    "page_total": 339,
-    "page_new_count": 16,
+    "page_total": 340,
+    "page_new_count": 17,
     "sources": [
       "MINING.COM",
       "SMM 国际站",
@@ -265,6 +265,23 @@
       "tags": [
         "铝",
         "技术"
+      ]
+    },
+    {
+      "id": "92f0834e670a",
+      "title": "2026年中国再生铜产业绿色发展大会在赤峰召开",
+      "url": "https://www.cnmn.com.cn/ShowNews1.aspx?id=475772",
+      "source": "中国有色金属报",
+      "orig_date": "12-05",
+      "orig_date_full": "2026-12-05",
+      "report_date": "2026-12-06",
+      "category": "行业动态",
+      "is_new": true,
+      "summary": "2026 年中国再生铜产业绿色发展大会在赤峰召开。会议披露前三季度我国再生铜产量 375 万吨、同比增长 4.2%，全年有望超 510 万吨，可替代逾 2,000 万吨铜精矿资源；赤峰铜冶炼产能居北方城市前列。",
+      "embed": "ok",
+      "tags": [
+        "铜",
+        "市场"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "total": 338,
+ "total": 339,
  "market_index": 51,
  "market_label": "中性",
  "by_commodity": {
@@ -41,7 +41,7 @@
   },
   "铜": {
    "score": 51,
-   "count": 116,
+   "count": 117,
    "label": "中性"
   },
   "稀土": {
@@ -133,13 +133,13 @@
   },
   {
    "theme": "技术",
-   "count": 47,
-   "score": 52
+   "count": 48,
+   "score": 53
   },
   {
    "theme": "政策",
-   "count": 43,
-   "score": 50
+   "count": 44,
+   "score": 51
   },
   {
    "theme": "矿权",
@@ -207,6 +207,19 @@
    ],
    "themes": [
     "政策"
+   ]
+  },
+  {
+   "t": "2026年中国再生铜产业绿色发展大会在赤峰召开",
+   "s": "中国有色金属报",
+   "d": "2026-12-05",
+   "score": 56,
+   "commodities": [
+    "铜"
+   ],
+   "themes": [
+    "政策",
+    "技术"
    ]
   },
   {
@@ -336,5 +349,5 @@
    ]
   }
  ],
- "source": "keyword-rule（基于 index.html 收录 338 条）"
+ "source": "keyword-rule（基于 index.html 收录 339 条）"
 }
