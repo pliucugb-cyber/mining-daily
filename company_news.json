@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05",
+ "updated_at": "2026-12-06",
  "companies": [
   {
    "name": "紫金矿业",
@@ -1779,6 +1779,24 @@
    "rank": 27,
    "items": [
     {
+     "t": "Reko Diq人质危机使巴基斯坦的采矿安全承诺在巴里克公司的大门前受到考验",
+     "d": "2026-12-05",
+     "u": "https://www.mining.com/reko-diq-hostage-crisis-puts-pakistans-mining-security-pledge-on-trial-at-barricks-gate/",
+     "s": "在11名煤矿工人于巴基斯坦科卢的一条公路上遇害不到一周后，巴基斯坦对保护其采矿业的承诺再次受到考验。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Reko Diq hostage crisis puts Pakistan’s mining security pledge on trial at Barrick’s gate"
+    },
+    {
+     "t": "巴里克确认巴基斯坦Reko Diq项目遭遇袭击造成人员死亡 | B股新闻",
+     "d": "2026-12-05",
+     "u": "https://www.stocktitan.net/news/B/barrick-confirms-fatalities-following-attack-at-reko-diq-project-in-jtgbt8igbw6k.html",
+     "s": "",
+     "k": "news",
+     "src": "agg",
+     "t_en": "Barrick Confirms Fatalities Following Attack at Reko Diq Project in Pakistan | B Stock News"
+    },
+    {
      "t": "武装分子袭击巴里克矿业在巴基斯坦的Reko Diq项目",
      "d": "2026-12-04",
      "u": "https://www.mining.com/militants-attack-barrick-minings-reko-diq-project-in-pakistan/",
@@ -1903,24 +1921,6 @@
      "k": "news",
      "src": "agg",
      "t_en": "Barrick Reports Third Quarter 2026 Results | B Stock News"
-    },
-    {
-     "t": "Barrick宣布第三季度股息| B股新闻",
-     "d": "2026-11-09",
-     "u": "https://www.stocktitan.net/news/B/barrick-declares-q3-kmaqn90pyzfk.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Barrick Declares Q3 Dividend | B Stock News"
-    },
-    {
-     "t": "Barrick在坦桑尼亚获得15年北马拉采矿许可证",
-     "d": "2026-10-05",
-     "u": "https://www.mining.com/barrick-secures-15-year-north-mara-mining-licences-in-tanzania/",
-     "s": "北马拉是多多马西北约540公里和肯尼亚边境以南20公里的露天和地下综合作业。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Barrick secures 15-year North Mara mining licences in Tanzania"
     }
    ]
   },
