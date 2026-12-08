@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07",
+ "updated_at": "2026-12-08",
  "companies": [
   {
    "name": "紫金矿业",
@@ -498,7 +498,7 @@
    "origin": "official",
    "home": "https://www.chalco.com.cn/",
    "news_url": "https://www.chalco.com.cn/",
-   "method": "html",
+   "method": "chrome",
    "unreach": "spa",
    "stale": true,
    "rank": 2,
@@ -1773,6 +1773,24 @@
    "rank": 27,
    "items": [
     {
+     "t": "巴里克价值80亿美元的黄金梦想面临1.36亿美元的终章",
+     "d": "2026-12-07",
+     "u": "https://www.mining.com/barricks-8b-south-america-gold-dream-faces-a-136m-final-chapter/",
+     "s": "12月3日，环境主管部门以12票一致通过了这项耗资1.36亿美元的计划。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Barrick’s $8 billion gold dream faces a $136 million final chapter"
+    },
+    {
+     "t": "巴里克矿场袭击事件的受害者在新的威胁中被空运至卡拉奇",
+     "d": "2026-12-07",
+     "u": "https://www.mining.com/barrick-mine-attack-victims-flown-to-karachi-amid-fresh-threats/",
+     "s": "据路透社报道，这三名外籍工人包括两名南非人和一名澳大利亚人。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Barrick mine attack victims flown to Karachi amid fresh threats"
+    },
+    {
      "t": "巴基克金矿遇袭致多人死亡后，多名巴基斯坦武装分子被击毙",
      "d": "2026-12-06",
      "u": "https://www.mining.com/web/pakistan-militants-killed-after-deadly-barrick-mine-attack/",
@@ -1906,15 +1924,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Barrick targets November filing for North American IPO"
-    },
-    {
-     "t": "Barrick公布2026年第三季度业绩| B股新闻",
-     "d": "2026-11-09",
-     "u": "https://www.stocktitan.net/news/B/barrick-reports-third-quarter-2026-0jiyarujpwqk.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Barrick Reports Third Quarter 2026 Results | B Stock News"
     }
    ]
   },
@@ -2467,7 +2476,7 @@
      "t": "新闻稿2026年10月1日Albemarle",
      "d": "2026-10-01",
      "u": "https://www.albemarle.com/global/en/news/albemarle-corporation-release-third-quarter-2026-earnings-results-wednesday-november-4-2026",
-     "s": "Corporation将于2026年11月4日（周三）发布2026年第三季度收益结果夏洛特",
+     "s": "Albemarle Corporation ，为交通、能源……提供基本要素的全球领导者",
      "k": "news",
      "t_en": "Press Releases October 01, 2026 Albemarle Corporation to Release Third Quarter 2026 Earnings Results on Wednesday, November 4, 2026 CHARLOTT"
     },
@@ -2834,6 +2843,15 @@
    "rank": 99,
    "items": [
     {
+     "t": "力拓公布耗资超过2600万美元的皮尔巴拉环境战略",
+     "d": "2026-12-07",
+     "u": "https://www.mining.com/rio-tinto-unveils-26-million-plus-environmental-strategy-for-pilbara/",
+     "s": "该计划旨在将保护和恢复比例从16%提高到30%，每年回填60%的废石，并将地表水排放量减少……",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Rio Tinto unveils $26 million-plus environmental strategy for Pilbara"
+    },
+    {
      "t": "SEC 6-K（外资发行人报告）",
      "d": "2026-12-01",
      "u": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000045/",
@@ -2949,15 +2967,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Rio Tinto on track to release $5 billion in capital after Q3 iron ore sales top estimates"
-    },
-    {
-     "t": "Rio Tinto ，创始人工厂支持五家采矿初创公司",
-     "d": "2026-10-05",
-     "u": "https://www.mining.com/rio-tinto-founders-factory-back-five-mining-startups/",
-     "s": "力拓（ ASX ， LON ： RIO ）和Founders Factory将通过其采矿技术加速器计划投资于五家采矿初创公司，以支持早期...",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Rio Tinto, Founders Factory back five mining startups"
     }
    ]
   },
@@ -3123,8 +3132,8 @@
    "items": [
     {
      "t": "SEC 6-K（外资发行人报告）",
-     "d": "2026-12-04",
-     "u": "https://www.sec.gov/Archives/edgar/data/917851/000129281426005458/",
+     "d": "2026-12-07",
+     "u": "https://www.sec.gov/Archives/edgar/data/917851/000129281426005462/",
      "s": "",
      "src": "edgar",
      "k": "reg",
@@ -3257,6 +3266,15 @@
    "rank": 99,
    "items": [
     {
+     "t": "嘉能可下调铜矿前景，但预计2027年产量将回升",
+     "d": "2026-12-07",
+     "u": "https://www.mining.com/glencore-trims-copper-outlook-but-eyes-output-rebound/",
+     "s": "今年早些时候，嘉能可与Orion CMC签署了一份谅解备忘录，涉及Mutanda Mining和Kamoto Copper Company的股权。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Glencore trims copper outlook but eyes output rebound in 2027"
+    },
+    {
      "t": "赞助的问答视频：嘉能可技术公司瞄准尾矿中的铜",
      "d": "2026-11-30",
      "u": "https://www.mining.com/joint-venture/sponsored-qa-video-glencore-technology-targets-copper-in-tailings/",
@@ -3336,15 +3354,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Glencore clears key hurdle for Peru copper expansion"
-    },
-    {
-     "t": "嘉能可股票在ASX首次亮相时交易更高，因为投资者关注铜",
-     "d": "2026-10-14",
-     "u": "https://www.mining.com/web/glencore-shares-trade-higher-on-asx-debut-as-investors-eye-copper/",
-     "s": "Nagle上周告诉记者，在澳大利亚加深本地业务，生产煤炭、铜、锌、铅和镍，可能会产生业务运营……",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Glencore shares trade higher on ASX debut as investors eye copper"
     }
    ]
   },
@@ -3544,6 +3553,6 @@
   "hk": 2,
   "foreign": 13,
   "total": 43,
-  "items": 354
+  "items": 355
  }
 }
