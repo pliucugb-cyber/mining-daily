@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-11",
   "note": "唯一数据源。manual=人工维护（fetch_conferences.py 永不覆盖/删除）；auto=自动抓取（脚本重写）。conference-data.js 由本文件生成，勿直接改。",
   "manual": [
     {
@@ -409,6 +409,30 @@
       "src": "geosociety"
     },
     {
+      "t": "第六届全国循环经济与减污降碳大会召开",
+      "s": "",
+      "e": "",
+      "p": "",
+      "o": "中国有色金属报",
+      "tag": "会议",
+      "u": "https://www.cnmn.com.cn/ShowNews1.aspx?id=475975",
+      "note": "有色行业会议/年会/展会预告，标题常自带日期与地点",
+      "v": "tbd",
+      "src": "cnmn_expo"
+    },
+    {
+      "t": "2026年中国再生铜产业绿色发展大会召开",
+      "s": "",
+      "e": "",
+      "p": "",
+      "o": "中国有色金属报",
+      "tag": "会议",
+      "u": "https://www.cnmn.com.cn/ShowNews1.aspx?id=475927",
+      "note": "有色行业会议/年会/展会预告，标题常自带日期与地点",
+      "v": "tbd",
+      "src": "cnmn_expo"
+    },
+    {
       "t": "2027 SMM贵金属年会暨金银产业峰会",
       "s": "",
       "e": "",
@@ -560,18 +584,6 @@
       "o": "中国有色金属报",
       "tag": "会议",
       "u": "https://www.cnmn.com.cn/ShowNews1.aspx?id=474462",
-      "note": "有色行业会议/年会/展会预告，标题常自带日期与地点",
-      "v": "tbd",
-      "src": "cnmn_expo"
-    },
-    {
-      "t": "第三届全国稀有金属特种材料技术交流会”将于10月16-18日在宁夏·银川市召开",
-      "s": "",
-      "e": "",
-      "p": "",
-      "o": "中国有色金属报",
-      "tag": "会议",
-      "u": "https://www.cnmn.com.cn/ShowNews1.aspx?id=474387",
       "note": "有色行业会议/年会/展会预告，标题常自带日期与地点",
       "v": "tbd",
       "src": "cnmn_expo"
