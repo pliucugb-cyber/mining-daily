@@ -1,8 +1,25 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-08T10:59:27+08:00",
-  "count": 12,
+  "updated_at": "2026-12-09T09:52:11+08:00",
+  "count": 13,
   "news": [
+    {
+      "id": "10dc280ba758",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225713602.PDF",
+      "title": "关于对外投资形成关联交易的进展公告",
+      "source": "巨潮资讯网·锡装股份",
+      "orig_date": "12-09",
+      "orig_date_full": "2026-12-09",
+      "report_date": "2026-12-09",
+      "category": "并购与投资",
+      "company": "锡装股份",
+      "sec_code": "001332",
+      "ma_type": "对外投资",
+      "summary": "锡装股份（001332）披露《关于对外投资形成关联交易的进展公告》，涉及对外投资。",
+      "tags": [
+        "并购"
+      ]
+    },
     {
       "id": "f56d3eb0d10c",
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225711251.PDF",
