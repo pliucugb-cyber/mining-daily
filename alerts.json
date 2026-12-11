@@ -1,25 +1,8 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-11",
  "has_history": true,
  "history_days": 14,
- "alerts": [
-  {
-   "commodity": "白银",
-   "market": "上金所 Ag(T+D)",
-   "move": "+5.73%",
-   "severity": "high",
-   "detail": "白银（上金所 Ag(T+D)）最新收报 10,852.00，单日 +5.73%（数据日期 2026-12-07）。",
-   "type": "price"
-  },
-  {
-   "commodity": "上海金",
-   "market": "上金所 Au99.99",
-   "move": "+3.17%",
-   "severity": "medium",
-   "detail": "上海金（上金所 Au99.99）最新收报 809.12，单日 +3.17%（数据日期 2026-12-07）。",
-   "type": "price"
-  }
- ],
- "summary": "今日异动 2 项：白银 +5.73%（上金所 Ag(T+D)）；上海金 +3.17%（上金所 Au99.99）。",
- "max_severity": "high"
+ "alerts": [],
+ "summary": "15 个品种单日涨跌幅均未超过 3%，无显著异动。",
+ "max_severity": "none"
 }

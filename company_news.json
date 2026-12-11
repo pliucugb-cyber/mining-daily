@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08",
+ "updated_at": "2026-12-11",
  "companies": [
   {
    "name": "紫金矿业",
@@ -18,6 +18,27 @@
    "rank": 1,
    "items": [
     {
+     "t": "紫金矿业获伦敦矿业投资大会“矿业公司最佳可持续发展倡议”奖",
+     "d": "2026-12-09",
+     "u": "https://www.zjky.cn/news/news-detail-123057.htm",
+     "s": "电动化是紫金矿业推进降碳的重要路径。与单纯外采设备不同，紫金矿业构建起以紫金龙净为主体，覆盖绿电、电芯、电池包与储能系统、充换电设施以及大型纯电矿卡研发制造的新能源产业链，其自主研发的150吨级纯电矿卡已实现商业化交付。",
+     "k": "news"
+    },
+    {
+     "t": "“铜娃娃”何以长成“压舱石”",
+     "d": "2026-12-07",
+     "u": "https://www.zjky.cn/news/news-detail-123056.htm",
+     "s": "技术每前进一步，压舱石就厚重一分。作为公司铜板块的主力矿山，西藏巨龙铜矿已实现多种吨位类型无人矿卡与有人矿卡的高效混行、混卸，知不拉矿区60台无人矿卡已常态化运行近一年，作业效率约为人工操作的90%。朱诺铜矿从设计阶段就按照智慧矿山标准建设，今年底投产后将全面启用电动无人矿卡。",
+     "k": "news"
+    },
+    {
+     "t": "院士谈“新” | 吴明红：紫金携手福大 共拓绿色氢能新赛道",
+     "d": "2026-12-07",
+     "u": "https://www.zjky.cn/news/news-detail-123055.htm",
+     "s": "",
+     "k": "news"
+    },
+    {
      "t": "从填补空白到反向出海，紫金龙净纯电矿卡规模化应用提速",
      "d": "2026-12-04",
      "u": "https://www.zjky.cn/news/news-detail-123053.htm",
@@ -25,38 +46,17 @@
      "k": "news"
     },
     {
-     "t": "院士谈“新”| 王国法：以数字技术赋能紫金矿业新质生产力发展",
-     "d": "2026-11-30",
-     "u": "https://www.zjky.cn/news/news-detail-123049.htm",
-     "s": "",
-     "k": "news"
-    },
-    {
-     "t": "紫金矿业连续五年入选港股“综合实力100强”",
-     "d": "2026-11-30",
-     "u": "https://www.zjky.cn/news/news-detail-123048.htm",
-     "s": "11月26日，2026香港财富管理高峰论坛暨第十三届“港股100强”颁奖典礼在香港举行。紫金矿业再度入选“综合实力100强”主榜单，位列第17位，较上年跃升8位。这已是公司连续第五年荣登该榜，进一步巩固港股全球矿业龙头的标杆地位。",
-     "k": "news"
-    },
-    {
-     "t": "说图08 | 翠拥博尔城",
-     "d": "2026-11-27",
-     "u": "https://www.zjky.cn/news/news-detail-123045.htm",
-     "s": "2018年来，塞紫铜按“边生产边修复”推进治理，植绿复垦与清污治河同步，累计复垦绿化448公顷，种植苗木140.3万株。从Robule“红湖”治理，到VK尾矿库干滩覆土植绿，再到博尔老排土场生态恢复，博尔市的“翠绿”，随时间一点一点生长起来。",
-     "k": "news"
-    },
-    {
-     "t": "院士谈“新”丨唐菊兴：紫金物探助力全国新一轮找矿突破",
-     "d": "2026-11-25",
-     "u": "https://www.zjky.cn/news/news-detail-123044.htm",
-     "s": "",
-     "k": "news"
-    },
-    {
      "t": "说图09丨从泥泞到坦途",
      "d": "2026-09-14",
      "u": "https://www.zjky.cn/news/news-detail-123054.htm",
      "s": "雨后的苏里南巴林索埃拉村空气格外清新，一群人沿着新铺的碎石路行走：一辆黑色越野车从路旁平稳驶过，重点路段新装了反光标杆，他们正在检验巴林索埃拉约10公里社区道路修缮情况。",
+     "k": "news"
+    },
+    {
+     "t": "说图10 | 老手艺，熬出甜蜜新事业",
+     "d": "2026-03-12",
+     "u": "https://www.zjky.cn/news/news-detail-123058.htm",
+     "s": "在武里蒂卡，矿山和社区是共生共荣的好邻居。大陆黄金把农民们的愿景视为融合发展的核心要素，累计投入超过122亿哥伦比亚比索（约合400万美元），用于 潘内拉 等 城乡农业生产项目落地、矿区周边的基础设施建设和区域发展提速。",
      "k": "news"
     }
    ]
@@ -145,6 +145,90 @@
    "rank": 11,
    "items": [
     {
+     "t": "金隆铜业智慧安全警示教育基地正式投用",
+     "d": "2026-12-11",
+     "u": "http://www.tlys.cn/news.aspx?cid=26811&classid=383",
+     "s": "日前，金隆铜业智慧安全警示教育基地正式建成投用。该基地融合虚拟现实、智能交互、实物仿真、5D动感影音等技术，将安全学习、情景体验、实操实训、考核评价融为一体。",
+     "k": "news"
+    },
+    {
+     "t": "铜冠电工谋划2027年工作",
+     "d": "2026-12-11",
+     "u": "http://www.tlys.cn/news.aspx?cid=26810&classid=383",
+     "s": "一是持续深化精细化管理，深入推进机械化换人、自动化减人；优化原料结构，提高废铜添加比例，多措并举压降能耗和采购成本。二是坚持产品创新，强化市场开拓，加大新品研发力度，重点开发高附加值漆包线，开拓电抗器、变压器产品新赛道；持续拓展海外业务，培育新的销售增长点。",
+     "k": "news"
+    },
+    {
+     "t": "矿产资源中心开展钻探工技术比武活动",
+     "d": "2026-12-11",
+     "u": "http://www.tlys.cn/news.aspx?cid=26809&classid=383",
+     "s": "日前，矿产资源中心紧扣岗位实际，组织开展钻探工技术比武活动。本次比武覆盖钻探基础知识、设备维修保养、故障判断、安全管理等内容，既考理论功底，也考实战本领。下一步，该中心将坚持以赛促学、以学促练、以练促用，持续提升钻探队伍整体技能水平。",
+     "k": "news"
+    },
+    {
+     "t": "米拉多铜矿获厄瓜多尔国家级环保荣誉认证",
+     "d": "2026-12-10",
+     "u": "http://www.tlys.cn/news.aspx?cid=26807&classid=383",
+     "s": "日前，厄瓜多尔水权部向米拉多铜矿颁发“蓝点”认证，该矿成为厄瓜多尔首个获得该项认证的矿业公司。水权部有关负责人充分肯定了米拉多铜矿在水资源管理以及污染防治方面取得的成效，希望该矿持续发挥行业示范作用，努力成为水资源管理领域的国际标杆。",
+     "k": "news"
+    },
+    {
+     "t": "铜冠冶化加强青年人才培养工作",
+     "d": "2026-12-10",
+     "u": "http://www.tlys.cn/news.aspx?cid=26806&classid=383",
+     "s": "一是召开人才工作调研会和青年员工座谈会，开展大学生员工成长现状与培养需求调查，收集人才培养优化建议，进一步明确后续人才工作重点。二是坚持“一人一计划”原则，制定完善人才培养实施方案，明确培养目标、职责分工、具体要求、考核计划，确保人才培养工作有序推进。",
+     "k": "news"
+    },
+    {
+     "t": "安庆铜矿、天马山矿等开展宪法宣传周活动",
+     "d": "2026-12-10",
+     "u": "http://www.tlys.cn/news.aspx?cid=26805&classid=383",
+     "s": "日前，安庆铜矿、天马山矿、动力厂以弘扬宪法精神为抓手，扎实开展宪法宣传周活动，积极引导干部职工不断增强法治自觉，为企业持续健康发展营造良好法治环境。",
+     "k": "news"
+    },
+    {
+     "t": "矿产资源中心完成刺山探矿井工程地质勘探孔施工",
+     "d": "2026-12-09",
+     "u": "http://www.tlys.cn/news.aspx?cid=26800&classid=383",
+     "s": "日前，刺山探矿井工程地质勘探孔顺利完成施工、圆满闭孔。该孔孔身轨迹顺直、垂直度高，孔斜控制优于规范限值，成孔质量满足设计及规范要求。本次施工，为刺山矿区摸清地下水赋存规律、开展水害防治和安全生产提供有力技术支撑。",
+     "k": "news"
+    },
+    {
+     "t": "冬瓜山铜矿生产运营管控中心建成投用",
+     "d": "2026-12-09",
+     "u": "http://www.tlys.cn/news.aspx?cid=26801&classid=383",
+     "s": "日前，冬瓜山铜矿生产运营管控中心正式建成投用，标志着该矿“集中管控、稳定可靠、本质安全、减人提效”智能化管控体系全面落地。作为智能矿山重点示范场景，该中心以“一张网、一块屏、一平台”打造矿山智控中枢，实现生产数据集中接入、统一调度。",
+     "k": "news"
+    },
+    {
+     "t": "米拉多铜矿加强海外青年员工培养",
+     "d": "2026-12-09",
+     "u": "http://www.tlys.cn/news.aspx?cid=26799&classid=383",
+     "s": "一是强化思想引领，引导青年员工厚植爱党、爱国、爱社会主义情感，凝聚奋进力量。二是强化能力培养，提升青年员工综合素质，锤炼过硬本领，为海外业务发展储备人才。三是强化实践锻炼，激发青年岗位建功活力，鼓励青年员工在重点项目建设和技术攻关中勇挑重担，在国际化发展中成长成才。",
+     "k": "news"
+    },
+    {
+     "t": "金隆铜业完成银锭主动监测现场取样工作",
+     "d": "2026-12-08",
+     "u": "http://www.tlys.cn/news.aspx?cid=26793&classid=383",
+     "s": "日前，金隆铜业依据伦敦金银市场协会（LBMA）《合格交割规则》要求，圆满完成三年一度银锭主动监测（PAM）现场取样工作。本次工作，进一步验证了该公司银锭浇铸、取样及质量管理流程的合规性，为持续满足LBMA合格交割要求、维护产品市场信誉提供了坚实保障。",
+     "k": "news"
+    },
+    {
+     "t": "产业研究院开展反“三违”集中攻坚专项行动",
+     "d": "2026-12-08",
+     "u": "http://www.tlys.cn/news.aspx?cid=26792&classid=383",
+     "s": "一是压实全员职责，聚焦现场作业、安全管理两大类别违章行为，划定整治清单，细化工作任务，实现整改闭环。二是坚持严管严治，采用现场核查与视频抽查相结合的方式，开展每周联合大检查和部门日常排查，从严处罚查实的“三违”行为。",
+     "k": "news"
+    },
+    {
+     "t": "铜冠电工抓好防寒防冻工作",
+     "d": "2026-12-08",
+     "u": "http://www.tlys.cn/news.aspx?cid=26791&classid=383",
+     "s": "一是夯实物资保障基础。提前摸排防寒防冻实际需求，配齐融雪防滑、消防应急等物资，规范分区存放，常态化盘点补充，确保随调随用。二是筑牢设备防冻防线。聚焦供配电等关键设施，落实保温包裹、防护封堵措施，加大重点部位巡检力度，及时消除设备冻堵隐患。三是抓实隐患闭环治理。",
+     "k": "news"
+    },
+    {
      "t": "安庆铜矿加强防寒防冻工作",
      "d": "2026-12-07",
      "u": "http://www.tlys.cn/news.aspx?cid=26789&classid=383",
@@ -156,90 +240,6 @@
      "d": "2026-12-07",
      "u": "http://www.tlys.cn/news.aspx?cid=26787&classid=383",
      "s": "日前，金隆铜业组织约100名党员干部及关键风险岗位人员赴铜陵市党性党风党纪教育馆接受现场教育，积极引导党员干部和关键风险岗位人员知敬畏、存戒惧、守底线，切实筑牢拒腐防变思想堤坝。",
-     "k": "news"
-    },
-    {
-     "t": "产业研究院通过国家高新技术企业复审",
-     "d": "2026-12-04",
-     "u": "http://www.tlys.cn/news.aspx?cid=26783&classid=383",
-     "s": "日前，产业研究院通过国家高新技术企业复审，成功延续高新技术企业资质。近年来，产业研究院不断加大研发投入，在关键技术攻关、人才引进、产学研协同、成果孵化等方面取得积极成效，累计授权专利与软件著作权114项，承担省部级以上重点科研项目4项，获得省部级以上科技进步奖8项，多项成果实现转化落地。",
-     "k": "news"
-    },
-    {
-     "t": "天马山矿强化物资库存管理",
-     "d": "2026-12-04",
-     "u": "http://www.tlys.cn/news.aspx?cid=26782&classid=383",
-     "s": "一是部署库存目标，召开二级库存常态化管控工作部署会，明确年底物资库存下降的目标任务与具体措施。二是聚焦二级库管理薄弱环节，抓实库房安全治理，为年末资产盘点筑牢基础。三是健全工作机制，做好月度报送和季度盘点，规范账实管理和物资收发流程，稳步推进库房标准化建设。",
-     "k": "news"
-    },
-    {
-     "t": "铜冠铜箔信息披露获A评级并入选创业板50指数",
-     "d": "2026-12-03",
-     "u": "http://www.tlys.cn/news.aspx?cid=26778&classid=383",
-     "s": "日前，深圳证券交易所公布深市上市公司2025-2026年度信息披露工作评价结果，铜冠铜箔首次获得“A”（优秀）评级，并被调入创业板50成份指数样本股。下一步，该公司将持续完善现代化治理体系，精进信息披露工作，深化投资者关系管理，严守合规底线，不断提高发展质量。",
-     "k": "news"
-    },
-    {
-     "t": "庐江矿业完成年终设备检修",
-     "d": "2026-12-03",
-     "u": "http://www.tlys.cn/news.aspx?cid=26777&classid=383",
-     "s": "日前，庐江矿业坚持提前部署、统筹调度，切实强化全过程现场安全管理与检修质量管控，安全高效完成年终设备检修工作。本次检修为期3天，涉及93个检修项目，重点围绕球磨机、半自磨机筒体衬板更换、主井箕斗更换、压滤机尾板改造等项目展开，为生产系统稳定运行筑牢基础。",
-     "k": "news"
-    },
-    {
-     "t": "金威铜业加强档案管理",
-     "d": "2026-12-03",
-     "u": "http://www.tlys.cn/news.aspx?cid=26776&classid=383",
-     "s": "一是压实归档责任，加强归档指导，严格落实归档时限与质量要求，确保各类档案收集齐全、整理规范。二是健全管理机制，加强档案“收、管、存、用”全流程管控，提升档案管理标准化、规范化水平。三是绷紧安全之弦，严格执行库房日常巡查排查制度，扎实做好档案安全保障各项工作。",
-     "k": "news"
-    },
-    {
-     "t": "检测研究中心一标准获全国技术标准优秀奖三等奖",
-     "d": "2026-12-02",
-     "u": "http://www.tlys.cn/news.aspx?cid=26770&classid=383",
-     "s": "日前，检测中心参与制定的标准《镍化学分析方法（第2、5、8部分）》获2026年度全国有色金属标准化技术委员会技术标准优秀奖三等奖。",
-     "k": "news"
-    },
-    {
-     "t": "冬瓜山铜矿探矿施工跑出加速度",
-     "d": "2026-12-02",
-     "u": "http://www.tlys.cn/news.aspx?cid=26769&classid=383",
-     "s": "今年以来，冬瓜山铜矿聚焦探矿增储、资源接替目标，采取多项有效措施，打出系列组合拳，全力推动重点探矿工程提速增效。近日，大团山顶沿矿段-580至-1100详查重点坑探巷道较计划提前2个月贯通。一是充分发挥自有队伍调度灵活、响应快速的优势，主动攻坚啃硬；",
-     "k": "news"
-    },
-    {
-     "t": "金冠铜业牵头的一项标准正式发布实施",
-     "d": "2026-12-02",
-     "u": "http://www.tlys.cn/news.aspx?cid=26768&classid=383",
-     "s": "日前，由金冠铜业牵头起草的团体标准《铜冶炼渣选矿含砷尾渣处理与资源化利用技术规范》（T/CIECCPA 181—2026）正式发布并全面实施。",
-     "k": "news"
-    },
-    {
-     "t": "金冠铜业、金新铜业通过海关高级认证现场评审",
-     "d": "2026-12-01",
-     "u": "http://www.tlys.cn/news.aspx?cid=26764&classid=383",
-     "s": "日前，经营贸易中心严格按照海关总署新版高级认证标准，主动对接合肥海关、铜陵海关相关部门，扎实做好金冠铜业、金新铜业海关高级认证现场评审有关工作。本次评审通过，有效推动集团公司海关信用优势向冶炼板块延伸，为稳定进口大宗原料、降低外贸通关成本奠定坚实基础。",
-     "k": "news"
-    },
-    {
-     "t": "安庆铜矿应用无人机助力井下采区探查",
-     "d": "2026-12-01",
-     "u": "http://www.tlys.cn/news.aspx?cid=26763&classid=383",
-     "s": "日前，针对井下采区形态复杂、部分区域人员难以进入等实际情况，安庆铜矿利用无人机对采空区内部矿石结构进行精细化探查，在有效规避安全风险的同时，进一步扩大巡检视野，为残矿资源评估和安全生产管理提供直观、可靠的数据支撑。",
-     "k": "news"
-    },
-    {
-     "t": "铜冠铜箔多措并举冲刺四季度",
-     "d": "2026-12-01",
-     "u": "http://www.tlys.cn/news.aspx?cid=26762&classid=383",
-     "s": "一是拓市场优经营，深化龙头合作，做大高阶产品供货，压减低附加值订单，优化海外布局，严控“两金”，做好信披与市值管理。二是守底线防风险，落实全员安全生产责任制，强化风险辨识、隐患排查清单化管理和外协一体化管控，持续视频查“三违”，完善应急体系。",
-     "k": "news"
-    },
-    {
-     "t": "冬瓜山铜矿、庐江矿业等开展消防宣传月活动",
-     "d": "2026-11-30",
-     "u": "http://www.tlys.cn/news.aspx?cid=26760&classid=383",
-     "s": "日前，冬瓜山铜矿、庐江矿业、金威铜业、矿产资源中心紧扣“全民消防、生命至上—提高自防自救能力”主题，认真做好宣传教育、应急演练、隐患查改等工作，积极组织开展消防宣传月活动，切实增强全员消防安全意识和自防自救能力 。",
      "k": "news"
     }
    ]
@@ -261,6 +261,69 @@
    "rank": 19,
    "items": [
     {
+     "t": "云南铜业股份有限公司 关于回购股份事项前十名股东及前十名无限售条件股东持股情况的公告",
+     "d": "2026-12-09",
+     "u": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcnsey2453511.shtml",
+     "s": "本公司及董事会全体成员保证信息披露的内容真实、准确、完整，没有虚假记载、误导性陈述或重大遗漏。 云南铜业股份有限公司（以下简称公司）于2026年12月7日召开第十届董事会第十九次会议，审议通过了《关于回购公司股份方案的议案》。同意公司...",
+     "k": "news"
+    },
+    {
+     "t": "云南铜业回购注销缩股本，溢价六成传递低估信号",
+     "d": "2026-12-08",
+     "u": "https://finance.sina.com.cn/stock/bxjj/2026-12-08/doc-inkcmkmi3055610.shtml",
+     "s": "炒期货上新浪、实时行情信息全。云南铜业发布 《关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告》。查看公告ID原文&gt;&gt;回购执行与战略意图公司拟以1至2亿元集中竞价回购，预计占总股本0.21%至0.42%，回购股份全部注销并减少注册资本，核心意图...",
+     "k": "news"
+    },
+    {
+     "t": "云南铜业，利好！拟最高2亿元回购，并全部注销，年内股价跌近四成",
+     "d": "2026-12-07",
+     "u": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcisah6463918.shtml",
+     "s": "每经记者｜黄胜 每经编辑｜黄博文 12月7日晚间，云南铜业（000878.SZ，股价12.17元）发布回购股份方案公告，计划使用自有资金及自筹资金，通过集中竞价交易方式回购公司A股股份...",
+     "k": "news"
+    },
+    {
+     "t": "云南铜业：拟斥资1.00亿元至2.00亿元回购公司股份",
+     "d": "2026-12-07",
+     "u": "https://finance.sina.com.cn/roll/2026-12-07/doc-inkcimun3339537.shtml",
+     "s": "来源：上海证券报·中国证券网上证智讯 12月7日，云南铜业发布公告称，公司于2026年12月7日召开第十届董事会第十九次会议，审议通过《关于回购公司股份方案的议案》。公司拟通过深交所交易系统以集中竞价交易方式回购公司股份，回购价格不超过19...",
+     "k": "news"
+    },
+    {
+     "t": "云南铜业：拟斥资1亿至2亿元回购股份",
+     "d": "2026-12-07",
+     "u": "https://finance.sina.com.cn/roll/2026-12-07/doc-inkcimuf3346161.shtml",
+     "s": "来源：上海证券报·中国证券网上证报中国证券网讯（记者 骆民）云南铜业公告，公司拟通过深交所交易系统以集中竞价交易方式进行股份回购，回购的股份将全部注销并减少公司注册资本。本次回购资金总额不超过2亿元，不低于1亿元，回购价格不超过19.53元...",
+     "k": "news"
+    },
+    {
+     "t": "云南铜业：关于召开2026年第四次临时股东会的通知",
+     "d": "2026-12-07",
+     "u": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-07/doc-inkcimvc6987353.shtml",
+     "s": "证券日报网讯12月7日，云南铜业发布公告称，公司将于2026年12月23日召开2026年第四次临时股东会。（文章来源：证券日报）...",
+     "k": "news"
+    },
+    {
+     "t": "云南铜业(000878.SZ)拟1亿元至2亿元回购公司股份",
+     "d": "2026-12-07",
+     "u": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-07/doc-inkcifni3441226.shtml",
+     "s": "云南铜业(000878.SZ)发布公告，公司拟通过深交所交易系统以集中竞价交易方式进行股份回购，回购的股份将全部注销并减少公司注册资本。回购价格不超过19.53元/股(含)，回购资金总额不超过2亿元(含)，不低于1亿元(含)。...",
+     "k": "news"
+    },
+    {
+     "t": "云南铜业：拟1亿元—2亿元回购公司股份",
+     "d": "2026-12-07",
+     "u": "https://finance.sina.com.cn/roll/2026-12-07/doc-inkcifpf7021753.shtml",
+     "s": "人民财讯12月7日电，云南铜业(000878)12月7日公告，拟以1亿元—2亿元回购公司股份，用于注销并减少公司注册资本，回购价格不超过19.53元/股（含）。...",
+     "k": "news"
+    },
+    {
+     "t": "云南铜业(000878.SZ)：拟回购1亿元-2亿元公司股份",
+     "d": "2026-12-07",
+     "u": "https://finance.sina.com.cn/stock/bxjj/2026-12-07/doc-inkcifnq3338680.shtml",
+     "s": "格隆汇12月7日丨云南铜业(000878.SZ)公布，拟回购资金总额不超过人民币2亿元（含），不低于人民币1亿元（含），回购价格区间不超过人民币19.53元/股，本次回购的股份将全部注销并减少公司注册资本。...",
+     "k": "news"
+    },
+    {
      "t": "五年笃行，云南铜业信息披露再获A级",
      "d": "2026-12-04",
      "u": "https://finance.sina.com.cn/stock/s/2026-12-04/doc-inkaxxmt2537381.shtml",
@@ -280,69 +343,6 @@
      "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-11-13/doc-iniyqfwf1247706.shtml",
      "s": "投资者提问：请问贵司就中矿国际托管到期后的后续安排是什么？以及贵司是否还有其他同业竞争资产有注入的预期？董秘回答(云南铜业SZ000878)：尊敬的投资者您好，感谢您对公司的关注。2026年6月，公司已与中国铜业续签《股权托管协议》，继续受...",
      "k": "news"
-    },
-    {
-     "t": "云南铜业：说明公司存货构成及相关销售安排",
-     "d": "2026-11-13",
-     "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-11-13/doc-iniyqfwi3668292.shtml",
-     "s": "尊敬的投资者您好，感谢您对公司的关注。公司存货主要包括原材料、在产品和库存商品，其中占比较大的为满足连续生产所必须的原材料和处于冶炼流程中的在产品，为保障连续生产所必需的流程性占用，其中原材料和在产品将随冶炼加工流程逐步转化为最终产品并实现销售，库存商品按正常销售节奏出售。",
-     "k": "news"
-    },
-    {
-     "t": "云南铜业羊拉乡核桃油帮扶案例入选2026全球减贫伙伴研讨会推荐案例",
-     "d": "2026-11-13",
-     "u": "https://finance.sina.com.cn/stock/s/2026-11-13/doc-iniypzqm3720123.shtml",
-     "s": "（来源：云南铜业股份有限公司）11月11日，2026全球减贫伙伴研讨会在北京召开，本次会议由中国国际减贫中心、联合国粮食及农业组织等机构联合主办，会上正式发布第七届全球减贫案例征集活动推荐案例名单。中铝集团报送的2个案例从31个国家和地区投...",
-     "k": "news"
-    },
-    {
-     "t": "云南铜业：关于召开2026年第三次临时股东会的通知",
-     "d": "2026-11-11",
-     "u": "https://finance.sina.com.cn/stock/relnews/cn/2026-11-11/doc-iniykqvx2258732.shtml",
-     "s": "郑重声明：东方财富发布此内容旨在传播更多信息，与本站立场无关，不构成投资建议。据此操作，风险自担。 ...",
-     "k": "news"
-    },
-    {
-     "t": "云南铜业：凉山矿业相关股份已完成注入",
-     "d": "2026-10-30",
-     "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-10-30/doc-iniwzazt8199084.shtml",
-     "s": "云南铜业 2026年三季报呈现出一个表面高增、内里承压的结构：Q3单季归母净利润同比+143.77%，但环比Q2大幅下滑约42%，扣非净利环比降幅也接近43%。",
-     "k": "news"
-    },
-    {
-     "t": "云南铜业前三季度归母净利润同比增长47.86%",
-     "d": "2026-10-29",
-     "u": "https://finance.sina.com.cn/stock/s/2026-10-29/doc-iniwwaxf5385967.shtml",
-     "s": "（来源：云南铜业股份有限公司）云南铜业近日发布2026年第三季度报告。前三季度，公司实现营业收入1638.55亿元，同比增长24.78%；归母净利润26.0亿元，同比增长47.86%，核心经营指标延续了稳中向好、进中提质的发展态势。今年以来...",
-     "k": "news"
-    },
-    {
-     "t": "云南铜业：前三季度减值为存货跌价准备依据充分合规",
-     "d": "2026-10-28",
-     "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-10-28/doc-iniwukpz5974217.shtml",
-     "s": "投资者提问：目前铜价还处于历史高位，工作在三季报中却大幅减值，请问减值的依据是什么？董秘回答(云南铜业SZ000878)：尊敬的投资者您好，感谢您对公司的关注。公司前三季度计提的减值主要为存货跌价准备。存货按成本与可变现净值孰低计量，当成本...",
-     "k": "news"
-    },
-    {
-     "t": "云南铜业：前三季营收增长24.78%，归母净利增长47.86%",
-     "d": "2026-10-27",
-     "u": "https://finance.sina.com.cn/stock/relnews/cn/2026-10-27/doc-iniwsmws6978278.shtml",
-     "s": "10月26日晚间，云南铜业(000878.SZ)发布三季报。2026年前三季度，公司营业收入1638.55亿元，同比增长24.78%；归属于上市公司股东的净利润26.00亿元，同比增长47.86%；扣非归母净利润25.18亿元，同比增长79...",
-     "k": "news"
-    },
-    {
-     "t": "云南铜业十大流通股东格局生变：北向资金等增持，迪庆开投等减持",
-     "d": "2026-10-27",
-     "u": "https://finance.sina.com.cn/stock/aiassist/sdltgdbh/2026-10-27/doc-iniwruys2087068.shtml",
-     "s": "10月27日消息，云南铜业公告显示，截止2026年9月30日，相较于上一报告期，十大流通股东发生了以下变化：2位股东增持，4位股东减持。增持的股东中，北向资金本期较上期自持股份增持23.2%至4476.37万股；南方有色金属ETF联接A本期...",
-     "k": "news"
-    },
-    {
-     "t": "云南铜业股份有限公司2026年第三季度报告",
-     "d": "2026-10-27",
-     "u": "https://finance.sina.com.cn/roll/2026-10-27/doc-iniwqtpi5126691.shtml",
-     "s": "证券代码：000878 证券简称：云南铜业 公告编号：2026-073本公司及董事会全体成员保证信息披露的内容真实、准确、完整，没有虚假记载、误导性陈述或重大遗漏。重要内容提示：1.董事会及董事、高级管理人员保证季度报告的真实、准确、完整...",
-     "k": "news"
     }
    ]
   },
@@ -359,42 +359,28 @@
    "news_url": "https://www.westmining.com/mtzx/xkxw/",
    "method": "html",
    "unreach": "",
-   "stale": true,
+   "stale": false,
    "rank": 16,
    "items": [
     {
-     "t": "湘和有色参与编制的团体标准正式发布实施",
-     "d": "2026-11-09",
-     "u": "https://www.westmining.com/mtzx/xkxw/202611/t20261109_34110.html",
-     "s": "湘和有色讯 近日，由中国商品学会组织评审发布，公司所属青海湘和有色金属有限责任公司作为起草单位参与编制的团体标准《锌冶炼铁渣富氧熔炼—烟化还原技术》（T/CS 582—2026）正式获批，并获颁团体标准起草证书。",
+     "t": "西矿玉龙茶亭矿业项目取得关键性资质突破",
+     "d": "2026-12-11",
+     "u": "https://www.westmining.com/mtzx/xkxw/202612/t20261211_34300.html",
+     "s": "自取得茶亭铜多金属矿探矿权以来， 项目团队高效推进勘查攻坚工作，历时四个月、完成超十万米钻探作业，精准探明矿区资源禀赋与矿体规模，为项目合规推进筑牢数据根基。此后项目历经勘探报告评审、多级合规审核等全流程严谨工作，顺利通过自然资源主管部门全方位核验。",
      "k": "news"
     },
     {
-     "t": "罗东川：更大力度推动稳增长和高质量发展 为实现全年目标任务提供有力支撑",
-     "d": "2026-10-28",
-     "u": "https://www.westmining.com/mtzx/xkxw/202610/t20261028_34076.html",
-     "s": "10月9日上午，省委书记罗东川在西宁市城中区、甘河工业园区调研重大项目和经济稳增长工作时强调，要深入贯彻习近平总书记对青海工作重大要求，全面落实党中央决策部署和省委工作要求，完整准确全面贯彻新发展理念，统筹稳投资、促消费、强产业、抓政策，狠抓重大项目推进，强化对重点地区、行业、企业支持帮扶力度，锚定…",
+     "t": "西部矿业工匠学院正式授牌落地",
+     "d": "2026-12-11",
+     "u": "https://www.westmining.com/mtzx/xkxw/202612/t20261211_34298.html",
+     "s": "近日，在省总工会举行的全省产业工人队伍建设改革联席会议上进行工匠学院授牌仪式，认定集团公司为“西部矿业工匠学院”，并获得20万元专项建设资金支持，标志着公司在推动产业工人培养方面迈入规范化、专业化、体系化新阶段。",
      "k": "news"
     },
     {
-     "t": "西矿集团召开安徽茶亭铜多金属矿采选工程可研报告评审会",
-     "d": "2026-10-28",
-     "u": "https://www.westmining.com/mtzx/xkxw/202610/t20261028_34075.html",
-     "s": "资源管理中心讯 近日，集团公司组织召开《安徽西矿玉龙茶亭矿业有限公司安徽省宣州区茶亭铜多金属矿（上长村矿段）采选工程可行性研究报告》评审会。集团公司党委书记、董事长王海丰参加会议。",
-     "k": "news"
-    },
-    {
-     "t": "筑牢合规根基 护航行稳致远｜西矿集团召开合规管理体系认证工作启动会",
-     "d": "2026-10-28",
-     "u": "https://www.westmining.com/mtzx/xkxw/202610/t20261028_34074.html",
-     "s": "宣传部讯 10月14日，公司召开合规管理体系认证工作启动会。会议深入学习贯彻习近平法治思想，落实国务院国资委穿透式监管及省国资委法治国企建设工作部署，标志着公司合规管理体系认证工作正式启动。",
-     "k": "news"
-    },
-    {
-     "t": "喜报｜青海铜业斩获2026年中国创新方法大赛青海区域赛二等奖！",
-     "d": "2026-10-28",
-     "u": "https://www.westmining.com/mtzx/xkxw/202610/t20261028_34072.html",
-     "s": "青海铜业讯 近日，2026年中国创新方法大赛青海区域赛落下帷幕，青海铜业有限责任公司参赛项目《基于TRIZ创新方法的铜冶炼污酸中铼资源高效回收技术》荣获二等奖，这是公司深耕科技创新、推进资源综合利用取得的又一项重要实践成果。",
+     "t": "西矿信息在第十一届“创客中国”中小企业创新创业大赛全国总决赛中荣获三等奖",
+     "d": "2026-12-07",
+     "u": "https://www.westmining.com/mtzx/xkxw/202612/t20261207_34276.html",
+     "s": "本届大赛围绕新型工业化和先进制造业重点领域，设置高端精密仪器与传感器、人工智能、商业航天、医药健康等专题赛道，推动地方政策与赛事激励机制有效联动，选育出一批高质量、易产业化的项目。西矿信息立足业务实际、自主选题攻关，以 “基于WMS的金属冶炼极板仓储及转运系统” 项目角逐高水平赛事。",
      "k": "news"
     }
    ]
@@ -498,7 +484,7 @@
    "origin": "official",
    "home": "https://www.chalco.com.cn/",
    "news_url": "https://www.chalco.com.cn/",
-   "method": "chrome",
+   "method": "html",
    "unreach": "spa",
    "stale": true,
    "rank": 2,
@@ -652,6 +638,13 @@
    "stale": false,
    "rank": 13,
    "items": [
+    {
+     "t": "云铝股份：将统筹考量分红及股份回购相关事项",
+     "d": "2026-12-09",
+     "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-12-09/doc-inkcpxzc4001160.shtml",
+     "s": "您好，首先感谢您对云铝股份的关心、支持和信任。公司充分理解您对近期股价表现的关切，也由衷感谢您对公司经营业绩和财务稳健性的认可。公司始终将维护投资者利益放在重要位置，近年来现金分红水平保持稳步提升，未来，公司会综合平衡当期分红和长期持续发展的关系，制定合理的利润分配方案，维护广大投资者的利益。",
+     "k": "news"
+    },
     {
      "t": "云铝股份：铝产品售价以铝基价加加工费形式确定",
      "d": "2026-12-04",
@@ -926,13 +919,6 @@
      "u": "https://www.chinagoldgroup.com/zghj/xwzx/mtgz/2026/9/I1551168483377545216.html",
      "s": "中国黄金集团党委副书记、董事覃荆文在开馆仪式上表示，黄金博物馆不只是一座静态文化展馆，更是承载历史、赋能产业的载体。未来将以馆为媒，持续丰富业态、优化体验，为工业文旅提供可复制、可推广经验。",
      "k": "news"
-    },
-    {
-     "t": "央广网| 吉林这座黄金博物馆 19日正式开门迎客",
-     "d": "2026-09-01",
-     "u": "https://www.chinagoldgroup.com/zghj/xwzx/mtgz/2026/9/I1551167097340428288.html",
-     "s": "黄金是沉淀千年的文化符号，是现代工业的战略材料，也是连接历史与未来的纽带。它见证了文明兴衰，助力了产业崛起，支援了革命建设，凝结成民族精神中独特的底色。",
-     "k": "news"
     }
    ]
   },
@@ -1023,7 +1009,7 @@
      "t": "湖南黄金披露深交所重组问询函核查回复 黄金天岳11宗矿业权整合估值合规性获确认",
      "d": "2026-11-05",
      "u": "https://finance.sina.com.cn/stock/aigc/wenxun/2026-11-05/doc-inixsvxn8740002.shtml",
-     "s": "该估值方式符合矿业权评估准则要求，且有A股同行业可比案例支撑，与 山东黄金 此前整合西岭金矿探矿权与三山岛采矿权的操作逻辑一致。经可行性研究论证，一体化开发后矿山达产年平均利润总额可达8.87亿元，不存在上市公司收购亏损矿业权的情况。",
+     "s": "2026-11-05 18:38 湖南黄金：回复深交所重组审核问询函",
      "k": "news"
     }
    ]
@@ -1067,9 +1053,9 @@
     },
     {
      "t": "天齐锂业《2026锂行业净零·增益白皮书》COP31预热，征集行业意见",
-     "d": "2026-11-18",
+     "d": "2026-11-19",
      "u": "https://www.tianqilithium.com/infoList.aspx?t=27&id=1130",
-     "s": "10月23日，联合国《生物多样性公约》第十七次缔约方大会（COP17）在亚美尼亚举行。会议期间，《采矿业生物多样性影响管理指南》正式发布。该指南是国内首份矿业生物多样性管理专项标准，由五矿商会牵头，联合野生生物保护学会（WCS）及天齐锂业等行业企业共同编制。",
+     "s": "近日，天齐锂业连续亮相两场联合国公约框架下的全球重要会议，一项标准、一本白皮书先后发布。 查看详情 ",
      "k": "news"
     },
     {
@@ -1126,6 +1112,13 @@
    "rank": 10,
    "items": [
     {
+     "t": "2026年“宪法宣传周”：树立宪法意识，维护宪法权威",
+     "d": "2026-12-07",
+     "u": "https://www.ganfenglithium.com/new_detail/id/215.html",
+     "s": "",
+     "k": "news"
+    },
+    {
      "t": "赣锋锂业《可持续发展之路》系列纪录短片正式上线",
      "d": "2025-05-26",
      "u": "https://www.ganfenglithium.com/new_detail/id/186.html",
@@ -1166,20 +1159,6 @@
      "u": "https://www.ganfenglithium.com/new_detail/id/180.html",
      "s": "在负极层面， 赣锋超薄锂带同样具备量产能力，可针对循环性能、加工性能、电化学稳定性等各类需求提供定制化解决方案。赣锋已实现300mm宽度的超宽幅超薄锂带量产，铜锂复合带中锂箔厚度可达到3微米。",
      "k": "news"
-    },
-    {
-     "t": "赣锋锂业推出长续航全地形机器人电池",
-     "d": "2025-05-26",
-     "u": "https://www.ganfenglithium.com/new_detail/id/179.html",
-     "s": "在阿西莫夫写出《机器人系列》的80年后，科幻作品中的机器人时代已在我们面前。四足机器人、人形机器人等新品层出不穷，具身智能产业发展不断提速，2025年《政府工作报告》中也明文指出：“大力发展智能机器人等新一代智能终端以及智能制造装备”。",
-     "k": "news"
-    },
-    {
-     "t": "赣锋锂业牵头制定的这项标准入选工信部标准应用推广典型案例",
-     "d": "2025-05-26",
-     "u": "https://www.ganfenglithium.com/new_detail/id/178.html",
-     "s": "近期，国家工信部发布2024年百项团体标准应用推广典型案例名单，由赣锋锂业主持制定的团体标准《锂盐加工行业绿色工厂评价要求》（T/CNIA0159-2022）经过专家层层遴选成功入选。",
-     "k": "news"
     }
    ]
   },
@@ -1199,6 +1178,13 @@
    "stale": false,
    "rank": 8,
    "items": [
+    {
+     "t": "华友钴业荣获中国上市公司协会4项年度奖项 近日，中国上市公司协会2026年度系列评选结果揭晓",
+     "d": "2026-12-07",
+     "u": "https://www.huayou.com/news/corporate-news/792",
+     "s": "公司将可持续发展理念深度融入产业链全流程，持续推进低碳技术攻关、供应链责任管理、社区共建共享，以产业一体化优势助力新能源产业链绿色转型，践行上市公司社会责任。",
+     "k": "news"
+    },
     {
      "t": "华友四维检测QC小组斩获“质量奥林匹克”ICQCC金奖 近日，第51届国际质量管理小组会议（ICQCC）在孟加拉国首都达卡召开",
      "d": "2026-12-01",
@@ -1298,6 +1284,13 @@
    "stale": false,
    "rank": 3,
    "items": [
+    {
+     "t": "北方稀土获评2026企业ESG创新成果",
+     "d": "2026-12-09",
+     "u": "https://finance.sina.com.cn/money/future/roll/2026-12-09/doc-inkcptsk5525799.shtml",
+     "s": "近日，\"2026企业ESG可持续发展大会\"在北京举行，北方稀土《从信息披露合规到价值创造的ESG管理跃升》获评\"2026企业ESG创新成果\"。作为稀土行业头部企业，北方稀土构建\"董事会—战略与ESG委员会—ESG工作组\"三级治理架构，连续四年披露ESG报告，中证指数、万得等评级最高提升至AAA。",
+     "k": "news"
+    },
     {
      "t": "北方稀土再获两项高端技术突破",
      "d": "2026-12-06",
@@ -1773,6 +1766,33 @@
    "rank": 27,
    "items": [
     {
+     "t": "人质危机之后，巴里克矿业帝国面临清算",
+     "d": "2026-12-10",
+     "u": "https://www.mining.com/web/barricks-mining-empire-faces-reckoning-after-hostage-crisis/",
+     "s": "此次袭击对巴里克估值的影响有限，因为其股价早已因金价暴跌而承压。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Barrick’s mining empire faces reckoning after hostage crisis"
+    },
+    {
+     "t": "巴里克矿场遇袭后，阿富汗和巴基斯坦的贸易受到冲击",
+     "d": "2026-12-09",
+     "u": "https://www.mining.com/web/afghanistan-pakistan-trade-strikes-after-barrick-mine-attack/",
+     "s": "“一架无人机被电子对抗措施击落，坠落在住宅区内。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Afghanistan, Pakistan trade strikes following Barrick mine attack"
+    },
+    {
+     "t": "巴基斯坦称，在巴里克矿场遇袭后，其在阿富汗境内打死了数十人",
+     "d": "2026-12-08",
+     "u": "https://www.mining.com/web/pakistan-says-it-killed-dozens-in-afghanistan-after-barrick-mine-attack/",
+     "s": "伊斯兰堡周一指责喀布尔应对周六发生的雷科迪克袭击事件负责。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack"
+    },
+    {
      "t": "巴里克价值80亿美元的黄金梦想面临1.36亿美元的终章",
      "d": "2026-12-07",
      "u": "https://www.mining.com/barricks-8b-south-america-gold-dream-faces-a-136m-final-chapter/",
@@ -1906,24 +1926,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Barrick’s Marquee gold project faces hazy study timing"
-    },
-    {
-     "t": "Barrick宣布为拟议的首次公开募股提交美国Barrick和S-1申请| B股新闻",
-     "d": "2026-11-10",
-     "u": "https://www.stocktitan.net/news/B/barrick-announces-american-barrick-and-s-1-filing-for-proposed-7aptt53vwfbg.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Barrick Announces American Barrick and S-1 Filing for Proposed Initial Public Offering | B Stock News"
-    },
-    {
-     "t": "Barrick计划于11月提交北美IPO申请",
-     "d": "2026-11-09",
-     "u": "https://www.mining.com/barrick-targets-november-filing-for-north-american-ipo/",
-     "s": "此次发行是在8月份与Newmont达成协议，为其内华达金矿合资企业做出贡献之后。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Barrick targets November filing for North American IPO"
     }
    ]
   },
@@ -1998,15 +2000,6 @@
      "t_en": "TDG Gold Corp. agrees to sell 51% interest in Aurora West Property to Freeport-McMoRan Mineral Properties Canada Inc. for C$110 million and to grant certain additional earn-in rights upon funding of C$80 million of expenditures and upon C$40 million cash payment"
     },
     {
-     "t": "强劲的铜价出现在矿工的季度业绩中，同时还有新的产能计划| FCX股票新闻",
-     "d": "2026-11-10",
-     "u": "https://www.stocktitan.net/news/ERO/strong-copper-prices-show-up-in-miners-quarterly-results-alongside-egezopm1abf9.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Strong Copper Prices Show Up in Miners' Quarterly Results Alongside New Capacity Plans | FCX Stock News"
-    },
-    {
      "t": "SEC 10-Q（季度报告）",
      "d": "2026-11-06",
      "u": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/",
@@ -2023,6 +2016,15 @@
      "k": "news",
      "src": "agg",
      "t_en": "Freeport Announces Plans to Boost U.S. Copper & Molybdenum Production | FCX Stock News"
+    },
+    {
+     "t": "Freeport 2026年第三季度和九个月财务和运营业绩发布于其网站| FCX股票新闻",
+     "d": "2026-10-27",
+     "u": "https://www.stocktitan.net/news/FCX/freeport-third-quarter-and-nine-month-2026-financial-and-operating-l58z387e0kn6.html",
+     "s": "",
+     "k": "news",
+     "src": "agg",
+     "t_en": "Freeport Third-Quarter and Nine-Month 2026 Financial and Operating Results Release Available on Its Website | FCX Stock News"
     },
     {
      "t": "图：格拉斯伯格斜坡加速延迟上的Freeport-McMoRan库存陨石坑",
@@ -2231,15 +2233,6 @@
    "stale": false,
    "rank": 30,
    "items": [
-    {
-     "t": "强劲的铜价出现在矿工的季度业绩中，同时还有新的产能计划| TECK股票新闻",
-     "d": "2026-11-10",
-     "u": "https://www.stocktitan.net/news/ERO/strong-copper-prices-show-up-in-miners-quarterly-results-alongside-egezopm1abf9.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Strong Copper Prices Show Up in Miners' Quarterly Results Alongside New Capacity Plans | TECK Stock News"
-    },
     {
      "t": "SEC 6-K（外资发行人报告）",
      "d": "2026-11-05",
@@ -2457,6 +2450,14 @@
    "rank": 31,
    "items": [
     {
+     "t": "新闻稿2026年12月7日雅保宣布将不再重启肯莫顿锂加工业务公司将继续探索",
+     "d": "2026-12-07",
+     "u": "https://www.albemarle.com/global/en/news/albemarle-announces-it-will-not-restart-kemerton-lithium-processing-operations",
+     "s": "2027年的预计产量不受影响，因为Kemerton已进入维护保养阶段。",
+     "k": "news",
+     "t_en": "Press Releases December 07, 2026 Albemarle Announces It Will Not Restart Kemerton Lithium Processing Operations Company continues to explore"
+    },
+    {
      "t": "新闻稿2026年11月4日Albemarle公布2026年第三季度业绩北卡罗来纳州夏洛特2026年11月4日",
      "d": "2026-11-04",
      "u": "https://www.albemarle.com/global/en/news/albemarle-reports-third-quarter-2026-results",
@@ -2487,14 +2488,6 @@
      "s": "Albemarle的下一代聚合物平台旨在帮助客户实现不断发展的性能和可持续发展目标。",
      "k": "news",
      "t_en": "Solutions September 29, 2026 SAYTEX ALERO®: Innovation that Starts with the Customer Albemarle's next-generation polymeric platform is desig"
-    },
-    {
-     "t": "新闻稿2026年9月3日Albemarle宣布首席执行官继任计划Ragnar",
-     "d": "2026-09-03",
-     "u": "https://www.albemarle.com/global/en/news/albemarle-announces-ceo-succession-plan",
-     "s": "Ragnar Udd被任命为总裁兼首席执行官，自2027年2月1日起生效Kent Masters担任北卡罗来纳州夏洛特市执行主席，",
-     "k": "news",
-     "t_en": "Press Releases September 03, 2026 Albemarle Announces CEO Succession Plan Ragnar Udd Appointed President and CEO, Effective February 1, 2027"
     },
     {
      "t": "在新闻中2026年3月31日锂化学见解：塑造先进橡胶材料锂化学是制作广告的基础",
@@ -2563,6 +2556,13 @@
    "stale": false,
    "rank": 99,
    "items": [
+    {
+     "t": "甘肃省铜铅锌资源高值高效利用创新联合体理...",
+     "d": "2026-12-08",
+     "u": "http://www.bynmc.com/xinwenzhongxin/jituanxinwen/20261208/092302091f4d6a05533.htm",
+     "s": "11月30日，甘肃省铜铅锌资源高值高效利用创新联合体理事会暨项目推进工作会在兰州召开，吹响创新联合打造甘肃省有色领域关键核心技术攻关重要平台的进军号。",
+     "k": "news"
+    },
     {
      "t": "白银有色集团股份有限公司2026年半年度报告摘要",
      "d": "2026-10-12",
@@ -2716,6 +2716,34 @@
    "rank": 99,
    "items": [
     {
+     "t": "大摩：维持五矿资源(01208)“增持”评级 目标价降至9.6港元",
+     "d": "2026-12-10",
+     "u": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-10/doc-inkcrskp8942851.shtml",
+     "s": "摩根士丹利发布研报称，五矿资源(01208)属具吸引力的增长故事，受惠于铜供应结构性紧张、Khoemacau可见产量增长，以及Las Bambas营运稳定性改善；2027年或开始派息，可成估值重估催化剂。该行重申“增持”评级，但将目标价由1...",
+     "k": "news"
+    },
+    {
+     "t": "大行评级｜大摩：五矿资源属具吸引力的增长故事，目标价降至9.6港元",
+     "d": "2026-12-10",
+     "u": "https://finance.sina.com.cn/stock/bxjj/2026-12-10/doc-inkcrskp8858615.shtml",
+     "s": "格隆汇12月10日｜摩根士丹利发表研报指，五矿资源属具吸引力的增长故事，受惠于铜供应结构性紧张、Khoemacau可见产量增长，以及Las Bambas营运稳定性改善；2027年或开始派息，可成估值重估催化剂。该行认为，公司正由高度...",
+     "k": "news"
+    },
+    {
+     "t": "大摩下调五矿资源目标价至9.6港元 重申增持评级",
+     "d": "2026-12-10",
+     "u": "https://finance.sina.com.cn/stock/estate/integration/2026-12-10/doc-inkcrnar8947046.shtml",
+     "s": "观点网讯：摩根士丹利发表研究报告，重申五矿资源（01208.HK）“增持”评级，将目标价由11.7港元下调至9.6港元。该行认为，五矿资源受惠于铜供应结构性紧张、Khoemacau可见产量增长及Las Bambas营运稳定性改善，2027年...",
+     "k": "news"
+    },
+    {
+     "t": "五矿资源(01208)：MLB与中国恩菲订立服务协议",
+     "d": "2026-12-08",
+     "u": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-08/doc-inkckhyt6769968.shtml",
+     "s": "五矿资源(01208)公布，于2026年12月7日，MLB与中国恩菲订立服务协议，由中国恩菲以位于Las Bambas的初级破碎机搬迁项目提供详细工程设计服务，从而提高选矿厂的处理能力。该服务协议将促进拟搬迁初级破碎机所需的详细工程设计工作...",
+     "k": "news"
+    },
+    {
      "t": "五矿资源拟调整巴西镍矿收购架构，推动5亿美元交易获批",
      "d": "2026-12-03",
      "u": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkavqee6354837.shtml",
@@ -2782,7 +2810,7 @@
      "t": "五矿资源(01208)第三季度铜总产量同比增长3%达13.12万吨",
      "d": "2026-10-14",
      "u": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-10-14/doc-inivevci8429743.shtml",
-     "s": "五矿资源(01208)发布公告，2026年第三季度，铜总产量(包括电解铜及铜精矿含铜)同比增长3%，达到13.12万吨，主要得益于Kinsevere及 Khoemacau产量提升。锌总产量同比下降5%，至5.59万吨，主要反映出Rosebe...",
+     "s": "2026-10-08 20:04 不通过就关停？五矿资源5亿美元并购何去何从？",
      "k": "news"
     },
     {
@@ -2810,6 +2838,13 @@
    "stale": false,
    "rank": 99,
    "items": [
+    {
+     "t": "中国有色矿业：通函及股东特别大会通告已发布，将于2026年12月29日举行股东特别大会",
+     "d": "2026-12-09",
+     "u": "https://finance.sina.com.cn/stock/bxjj/2026-12-09/doc-inkcppkq2363613.shtml",
+     "s": "中国有色矿业（01258.HK）于2026年12月8日向非登记股东发出通知，通函及股东特别大会通告已以中英文版本发布于香港交易所网站及公司网站。公司股东特别大会将于2026年12月29日上午10时正在香港湾仔港湾道1号香港万丽海景酒店M层会...",
+     "k": "news"
+    },
     {
      "t": "中国有色矿业：侍璐璐任董事会主席、执行董事、合规委员会主席等职",
      "d": "2026-12-01",
@@ -2843,6 +2878,33 @@
    "rank": 99,
    "items": [
     {
+     "t": "Franco-Nevada旗下公司将斥资27.5亿美元收购力拓的白银权益",
+     "d": "2026-12-09",
+     "u": "https://www.mining.com/web/franco-nevada-unit-to-pay-2-75-billion-for-rio-tinto-silver-stream/",
+     "s": "根据该协议，Franco-Nevada将从Kennecott获得95%的应付白银，直至交付9500万盎司，以及63.",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Franco-Nevada unit to pay $2.75 billion for Rio Tinto silver stream"
+    },
+    {
+     "t": "SEC 6-K（外资发行人报告）",
+     "d": "2026-12-09",
+     "u": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000047/",
+     "s": "",
+     "src": "edgar",
+     "k": "reg",
+     "t_en": ""
+    },
+    {
+     "t": "力拓投资29亿美元延长肯尼科特铜矿的开采寿命",
+     "d": "2026-12-08",
+     "u": "https://www.mining.com/rio-tinto-invests-2-9b-to-extend-kennecott-copper-mine-life/",
+     "s": "Kennecott是美国唯一一家完全一体化的铜业公司，占美国精炼铜产量的17%和采矿铜产量的12%。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Rio Tinto invests $2.9B to extend Kennecott copper mine life"
+    },
+    {
      "t": "力拓公布耗资超过2600万美元的皮尔巴拉环境战略",
      "d": "2026-12-07",
      "u": "https://www.mining.com/rio-tinto-unveils-26-million-plus-environmental-strategy-for-pilbara/",
@@ -2850,15 +2912,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Rio Tinto unveils $26 million-plus environmental strategy for Pilbara"
-    },
-    {
-     "t": "SEC 6-K（外资发行人报告）",
-     "d": "2026-12-01",
-     "u": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000045/",
-     "s": "",
-     "src": "edgar",
-     "k": "reg",
-     "t_en": ""
     },
     {
      "t": "力拓将首批锡曼杜铁矿石货物运往欧洲",
@@ -2949,24 +3002,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "CMRG agrees to new annual supply contract with Rio Tinto, sources say"
-    },
-    {
-     "t": "前英美资源集团高管力拓任命ICMM首位女性首席执行官",
-     "d": "2026-10-14",
-     "u": "https://www.mining.com/former-rio-tinto-anglo-american-executive-named-icmms-first-woman-ceo/",
-     "s": "ICMM表示， Cameron-Johansson是在经过“严格的竞争”遴选程序后被任命的。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Former Rio Tinto, Anglo American executive named ICMM’s first woman CEO"
-    },
-    {
-     "t": "力拓有望在第三季度铁矿石销售额高于预期后释放50 $的资本",
-     "d": "2026-10-13",
-     "u": "https://www.mining.com/web/rio-tinto-on-track-to-release-5-billion-in-capital-after-q3-iron-ore-sales-top-estimates/",
-     "s": "截至9月止的三个月内，这家全球最大的铁矿石生产商从其皮尔巴拉业务中销售了8570万吨铁矿石。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Rio Tinto on track to release $5 billion in capital after Q3 iron ore sales top estimates"
     }
    ]
   },
@@ -2986,6 +3021,24 @@
    "stale": false,
    "rank": 99,
    "items": [
+    {
+     "t": "Nutrien对必和必拓Jansen钾盐项目产能爬坡表示怀疑",
+     "d": "2026-12-10",
+     "u": "https://www.mining.com/nutrien-casts-doubt-on-bhps-jansen-potash-ramp-up/",
+     "s": "加拿大Nutrien（多伦多证券交易所、纽约证券交易所股票代码：NTR）是全球最大的钾肥生产商，该公司预计BHP（澳大利亚证券交易所、伦敦证券交易所、纽约证券交易所股票代码：BHP）在……时将遭遇运营挫折。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Nutrien casts doubt on BHP’s Jansen potash ramp-up"
+    },
+    {
+     "t": "必和必拓与智利斯彭斯铜矿达成劳资协议",
+     "d": "2026-12-10",
+     "u": "https://www.mining.com/bhp-secures-labour-deal-at-chiles-spence-copper-mine/",
+     "s": "500多名主管将签订一份为期三年的合同，其中包含签约奖金和无息贷款。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "BHP secures labour deal at Chile’s Spence copper mine"
+    },
     {
      "t": "为何必和必拓在西方撤退之际投资于铜冶炼？",
      "d": "2026-12-04",
@@ -3093,24 +3146,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "BHP sues union at Spence copper mine over ‘illegal’ stoppages"
-    },
-    {
-     "t": "必和必拓避免对全球最大铜矿进行罢工",
-     "d": "2026-10-14",
-     "u": "https://www.mining.com/bhp-averts-strike-at-worlds-biggest-copper-mine-2/",
-     "s": "智利业务部门在11小时内达成的劳动协议缓解了当务之急的供应问题，因为全国范围内的采矿中断日益严重。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "BHP averts strike at world’s biggest copper mine"
-    },
-    {
-     "t": "必和必拓智利埃斯孔迪达矿井主管在合同谈判失败后罢工",
-     "d": "2026-10-14",
-     "u": "https://www.mining.com/web/supervisors-at-bhps-escondida-mine-in-chile-to-strike-after-contract-talks-fail/",
-     "s": "工会表示，它提出了最终报价，其中包括90 ％的公司提案以及包括加薪和生产奖金在内的关键工会要求。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Supervisors at BHP’s Escondida mine in Chile to strike after contract talks fail"
     }
    ]
   },
@@ -3132,8 +3167,8 @@
    "items": [
     {
      "t": "SEC 6-K（外资发行人报告）",
-     "d": "2026-12-07",
-     "u": "https://www.sec.gov/Archives/edgar/data/917851/000129281426005462/",
+     "d": "2026-12-10",
+     "u": "https://www.sec.gov/Archives/edgar/data/917851/000129281426005500/",
      "s": "",
      "src": "edgar",
      "k": "reg",
@@ -3266,6 +3301,42 @@
    "rank": 99,
    "items": [
     {
+     "t": "智利监管机构调查嘉能可铜冶炼厂工人死亡事件",
+     "d": "2026-12-10",
+     "u": "https://www.mining.com/web/chile-regulator-probes-worker-death-at-glencore-copper-smelter/",
+     "s": "据初步报告称，一名39岁的维修工人在周二晚上被卡住的电机风扇叶片击中后死亡……",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Chile regulator probes worker death at Glencore copper smelter"
+    },
+    {
+     "t": "嘉能可向魁北克省的霍恩冶炼厂投入2.82亿美元",
+     "d": "2026-12-08",
+     "u": "https://www.mining.com/glencore-commits-282-million-to-quebecs-horne-smelter/",
+     "s": "嘉能可（伦敦证券交易所股票代码：GLEN；美国场外交易市场股票代码：GLNCY）公布了计划，拟斥资约4亿加元（2.82亿美元）削减魁北克省霍恩冶炼厂的排放量，六个月……",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Glencore commits $282 million to Quebec’s Horne smelter"
+    },
+    {
+     "t": "嘉能可斥资135亿美元押注阿根廷，巩固铜业务增长",
+     "d": "2026-12-08",
+     "u": "https://www.mining.com/glencore-anchors-copper-growth-in-13-5-billion-argentina-bet/",
+     "s": "该项目预计在运营的第一个十年内，每年将生产超过20万吨铜精矿，产量将……",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Glencore anchors copper growth in $13.5 billion Argentina bet"
+    },
+    {
+     "t": "美国法院审理嘉能可与第一量子就新铜冶炼厂的诉讼",
+     "d": "2026-12-08",
+     "u": "https://www.mining.com/us-courts-glencore-first-quantum-for-new-copper-smelter/",
+     "s": "据《金融时报》报道，随着华盛顿寻求提高处理能力，拟建的阿拉巴马州设施有望获得联邦资助。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "US courts Glencore, First Quantum for new copper smelter"
+    },
+    {
      "t": "嘉能可下调铜矿前景，但预计2027年产量将回升",
      "d": "2026-12-07",
      "u": "https://www.mining.com/glencore-trims-copper-outlook-but-eyes-output-rebound/",
@@ -3318,42 +3389,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Glencore CEO pay shakeup stirs fresh takeover speculation"
-    },
-    {
-     "t": "嘉能可钴产量在刚果民主共和国配额下下降52%",
-     "d": "2026-10-29",
-     "u": "https://www.mining.com/glencore-cobalt-output-sinks-52-under-drc-quotas/",
-     "s": "嘉能可的目标是到2035年每年生产160万吨铜，几乎是目前水平的两倍，因为它追求的是电气化的需求。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Glencore cobalt output sinks 52% under DRC quotas"
-    },
-    {
-     "t": "嘉能可， CNGR回归$ 3.8亿巴西镍矿$ 4000万",
-     "d": "2026-10-28",
-     "u": "https://www.mining.com/glencore-cngr-back-380m-brazil-nickel-mine-with-40m/",
-     "s": "Centaurus表示，其高级债务融资流程进展顺利，新的股权承诺帮助其完成了……所需的一揽子融资计划。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Glencore, CNGR back $380M Brazil nickel mine with $40M"
-    },
-    {
-     "t": "美国支持的刚果矿业集团在“最后阶段”与嘉能可达成协议",
-     "d": "2026-10-23",
-     "u": "https://www.mining.com/web/us-backed-group-congo-mines-deal-with-glencore-in-final-phases/",
-     "s": "一家由美国政府支持的集团几乎完成了对嘉能可公司在刚果民主共和国铜钴矿的股权收购……",
-     "k": "news",
-     "src": "mining",
-     "t_en": "US-backed group Congo mines deal with Glencore in ‘final phases’"
-    },
-    {
-     "t": "嘉能可为秘鲁铜业扩张扫清关键障碍",
-     "d": "2026-10-20",
-     "u": "https://www.mining.com/glencore-clears-key-hurdle-for-peru-copper-expansion/",
-     "s": "随着该矿业公司寻求延长其在秘鲁的Antapaccay矿山的运营寿命，土地协议将推动Coroccohuayco矿山在2029年投入运营。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Glencore clears key hurdle for Peru copper expansion"
     }
    ]
   },
@@ -3373,6 +3408,15 @@
    "stale": false,
    "rank": 99,
    "items": [
+    {
+     "t": "智利加强对英美资源集团洛斯布龙塞斯矿的监管",
+     "d": "2026-12-08",
+     "u": "https://www.mining.com/chile-tightens-oversight-of-anglo-americans-los-bronces-mine/",
+     "s": "虽然排放量已大幅减少，但监管机构仍希望英美资源集团继续监测并为未来可能发生的事件做好准备。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Chile tightens oversight of Anglo American’s Los Bronces mine"
+    },
     {
      "t": "智利监管机构命令英美资源集团限制Los Bronces的排放，并传唤其高管",
      "d": "2026-12-03",
@@ -3453,15 +3497,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Anglo American weathers Chile’s storms while De Beers struggles"
-    },
-    {
-     "t": "Wanblad告诉英国《金融时报》，科技巨头来敲一块英美资源作为铜稀缺的叮咬",
-     "d": "2026-10-15",
-     "u": "https://www.mining.com/tech-giants-come-knocking-for-a-piece-of-anglo-american-as-copper-scarcity-bites-wanblad-tells-ft/",
-     "s": "Wanblad表示，科技公司“深切表达的兴趣”尚未转化为股权，而北京方面则握有Teck价值540亿美元的合并案的关键……",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Tech giants come knocking for a piece of Anglo American as copper scarcity bites, Wanblad tells FT"
     }
    ]
   },
@@ -3476,9 +3511,9 @@
    "origin": "rss",
    "home": "https://www.first-quantum.com/rss",
    "news_url": "https://www.first-quantum.com/rss",
-   "method": "html",
+   "method": "rss",
    "unreach": "",
-   "stale": true,
+   "stale": false,
    "rank": 99,
    "items": [
     {
@@ -3501,7 +3536,7 @@
      "t": "第一批Quantum Minerals公布2026年第三季度业绩",
      "d": "2026-10-28",
      "u": "https://www.first-quantum.com/news/first-quantum-minerals-reports-third-quarter-2026-results/",
-     "s": "安大略省多伦多（2026年10月28日）– 第一量子矿业有限公司",
+     "s": "安大略省多伦多（ 2026年10月28日） – First Quantum Minerals Ltd.",
      "k": "news",
      "t_en": "First Quantum Minerals Reports Third Quarter 2026 Results"
     },
@@ -3517,7 +3552,7 @@
      "t": "First Quantum公布2026年第三季度业绩",
      "d": "2026-09-29",
      "u": "https://www.first-quantum.com/news/first-quantum-provides-notice-of-third-quarter-2026-results/",
-     "s": "安大略省多伦多（2026年9月29日）——First Quantum Minerals Ltd.",
+     "s": "安大略省多伦多（ 2026年9月29日） - First Quantum Minerals Ltd.",
      "k": "news",
      "t_en": "First Quantum Provides Notice of Third Quarter 2026 Results"
     },
@@ -3533,7 +3568,7 @@
      "t": "First Quantum发布2026年第二季度业绩公告",
      "d": "2026-06-30",
      "u": "https://www.first-quantum.com/news/first-quantum-provides-notice-of-second-quarter-2026-results/",
-     "s": "安大略省多伦多（ 2026年年年年6月月月月30日日日日） - First Quantum Minerals Ltd.",
+     "s": "安大略省多伦多（ 2026年6月30日） - First Quantum Minerals Ltd.",
      "k": "news",
      "t_en": "First Quantum Provides Notice of Second Quarter 2026 Results"
     },
@@ -3553,6 +3588,6 @@
   "hk": 2,
   "foreign": 13,
   "total": 43,
-  "items": 355
+  "items": 360
  }
 }
