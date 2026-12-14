@@ -1,8 +1,33 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "has_history": true,
  "history_days": 14,
- "alerts": [],
- "summary": "15 个品种单日涨跌幅均未超过 3%，无显著异动。",
- "max_severity": "none"
+ "alerts": [
+  {
+   "commodity": "白银",
+   "market": "上金所 Ag(T+D)",
+   "move": "-5.97%",
+   "severity": "high",
+   "detail": "白银（上金所 Ag(T+D)）最新收报 10,199.00，单日 -5.97%（数据日期 2026-12-11）。",
+   "type": "price"
+  },
+  {
+   "commodity": "沪锡",
+   "market": "SHFE 主连",
+   "move": "-3.68%",
+   "severity": "medium",
+   "detail": "沪锡（SHFE 主连）最新收报 308,410.00，单日 -3.68%（数据日期 2026-12-11）。",
+   "type": "price"
+  },
+  {
+   "commodity": "上海金",
+   "market": "上金所 Au99.99",
+   "move": "-3.05%",
+   "severity": "medium",
+   "detail": "上海金（上金所 Au99.99）最新收报 789.66，单日 -3.05%（数据日期 2026-12-11）。",
+   "type": "price"
+  }
+ ],
+ "summary": "今日异动 3 项：白银 -5.97%（上金所 Ag(T+D)）；沪锡 -3.68%（SHFE 主连）；上海金 -3.05%（上金所 Au99.99）。",
+ "max_severity": "high"
 }
