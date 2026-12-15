@@ -182,15 +182,28 @@ def digest_summary(body, max_len=BRIEF_MAX):
     _i = body.find('（原题：')
     if _i > 0:
         body = body[:_i].rstrip()
+    def _end_sentence(x):
+        # 句末必须是句末标点（。！？）），避免「；」「、」「，」悬空
+        x = (x or '').strip()
+        if not x:
+            return x
+        if x[-1] in '。！？）':
+            return x
+        t = x.rstrip('，；、：').rstrip()
+        if not t:
+            return x
+        if len(t) < max_len:
+            return t + '。'
+        return t[:-1] + '。'
     if len(body) <= max_len:
-        return body
+        return _end_sentence(body)
     out = ''
     for seg in re.split(r'(?<=[。！？])', body):
         if len(out) + len(seg) > max_len:
             break
         out += seg
     if out:
-        return out
+        return _end_sentence(out)
     cut = body[:max_len]
     pos = max(cut.rfind('，'), cut.rfind('；'), cut.rfind('、'))
-    return cut[:pos + 1] if pos >= 20 else cut
+    return _end_sentence(cut[:pos] if pos >= 20 else cut)
