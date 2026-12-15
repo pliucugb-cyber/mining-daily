@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14",
+ "updated_at": "2026-12-15",
  "companies": [
   {
    "name": "紫金矿业",
@@ -484,7 +484,7 @@
    "origin": "official",
    "home": "https://www.chalco.com.cn/",
    "news_url": "https://www.chalco.com.cn/",
-   "method": "html",
+   "method": "chrome",
    "unreach": "spa",
    "stale": true,
    "rank": 2,
@@ -1654,6 +1654,24 @@
      "t_en": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income; Positioned to Achieve Full-Year Guidance; Provides Update on Red Chris Block Cave Project | NEM Stock News"
     },
     {
+     "t": "SEC 10-Q（季度报告）",
+     "d": "2026-10-22",
+     "u": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000043/",
+     "s": "",
+     "src": "edgar",
+     "k": "reg",
+     "t_en": ""
+    },
+    {
+     "t": "SEC 8-K（重大事项披露）",
+     "d": "2026-10-22",
+     "u": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/",
+     "s": "",
+     "src": "edgar",
+     "k": "reg",
+     "t_en": ""
+    },
+    {
      "t": "纽蒙特首席执行官敦促黄金行业遵守纪律，尽管价格上涨",
      "d": "2026-10-07",
      "u": "https://www.mining.com/web/newmont-ceo-urges-discipline-in-gold-industry-despite-higher-prices/",
@@ -1742,51 +1760,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Newmont’s Red Chris underground expansion gets regulatory green light"
-    },
-    {
-     "t": "主要Newmont矿Cadia在地震后停止：报告",
-     "d": "2026-06-19",
-     "u": "https://www.mining.com/major-newmont-mine-cadia-halted-after-earthquake-report/",
-     "s": "据美国广播公司报道，当地时间周五凌晨5点45分左右，卡迪亚矿区发生了3.4级地震。随之而来的是3级。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Major Newmont mine Cadia halted after earthquake: report"
-    },
-    {
-     "t": "Newmont的红色Chris Block洞穴项目获得重大监管批准| NEM股票新闻",
-     "d": "2026-06-19",
-     "u": "https://www.stocktitan.net/news/NEM/newmont-s-red-chris-block-cave-project-receives-major-regulatory-hslmxocmbblw.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Newmont’s Red Chris Block Cave Project Receives Major Regulatory Approvals | NEM Stock News"
-    },
-    {
-     "t": "Newmont支持的Awalé在科特迪瓦的Odienné钻探新的黄金",
-     "d": "2026-05-04",
-     "u": "https://www.mining.com/newmont-backed-awale-drills-new-gold-discovery-at-odienne-in-cote-divoire/",
-     "s": "Fremen的新发现凸显了Odienné的前景，它位于Birimian绿岩带相对未开发的部分……",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Newmont-backed Awalé drills new gold discovery at Odienné in Côte d’Ivoire"
-    },
-    {
-     "t": "纽蒙特第一季度利润因金价上涨而超出预期",
-     "d": "2026-04-23",
-     "u": "https://www.mining.com/web/newmont-q1-profit-beats-on-higher-gold-prices/",
-     "s": "本季度，由于避险需求和降息预期，黄金价格创下历史新高，但在美国-以色列与伊朗的冲突引发……后有所回落。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Newmont Q1 profit beats on higher gold prices"
-    },
-    {
-     "t": "加纳指示纽蒙特、AngloGold、紫金矿业在12月前将采矿业务移交给当地公司",
-     "d": "2026-04-22",
-     "u": "https://www.mining.com/web/ghana-directs-newmont-anglogold-zijin-to-shift-mining-ops-to-local-firms-by-december/",
-     "s": "目前，这三家公司均由自己的员工运营矿山。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Ghana directs Newmont, AngloGold, Zijin to shift mining ops to local firms by December"
     }
    ]
   },
@@ -2901,6 +2874,24 @@
    "rank": 99,
    "items": [
     {
+     "t": "力拓在120亿美元的重组中斥资40亿美元押注铜业务增长",
+     "d": "2026-12-14",
+     "u": "https://www.mining.com/rio-tinto-bets-4-billion-on-copper-growth-in-12-billion-shake-up/",
+     "s": "这家矿业巨头的目标是到2030年每年生产100万吨铜，并计划向股东返还20亿美元。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Rio Tinto bets $4 billion on copper growth in $12 billion shake-up"
+    },
+    {
+     "t": "SEC 6-K（外资发行人报告）",
+     "d": "2026-12-14",
+     "u": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000049/",
+     "s": "",
+     "src": "edgar",
+     "k": "reg",
+     "t_en": ""
+    },
+    {
      "t": "Franco-Nevada旗下公司将斥资27.5亿美元收购力拓的白银权益",
      "d": "2026-12-09",
      "u": "https://www.mining.com/web/franco-nevada-unit-to-pay-2-75-billion-for-rio-tinto-silver-stream/",
@@ -2908,15 +2899,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Franco-Nevada unit to pay $2.75 billion for Rio Tinto silver stream"
-    },
-    {
-     "t": "SEC 6-K（外资发行人报告）",
-     "d": "2026-12-09",
-     "u": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000047/",
-     "s": "",
-     "src": "edgar",
-     "k": "reg",
-     "t_en": ""
     },
     {
      "t": "力拓投资29亿美元延长肯尼科特铜矿的开采寿命",
@@ -3016,15 +2998,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Rio Tinto and China’s state buyer agree on iron ore supply deal"
-    },
-    {
-     "t": "消息人士称， CMRG同意与力拓签订新的年度供应合同",
-     "d": "2026-10-21",
-     "u": "https://www.mining.com/web/cmrg-agrees-to-new-annual-supply-contract-with-rio-tinto-sources-say/",
-     "s": "这家中国铁矿石买家已与力拓(Rio Tinto)就关键炼钢原料达成新的供应协议。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "CMRG agrees to new annual supply contract with Rio Tinto, sources say"
     }
    ]
   },
@@ -3189,6 +3162,15 @@
    "rank": 99,
    "items": [
     {
+     "t": "据报道，淡水河谷正在筛查5,000家供应商，以查明其与巴西黑帮的潜在关联",
+     "d": "2026-12-14",
+     "u": "https://www.mining.com/vale-screens-5000-suppliers-for-potential-links-to-brazilian-gangs-report/",
+     "s": "在美国将两个帮派列为恐怖组织后，这家巴西矿业公司首先对主要供应商进行了审查。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Vale screens 5,000 suppliers for potential links to Brazilian gangs: report"
+    },
+    {
      "t": "SEC 6-K（外资发行人报告）",
      "d": "2026-12-11",
      "u": "https://www.sec.gov/Archives/edgar/data/917851/000129281426005504/",
@@ -3295,15 +3277,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Brazil’s Vibra bets on higher-margin diesel sales to miners after Vale tests"
-    },
-    {
-     "t": "淡水河谷加速Salobo铜扩张，降低成本",
-     "d": "2026-08-13",
-     "u": "https://www.mining.com/vale-speeds-salobo-copper-expansion-cuts-costs/",
-     "s": "新项目的融资协议取代了现有Salobo贵金属流协议下的潜在未来里程碑付款。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Vale speeds Salobo copper expansion, cuts costs"
     }
    ]
   },
@@ -3611,6 +3584,6 @@
   "hk": 2,
   "foreign": 13,
   "total": 43,
-  "items": 363
+  "items": 360
  }
 }
