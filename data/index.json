@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T09:06:08+08:00",
+  "updated_at": "2026-12-18T09:28:05+08:00",
   "schema_version": "1.1",
-  "total": 2090,
+  "total": 2115,
   "months": [
     {
       "month": "2026-08",
@@ -33,10 +33,10 @@
     },
     {
       "month": "2026-12",
-      "count": 222,
+      "count": 247,
       "date_from": "2026-12-01",
-      "date_to": "2026-12-17",
-      "days_covered": 16
+      "date_to": "2026-12-18",
+      "days_covered": 17
     }
   ]
 }
