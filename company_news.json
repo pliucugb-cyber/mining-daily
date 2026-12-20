@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18",
+ "updated_at": "2026-12-20",
  "companies": [
   {
    "name": "紫金矿业",
@@ -17,6 +17,13 @@
    "stale": false,
    "rank": 1,
    "items": [
+    {
+     "t": "马克斯韦尔·巴阿：在金岭，我们种下绿色与希望",
+     "d": "2026-12-18",
+     "u": "https://www.zjky.cn/news/news-detail-123075.htm",
+     "s": "",
+     "k": "news"
+    },
     {
      "t": "阿博格扎·多拉：在金岭，我找到了追寻梦想的底气",
      "d": "2026-12-17",
@@ -50,13 +57,6 @@
      "d": "2026-12-11",
      "u": "https://www.zjky.cn/news/news-detail-123061.htm",
      "s": "为深入贯彻创新驱动发展战略，以关键技术攻关推动产业高质量发展，按 “英雄不问出处，谁有本事谁就揭榜”的原则，紫金矿业（以下简称“发榜方”）现面向全国公开发布2026年度“揭榜挂帅”科技项目榜单，诚邀具备相应研发能力的单位（团队）揭榜攻关。",
-     "k": "news"
-    },
-    {
-     "t": "说图10 | 老手艺，熬出甜蜜新事业",
-     "d": "2026-03-12",
-     "u": "https://www.zjky.cn/news/news-detail-123058.htm",
-     "s": "在武里蒂卡，矿山和社区是共生共荣的好邻居。大陆黄金把农民们的愿景视为融合发展的核心要素，累计投入超过122亿哥伦比亚比索（约合400万美元），用于 潘内拉 等 城乡农业生产项目落地、矿区周边的基础设施建设和区域发展提速。",
      "k": "news"
     }
    ]
@@ -656,7 +656,7 @@
      "t": "云铝股份：将统筹考虑分红及回购相关安排",
      "d": "2026-11-30",
      "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-11-30/doc-inkanstk3609448.shtml",
-     "s": "您好，首先感谢您对云铝股份的关心、支持和信任。一直以来云铝股份高度重视和维护投资者利益，近年来公司的现金分红稳步提升，未来，公司会综合平衡当期分红和长期持续发展的关系，制定合理的利润分配方案，维护广大投资者的利益。",
+     "s": "2026-11-28 18:18 2026年电解铝企业龙头名单梳理",
      "k": "news"
     }
    ]
@@ -964,13 +964,6 @@
      "k": "news"
     },
     {
-     "t": "湖南黄金(002155)公司事件点评报告：前三季度净利润增长 拟发股收购万古矿区相关资产",
-     "d": "2026-11-17",
-     "u": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/848396742058/index.phtml",
-     "s": "",
-     "k": "news"
-    },
-    {
      "t": "湖南黄金：本次重组项目正有序推进 进展以公告为准",
      "d": "2026-11-17",
      "u": "https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-11-17/doc-iniyzswf7617795.shtml",
@@ -1003,6 +996,13 @@
    "rank": 9,
    "items": [
     {
+     "t": "天齐锂业获得国际锂业PCF Stamp，用实践验证标准可行性",
+     "d": "2026-11-30",
+     "u": "https://www.tianqilithium.com/infoList.aspx?t=27&id=1133",
+     "s": "近日，天齐锂业电池级碳酸锂、电池级单水氢氧化锂产品碳足迹，通过国际锂业协会（ILiA）认可的独立第三方核查，获得 ILiA 产品碳足迹认证印章（PCF Stamp）。 查看详情 ",
+     "k": "news"
+    },
+    {
      "t": "第三届中国国际锂业大会锂产业可持续发展论坛成功举办，天齐锂业发布中国首个锂产品碳足迹因子库",
      "d": "2026-11-27",
      "u": "https://www.tianqilithium.com/infoList.aspx?t=27&id=1135",
@@ -1014,13 +1014,6 @@
      "d": "2026-11-26",
      "u": "https://www.tianqilithium.com/infoList.aspx?t=27&id=1134",
      "s": "第三届中国国际锂业大会既是全球锂业的年度盛会，也是各方共商锂业未来、携手应对挑战，实现合作共赢的重要平台。作为全球能源绿色低碳转型的重要参与者，天齐锂业一直致力于从锂资源的开发应用到锂产品的加工，为绿色能源转型提供可持续的锂解决方案。",
-     "k": "news"
-    },
-    {
-     "t": "天齐锂业获得国际锂业PCF Stamp，用实践验证标准可行性",
-     "d": "2026-11-26",
-     "u": "https://www.tianqilithium.com/infoList.aspx?t=27&id=1133",
-     "s": "2024 年 3 月，国际锂业协会发布全球锂行业第一本《锂产品碳足迹核算指南》，天齐锂业作为可持续锂业发展委员会成员受邀编制。指南发布后，天齐基于这套方法学，完成了主营产品电池级碳酸锂、电池级单水氢氧化锂的碳足迹核算，并接受 ILiA 认可的独立第三方开展核查，最终通过审核获得PCF Stamp。",
      "k": "news"
     },
     {
@@ -1151,6 +1144,20 @@
    "rank": 8,
    "items": [
     {
+     "t": "极致制造是设计出来的系统工程",
+     "d": "2026-12-17",
+     "u": "https://www.huayou.com/news/corporate-news/795",
+     "s": "方法是“课题式”系统攻关： 围绕“人机料法环测”列课题、逐项攻关，工程工艺技术是主力军，敢于追问“理论最佳值”；以设计理论值制定目标，年底按方案验收。公司提出“抓住人工智能发展机遇，推进制造业数字化转型和智能化改造”；",
+     "k": "news"
+    },
+    {
+     "t": "极致制造“友”行动（第一期）：小小巧思，攒出百万效益！",
+     "d": "2026-12-11",
+     "u": "https://www.huayou.com/news/corporate-news/794",
+     "s": "在推进极致制造的过程中， 不少同事扎根岗位 ，瞄准痛点、深挖细节 ，一个个接地气的金点子 ，让小小巧思转化为实实在在的效益 ，下面，我们一起看看这些精益创效的小故事。",
+     "k": "news"
+    },
+    {
      "t": "华友钴业荣获中国上市公司协会4项年度奖项 近日，中国上市公司协会2026年度系列评选结果揭晓",
      "d": "2026-12-07",
      "u": "https://www.huayou.com/news/corporate-news/792",
@@ -1169,20 +1176,6 @@
      "d": "2026-11-26",
      "u": "https://www.huayou.com/news/corporate-news/783",
      "s": "11月25日下午，以“合作共建、共赢未来”为主题的中国·华友第十一届国际年会盛大开幕",
-     "k": "news"
-    },
-    {
-     "t": "华友钴业牵头起草钴盐产品碳足迹国家标准正式发布 近日，由华友钴业旗下衢州华友钴新材料有限公司牵头起草的国家标准GB/T",
-     "d": "2026-11-13",
-     "u": "https://www.huayou.com/news/corporate-news/780",
-     "s": "48437-2026 《温室气体 产品碳足迹量化方法与要求 钴盐》经国家市场监督管理总局、国家标准化管理委员会批准发布，填补了钴领域产品碳足迹国家标准的空白，为",
-     "k": "news"
-    },
-    {
-     "t": "华友钴业再添2家省级企业技术中心",
-     "d": "2026-11-04",
-     "u": "https://www.huayou.com/news/corporate-news/778",
-     "s": "近日，广西壮族自治区工业和信息化厅公布2026年自治区企业技术中心认定名单，玉林市共有2家企业上榜，均来自华友广西园区——广西华友锂业有限公司、广西华友新材料有限公司。",
      "k": "news"
     }
    ]
@@ -1257,6 +1250,41 @@
    "rank": 3,
    "items": [
     {
+     "t": "北方稀土取得两公司控制权 提升产业链竞争优势",
+     "d": "2026-12-19",
+     "u": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkequse0513472.shtml",
+     "s": "证券时报记者 孙宪超 北方稀土（600111）12月18日晚公告，公司拟根据审计评估结果，以股权收购及增资扩股方式整合包头市金蒙汇磁材料有限责任公司（以下简称“金蒙汇磁”），即公司拟以自有资金出资2236.61万元收购金蒙汇磁股东孙...",
+     "k": "news"
+    },
+    {
+     "t": "北方稀土：并购重组金蒙汇磁、江西奉兴两家公司 完善稀土全产业链布局",
+     "d": "2026-12-18",
+     "u": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkeqkak0577027.shtml",
+     "s": "北方稀土(600111)12月18日晚间发布公告显示，累计出资约3.3亿元，并购重组金蒙汇磁成立北方稀土金蒙汇磁新材料（内蒙古）有限公司，并购重组江西奉兴成立北方稀土奉兴新材料（江西）有限公司，进一步补链、延链、强链，优化全产业链布局，全面...",
+     "k": "news"
+    },
+    {
+     "t": "北方稀土(600111.SH)：拟1.3亿元增资整合奉兴新材料并取得67%股权",
+     "d": "2026-12-18",
+     "u": "https://finance.sina.com.cn/stock/bxjj/2026-12-18/doc-inkeqcun0669559.shtml",
+     "s": "格隆汇12月18日丨北方稀土(600111.SH)公布，公司拟以自有资金出资1.3亿元对江西奉兴新材料有限公司进行增资扩股，整合后持有其67%股权，为其第一大股东及控股股东并纳入合并报表范围。奉兴新材料核心产品为P507和P204萃取剂，应...",
+     "k": "news"
+    },
+    {
+     "t": "北方稀土(600111.SH)：拟以1.3亿元对奉兴新材料进行增资扩股",
+     "d": "2026-12-18",
+     "u": "https://finance.sina.com.cn/stock/bxjj/2026-12-18/doc-inkeqcuf1218649.shtml",
+     "s": "格隆汇12月18日丨北方稀土(600111.SH)公布，为践行国家稀土资源战略，落实公司“十五五”规划及“提质增效重回报”行动方案，维护产业链供应链安全稳定，强化产业链竞争优势，提升稀土冶炼分离所需配套原辅材料供应保障能力，进一步优化产业布...",
+     "k": "news"
+    },
+    {
+     "t": "北方稀土(600111.SH)：拟以股权收购及增资扩股方式整合金蒙汇磁",
+     "d": "2026-12-18",
+     "u": "https://finance.sina.com.cn/stock/bxjj/2026-12-18/doc-inkeqcuf1218629.shtml",
+     "s": "格隆汇12月18日丨北方稀土(600111.SH)公布，为落实公司“十五五”规划及“提质增效重回报”行动方案，通过资源共享和优势互补延链补链强链，扩大磁体生产规模、丰富产品结构、提高产品质量，将稀土镨钕的资源优势进一步转化为产业优势，增强核...",
+     "k": "news"
+    },
+    {
      "t": "【喜报】北方稀土荣获包钢（集团）公司第十四阶段员工自主改善奖项名单",
      "d": "2026-12-17",
      "u": "https://finance.sina.com.cn/roll/2026-12-17/doc-inkemyvh6400989.shtml",
@@ -1275,20 +1303,6 @@
      "d": "2026-12-14",
      "u": "https://finance.sina.com.cn/roll/2026-12-14/doc-inkecckf3016919.shtml",
      "s": "（来源：你好北方稀土）近日，中华全国总工会公布“十五五”全国引领性劳动和技能竞赛项目名录，北方稀土牵头实施的内蒙古自治区“‘两个稀土基地’建设及提速赋能世界一流稀土领军企业”劳动竞赛成功入选，列入服务引领新质生产力发展板块。据了解，2026...",
-     "k": "news"
-    },
-    {
-     "t": "【稀土要闻】北方稀土召开2026年11月份经营活动分析会",
-     "d": "2026-12-12",
-     "u": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwrem5752521.shtml",
-     "s": "（来源：你好北方稀土）12月11日，北方稀土召开2026年11月份经营活动分析会。包钢（集团）公司党委常委、副总经理，北方稀土党委书记、董事长刘培勋；北方稀土党委副书记、总经理瞿业栋；北方稀土部分领导班子成员、各部门负责人，各分子公司主要领...",
-     "k": "news"
-    },
-    {
-     "t": "北方稀土(600111)首次覆盖报告：稀土业务盈利能力持续提升 毛利率与现金流同步改善",
-     "d": "2026-12-12",
-     "u": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/850372948999/index.phtml",
-     "s": "",
      "k": "news"
     }
    ]
@@ -1765,6 +1779,15 @@
    "stale": false,
    "rank": 27,
    "items": [
+    {
+     "t": "巴里克提交Fourmile项目技术报告 | B股新闻",
+     "d": "2026-12-18",
+     "u": "https://www.stocktitan.net/news/B/barrick-files-technical-report-for-fourmile-g38s0o042623.html",
+     "s": "",
+     "k": "news",
+     "src": "agg",
+     "t_en": "Barrick Files Technical Report for Fourmile Project | B Stock News"
+    },
     {
      "t": "巴里克矿场本月遭袭后，武装分子在巴基斯坦杀害10名平民和1名士兵",
      "d": "2026-12-16",
@@ -2288,9 +2311,18 @@
    "rank": 29,
    "items": [
     {
+     "t": "Agnico Eagle 宣布投资 W2 Critical Minerals Corp. | AEM 股票新闻",
+     "d": "2026-12-18",
+     "u": "https://www.stocktitan.net/news/AEM/agnico-eagle-announces-investment-in-w2-critical-minerals-skfq0zt1idtw.html",
+     "s": "",
+     "k": "news",
+     "src": "agg",
+     "t_en": "AGNICO EAGLE ANNOUNCES INVESTMENT IN W2 CRITICAL MINERALS CORP. | AEM Stock News"
+    },
+    {
      "t": "SEC 6-K（外资发行人报告）",
-     "d": "2026-11-02",
-     "u": "https://www.sec.gov/Archives/edgar/data/2809/000110465926121185/",
+     "d": "2026-12-18",
+     "u": "https://www.sec.gov/Archives/edgar/data/2809/000110465926139039/",
      "s": "",
      "src": "edgar",
      "k": "reg",
@@ -2349,15 +2381,6 @@
      "k": "news",
      "src": "agg",
      "t_en": "ADDITIONAL INVESTMENT IN CANADA NICKEL COMPANY INC. BY AVENIR MINERALS LIMITED | AEM Stock News"
-    },
-    {
-     "t": "AGNICO EAGLE宣布投资RADISSON Mining RESOURCES Inc. | AEM股票新闻",
-     "d": "2026-08-24",
-     "u": "https://www.stocktitan.net/news/AEM/agnico-eagle-announces-investment-in-radisson-mining-resources-308fu3uov5ut.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "AGNICO EAGLE ANNOUNCES INVESTMENT IN RADISSON MINING RESOURCES INC. | AEM Stock News"
     },
     {
      "t": "Agnico Eagle保持2026年的目标，尽管亏损37万盎司",
@@ -3377,6 +3400,15 @@
    "rank": 99,
    "items": [
     {
+     "t": "尽管溢出物对饮用水供应造成压力，但英美资源集团仍将智利矿场保持开放",
+     "d": "2026-12-18",
+     "u": "https://www.mining.com/anglo-american-keeps-chile-mine-open-as-spill-strains-drinking-water-supply/",
+     "s": "该矿业公司因向河流排放污染物而面临高达1380万美元的罚款，并将评估这对铜产量和成本的影响。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Anglo American keeps Chile mine open as spill strains drinking-water supply"
+    },
+    {
      "t": "智利就洛斯·布隆塞斯排放问题对英美资源集团提起诉讼",
      "d": "2026-12-17",
      "u": "https://www.mining.com/chile-charges-anglo-american-over-los-bronces-discharges/",
@@ -3456,15 +3488,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "MMG, Anglo American extend $500 million nickel deal deadline"
-    },
-    {
-     "t": "MMG将保证欧洲镍铁供应，以解决欧盟对英美交易的担忧",
-     "d": "2026-10-23",
-     "u": "https://www.mining.com/web/mmg-to-guarantee-european-ferronickel-supply-to-address-eu-concerns-about-anglo-american-deal/",
-     "s": "欧盟委员会警告称， MMG可能会将镍铁供应从欧洲转移出去，从而损害欧洲钢铁生产商的利益。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "MMG to guarantee European ferronickel supply to address EU concerns about Anglo American deal"
     }
    ]
   },
@@ -3556,6 +3579,6 @@
   "hk": 2,
   "foreign": 13,
   "total": 43,
-  "items": 356
+  "items": 359
  }
 }
