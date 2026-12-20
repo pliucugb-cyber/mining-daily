@@ -1,33 +1,8 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-20",
  "has_history": true,
- "history_days": 14,
- "alerts": [
-  {
-   "commodity": "锌",
-   "market": "LME 03",
-   "move": "+3.86%",
-   "severity": "medium",
-   "detail": "LME 锌（LME 03）最新收报 3,525.00 美元/吨，单日 +3.86%（数据日期 12-17）。",
-   "type": "price"
-  },
-  {
-   "commodity": "铝",
-   "market": "LME 03",
-   "move": "+3.58%",
-   "severity": "medium",
-   "detail": "LME 铝（LME 03）最新收报 2,736.50 美元/吨，单日 +3.58%（数据日期 12-17）。",
-   "type": "price"
-  },
-  {
-   "commodity": "锡",
-   "market": "LME 03",
-   "move": "+3.47%",
-   "severity": "medium",
-   "detail": "LME 锡（LME 03）最新收报 41,630.00 美元/吨，单日 +3.47%（数据日期 12-17）。",
-   "type": "price"
-  }
- ],
- "summary": "今日异动 3 项：锌 +3.86%（LME 03）；铝 +3.58%（LME 03）；锡 +3.47%（LME 03）。",
- "max_severity": "medium"
+ "history_days": 15,
+ "alerts": [],
+ "summary": "15 个品种单日涨跌幅均未超过 3%，无显著异动。",
+ "max_severity": "none"
 }
