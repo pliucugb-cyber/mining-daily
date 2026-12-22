@@ -1,0 +1,56 @@
+# 云端缺源定向诊断（2026-12-22）
+# 目的：在 GitHub Actions 环境里逐源测「原始连通性 + 生产抓取产出」，
+#       定性三个缺源（miningrights / geoglobal / mininig）是境外被墙、超时可修还是偶发波动。
+# 结果提交到 draft/fetch 分支的 data/diag_cloud_<date>.json，本机用 git 读取。
+# 无任何密钥依赖；只读诊断，不生成页面、不部署、不碰 main / gh-pages。
+
+name: 缺源诊断（diag）
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'diag_cloud_sources.py'
+      - '.github/workflows/diag_sources.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mining-daily-diag
+  cancel-in-progress: true
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    env:
+      TZ: Asia/Shanghai
+
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 运行诊断
+        run: |
+          python3 --version
+          python3 diag_cloud_sources.py 2>&1 | tail -80
+
+      - name: 结果提交到 draft/fetch
+        run: |
+          F="data/diag_cloud_$(date +%F).json"
+          if [ ! -f "$F" ]; then echo "诊断结果文件不存在：$F"; exit 1; fi
+          git config user.name "md-diag-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git fetch origin draft/fetch
+          git checkout -B diagtmp origin/draft/fetch
+          mkdir -p data
+          cp "$F" data/
+          git add "$F"
+          git commit -m "chore(diag): 云端缺源诊断 $(date +%F)（run ${GITHUB_RUN_ID}）"
+          git push origin diagtmp:draft/fetch
+          echo "已提交诊断结果到 draft/fetch：$F"
