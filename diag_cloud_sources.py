@@ -25,54 +25,74 @@ KEYS = ["cnmn", "mining", "miningrights", "geoglobal"]  # cnmn 为对照源
 TODAY = datetime.date.today().isoformat()
 
 
-DOH_TPL = "https://223.5.5.5/resolve?name=%s&type=A"  # 阿里 DoH（云端/境外均可达）
+DOH_ENDPOINTS = [
+    ("ali", "https://223.5.5.5/resolve?name=%s&type=A"),
+    ("tencent", "https://doh.pub/dns-query?name=%s&type=A"),
+]
+# 本机（国内视角）2026-12-22 经阿里 DoH 实测到的 A 记录，境外 DoH 全失败时兜底直连用
+FALLBACK_IPS = {"ky.mnr.gov.cn": ["111.132.43.62", "111.132.35.138"],
+                "geoglobal.mnr.gov.cn": ["111.132.43.62", "111.132.35.138"]}
+
+
+def direct_http_probe(host, ip, path="/"):
+    """裸 socket 直连 ip:443，SNI/Host 用原域名，返回单次探测记录。"""
+    import socket
+    import ssl
+    t0 = time.time()
+    rec = {"ip": ip}
+    try:
+        raw = socket.create_connection((ip, 443), timeout=15)
+        ctx = ssl.create_default_context()
+        ssock = ctx.wrap_socket(raw, server_hostname=host)
+        ssock.sendall(("GET %s HTTP/1.1\r\nHost: %s\r\nUser-Agent: Mozilla/5.0 md-diag\r\nConnection: close\r\n\r\n"
+                       % (path, host)).encode())
+        head = b""
+        while len(head) < 400:
+            chunk = ssock.recv(400 - len(head))
+            if not chunk:
+                break
+            head += chunk
+        ssock.close()
+        rec.update(ok=True, sec=round(time.time() - t0, 2),
+                   status_line=head.split(b"\r\n", 1)[0].decode("latin1", "replace"))
+    except Exception as e:
+        rec.update(ok=False, sec=round(time.time() - t0, 2), err=str(e)[:160])
+    return rec
 
 
 def doh_direct_probe(url):
-    """DoH 预解析 + 裸 socket 直连 IP（SNI/Host 用原域名）：验证「绕过 DNS 故障后境外能否访问该站点」。
-    分层定性：doh 解析失败=DoH 也不行；TLS 失败=境外连不上或被拒；HTTP 有响应=完全可修。"""
+    """多 DoH 端点预解析 + 裸 socket 直连 IP（SNI/Host 用原域名）：验证「绕过 DNS 故障后境外能否访问该站点」。
+    分层定性：全部 DoH 无记录=域名解析地理围栏；TLS 失败=境外连不上或被拒；HTTP 有响应=可修（需固定 IP 或国内解析桥）。"""
     import urllib.request as _u
-    import socket
-    import ssl
     from urllib.parse import urlparse
     p = urlparse(url)
     host = p.hostname
-    out = {"host": host}
-    try:
-        req = _u.Request(DOH_TPL % host, headers={"Accept": "application/dns-json"})
-        with _u.urlopen(req, timeout=10) as r:
-            d = json.load(r)
-        ips = [a["data"] for a in d.get("Answer", []) if a.get("type") == 1]
-        out["doh_ips"] = ips
-        if not ips:
-            out["verdict"] = "doh-no-record"
-            return out
-    except Exception as e:
-        out["verdict"] = "doh-fail"
-        out["err"] = str(e)[:120]
+    out = {"host": host, "doh": []}
+    ips = []
+    for tag, tpl in DOH_ENDPOINTS:
+        try:
+            req = _u.Request(tpl % host, headers={"Accept": "application/dns-json"})
+            with _u.urlopen(req, timeout=10) as r:
+                d = json.load(r)
+            got = [a["data"] for a in d.get("Answer", []) if a.get("type") == 1]
+            out["doh"].append({"endpoint": tag, "ok": bool(got), "ips": got,
+                               "dns_status": d.get("Status")})
+            if got and not ips:
+                ips = got
+        except Exception as e:
+            out["doh"].append({"endpoint": tag, "ok": False, "err": str(e)[:120]})
+    if not ips:
+        ips = FALLBACK_IPS.get(host, [])
+        out["ip_source"] = "fallback-hardcoded" if ips else "none"
+    else:
+        out["ip_source"] = "doh"
+    if not ips:
+        out["verdict"] = "unresolvable"
         return out
     attempts = []
     for i in range(2):
-        t0 = time.time()
-        rec = {"try": i + 1}
-        try:
-            raw = socket.create_connection((ips[0], 443), timeout=15)
-            ctx = ssl.create_default_context()
-            ssock = ctx.wrap_socket(raw, server_hostname=host)
-            path = p.path or "/"
-            ssock.sendall(("GET %s HTTP/1.1\r\nHost: %s\r\nUser-Agent: Mozilla/5.0 md-diag\r\nConnection: close\r\n\r\n"
-                           % (path, host)).encode())
-            head = b""
-            while len(head) < 400:
-                chunk = ssock.recv(400 - len(head))
-                if not chunk:
-                    break
-                head += chunk
-            ssock.close()
-            dt = round(time.time() - t0, 2)
-            rec.update(ok=True, sec=dt, status_line=head.split(b"\r\n", 1)[0].decode("latin1", "replace"))
-        except Exception as e:
-            rec.update(ok=False, sec=round(time.time() - t0, 2), err=str(e)[:160])
+        rec = direct_http_probe(host, ips[0], p.path or "/")
+        rec["try"] = i + 1
         attempts.append(rec)
     out["direct_attempts"] = attempts
     oks = [a for a in attempts if a.get("ok")]
