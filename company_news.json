@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21",
+ "updated_at": "2026-12-22",
  "companies": [
   {
    "name": "紫金矿业",
@@ -456,7 +456,7 @@
    "origin": "official",
    "home": "https://www.chalco.com.cn/",
    "news_url": "https://www.chalco.com.cn/",
-   "method": "html",
+   "method": "chrome",
    "unreach": "spa",
    "stale": true,
    "rank": 2,
@@ -1738,6 +1738,15 @@
    "rank": 27,
    "items": [
     {
+     "t": "巴里克公司的Fourmile项目需要进行钻探，以释放42亿美元的价值",
+     "d": "2026-12-21",
+     "u": "https://www.mining.com/barricks-fourmile-needs-drilling-to-unlock-4-2-billion-value/",
+     "s": "该子公司将持有巴里克在内华达金矿公司61.5%的股份。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Barrick’s Fourmile needs drilling to unlock $4.2 billion value"
+    },
+    {
      "t": "巴里克在巴基斯坦的Reko Diq项目援引不可抗力条款",
      "d": "2026-12-21",
      "u": "https://www.mining.com/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/",
@@ -1880,15 +1889,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Barrick International CEO meets Mali PM in first visit since standoff"
-    },
-    {
-     "t": "巴里克建议股东拒绝New York Stock and Bond LLC对普通股发出的低于市价的“迷你要约收购” | B股新闻",
-     "d": "2026-11-20",
-     "u": "https://www.stocktitan.net/news/B/barrick-recommends-shareholders-reject-new-york-stock-and-bond-llc-s-hlejdj4tlvzf.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Barrick Recommends Shareholders Reject New York Stock and Bond LLC’s Below-Market “Mini-Tender” Offer for Common Shares | B Stock News"
     }
    ]
   },
@@ -3349,13 +3349,13 @@
    "rank": 99,
    "items": [
     {
-     "t": "智利敦促英美资源集团就Los Bronces泄漏事件作出答复",
+     "t": "Kast就Los Bronces泄漏事件召英美资源集团首席执行官邓肯·万布拉德（Duncan Wanblad）前往智利",
      "d": "2026-12-21",
-     "u": "https://www.mining.com/chile-presses-anglo-american-for-answers-over-los-bronces-spill/",
+     "u": "https://www.mining.com/kast-calls-anglo-american-ceo-duncan-wanblad-to-chile-over-los-bronces-spill/",
      "s": "此次停产是在对英美资源集团提出三项环境指控之后进行的，其中包括一项指控称该公司延迟提交了不完整的报告……",
      "k": "news",
      "src": "mining",
-     "t_en": "Chile presses Anglo American for answers over Los Bronces spill"
+     "t_en": "Kast calls Anglo American CEO Duncan Wanblad to Chile over Los Bronces spill"
     },
     {
      "t": "智利下令暂停英美资源集团的Los Bronces铜矿运营，原因是该矿造成了环境破坏",
