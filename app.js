@@ -2774,9 +2774,8 @@ function computeHotNewsLocal(n){
       seen[x.u]=1;per[x.s]=(per[x.s]||0)+1;out.push(x);
     }
   }
-  take(near,true);                  // 主池：优先保证来源多样性
-  if(out.length<n)take(near,false); // 主池：多样性已到顶的来源用来补满
-  if(out.length<n)take(far,false);  // 兜底池：信源整体停更时兜底
+  take(near,true);                  // 主池：优先保证来源多样性（严格受 HOT_SRC_CAP 约束，不突破上限）
+  if(!out.length)take(far,true);    // 兜底池：仅当14天内主池为空时才启用（同样受来源上限约束）
   for(var m=0;m<out.length;m++)out[m].rank=m+1;
   return out;
 }
