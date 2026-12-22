@@ -1,16 +1,19 @@
-# 矿业日报 — GitHub Actions 定时抓取
+# 矿业日报 — GitHub Actions 定时抓取 + 生成 + 部署（混合模式·云端主链）
 #
-# 阶段一（当前）：只跑「抓取」，产出候选池，推到 draft/fetch 分支。
-#   → 不生成页面、不部署、不碰 gh-pages、不碰 main。
-#   → 目的：积累数日运行数据，观察稳定性（尤其国内信源在境外服务器上的可达性）。
+# 2026-12-22 升级为阶段二：
+#   阶段一（抓取）+ 阶段二（LLM 生成整站 → 导出数据 → 部署 gh-pages）。
+#   - 部署依赖 DEEPSEEK_API_KEY Secret（Settings → Secrets → Actions 添加）；
+#     未配置时自动退回「阶段一·只抓取」，不影响原行为。
+#   - ⏰ 定时 04:30（北京），刻意早于本机 WorkBuddy 05:30 日更：
+#     云端先上线（缺 miningrights 源，境外 CDN 挂起不可达，诊断见 data/diag_cloud_*.json），
+#     本机 05:30 全量跑完后覆盖为完整版。电脑不开机的日子也有云端版兜底。
 #
 # 手动触发：GitHub → Actions → 本 workflow → Run workflow
-# 定时触发：每天北京时间 06:15（= UTC 22:15 前一天）
-#   ⚠️ 刻意与 WorkBuddy 旧任务的 06:00 错开 15 分钟，避免两条链路同时打对方服务器。
+# 定时触发：每天北京时间 04:30（= UTC 20:30 前一天）
 #
-# 依赖说明：所有脚本均为纯 Python 标准库，无需 pip install。
+# 依赖说明：所有脚本均为纯 Python 标准库；LLM 走 DeepSeek API（纯 urllib）。
 
-name: 矿业日报·抓取（阶段一）
+name: 矿业日报（抓取+生成+部署）
 
 on:
   # 手动触发（随时可补跑 / 复验）
@@ -20,9 +23,9 @@ on:
         description: '报告日期 YYYY-MM-DD（留空 = 今天）'
         required: false
         default: ''
-  # 定时触发：每天北京时间 06:15
+  # 定时触发：每天北京时间 04:30
   schedule:
-    - cron: '15 22 * * *'   # UTC 22:15 = 北京时间 06:15（次日）
+    - cron: '30 20 * * *'   # UTC 20:30 = 北京时间 04:30（次日）
 
 # 只读仓库内容；写权限仅用于推 draft 分支
 permissions:
@@ -43,6 +46,8 @@ jobs:
       # 配置位置：仓库 Settings → Secrets and variables → Actions → New repository secret
       # 名称必须是 LME_TOKEN，值从本机 lme_token.txt 取
       LME_TOKEN: ${{ secrets.LME_TOKEN }}
+      # DeepSeek key（阶段二·LLM 生成）；未配置时自动退回阶段一·只抓取
+      DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
       # 统一时区，保证日期判定与本地一致（北京时间）
       TZ: Asia/Shanghai
 
@@ -180,6 +185,41 @@ jobs:
               print()
               print('✅ 全部启用源均有产出')
           PY
+
+      - name: 补充抓取（公司动态/价格历史/并购/会议日程）
+        # 与本机日更同源；单源失败不阻断（沿用仓库里已提交的数据兜底）
+        continue-on-error: true
+        run: |
+          python3 fetch_company.py || echo "(公司动态抓取失败，沿用仓库数据)"
+          python3 fetch_price_history.py || echo "(价格历史抓取失败，沿用仓库数据)"
+          python3 fetch_ma.py || echo "(并购抓取失败，沿用仓库数据)"
+          python3 fetch_conferences.py || echo "(会议日程抓取失败，沿用仓库数据)"
+
+      - name: 安装测试依赖（部署闸门 QUICK_TESTS 需要）
+        run: npm ci
+
+      - name: 阶段二·LLM 生成整站
+        # bprime.pipeline：候选 → DeepSeek 摘要 → judge/repair → generate_site 渲染
+        # index.html（自动 bump build-version）→ 数字守门。失败则后续部署步骤跳过。
+        if: ${{ env.DEEPSEEK_API_KEY != '' }}
+        run: |
+          D="${{ steps.date.outputs.report_date }}"
+          python3 -m bprime.pipeline --report "$D"
+
+      - name: 阶段二·导出数据与静态件
+        if: ${{ env.DEEPSEEK_API_KEY != '' }}
+        run: |
+          python3 export_news_json.py
+          python3 build_static.py
+
+      - name: 阶段二·部署 gh-pages
+        # deploy_pages.py 自带：必需文件校验、*-data.js 语法闸门、QUICK_TESTS 测试闸门、
+        # SW 缓存名同步、单一发布者检测；REMOTE 经 MD_DEPLOY_REMOTE 走 https+token。
+        if: ${{ env.DEEPSEEK_API_KEY != '' }}
+        env:
+          MD_DEPLOY_REMOTE: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/pliucugb-cyber/mining-daily.git
+        run: |
+          python3 deploy_pages.py
 
       - name: Nightly 测试（Linux 跨平台验证，不阻断抓取）
         # 2026-10-25 D01：本 workflow 是「阶段一·只抓取」，从不生成页面/部署，

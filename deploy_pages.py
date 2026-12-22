@@ -53,7 +53,9 @@ def log(msg):
     _log.info(msg)
 SITE_NAME = '矿业资讯速览'   # 站点名（浏览器标签页标题）——约定见 REFERENCE.md §39
 WORK = os.path.join(ROOT, 'tmp', 'ghpages')
-REMOTE = 'git@github.com:pliucugb-cyber/mining-daily.git'
+# 默认走 SSH（本机）；GitHub Actions 无 SSH 密钥，用 MD_DEPLOY_REMOTE 环境变量
+# 覆盖为 https://x-access-token:<GITHUB_TOKEN>@github.com/... 形式
+REMOTE = os.environ.get('MD_DEPLOY_REMOTE') or 'git@github.com:pliucugb-cyber/mining-daily.git'
 BRANCH = 'gh-pages'
 
 # 站点必需文件（缺一不可；缺失会直接报错终止，避免推一个坏站点上去）
