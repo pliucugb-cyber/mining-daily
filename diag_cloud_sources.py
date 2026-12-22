@@ -25,6 +25,61 @@ KEYS = ["cnmn", "mining", "miningrights", "geoglobal"]  # cnmn 为对照源
 TODAY = datetime.date.today().isoformat()
 
 
+DOH_TPL = "https://223.5.5.5/resolve?name=%s&type=A"  # 阿里 DoH（云端/境外均可达）
+
+
+def doh_direct_probe(url):
+    """DoH 预解析 + 裸 socket 直连 IP（SNI/Host 用原域名）：验证「绕过 DNS 故障后境外能否访问该站点」。
+    分层定性：doh 解析失败=DoH 也不行；TLS 失败=境外连不上或被拒；HTTP 有响应=完全可修。"""
+    import urllib.request as _u
+    import socket
+    import ssl
+    from urllib.parse import urlparse
+    p = urlparse(url)
+    host = p.hostname
+    out = {"host": host}
+    try:
+        req = _u.Request(DOH_TPL % host, headers={"Accept": "application/dns-json"})
+        with _u.urlopen(req, timeout=10) as r:
+            d = json.load(r)
+        ips = [a["data"] for a in d.get("Answer", []) if a.get("type") == 1]
+        out["doh_ips"] = ips
+        if not ips:
+            out["verdict"] = "doh-no-record"
+            return out
+    except Exception as e:
+        out["verdict"] = "doh-fail"
+        out["err"] = str(e)[:120]
+        return out
+    attempts = []
+    for i in range(2):
+        t0 = time.time()
+        rec = {"try": i + 1}
+        try:
+            raw = socket.create_connection((ips[0], 443), timeout=15)
+            ctx = ssl.create_default_context()
+            ssock = ctx.wrap_socket(raw, server_hostname=host)
+            path = p.path or "/"
+            ssock.sendall(("GET %s HTTP/1.1\r\nHost: %s\r\nUser-Agent: Mozilla/5.0 md-diag\r\nConnection: close\r\n\r\n"
+                           % (path, host)).encode())
+            head = b""
+            while len(head) < 400:
+                chunk = ssock.recv(400 - len(head))
+                if not chunk:
+                    break
+                head += chunk
+            ssock.close()
+            dt = round(time.time() - t0, 2)
+            rec.update(ok=True, sec=dt, status_line=head.split(b"\r\n", 1)[0].decode("latin1", "replace"))
+        except Exception as e:
+            rec.update(ok=False, sec=round(time.time() - t0, 2), err=str(e)[:160])
+        attempts.append(rec)
+    out["direct_attempts"] = attempts
+    oks = [a for a in attempts if a.get("ok")]
+    out["verdict"] = "reachable-via-doh" if oks else "direct-fail"
+    return out
+
+
 def diag_one(key):
     cfg = next((s for s in f.SOURCES if s.get("key") == key), None)
     if not cfg:
@@ -50,6 +105,11 @@ def diag_one(key):
                            "bytes": len(txt.encode("utf-8")),
                            "head": txt[:80].replace("\n", " ")})
     out["probes"] = probes
+
+    # ①b 若原始探针失败且失败形态是 DNS 解析错，则追加「DoH 解析 + 直连 IP」探测，
+    #    验证修好 DNS 后境外到底能否访问（决定云端接管方案：全云端 vs 混合）
+    if any(not p_["ok"] and "name resolution" in str(p_.get("err", "")) for p_ in probes):
+        out["doh_direct"] = doh_direct_probe(cfg["list_url"])
 
     # ② 生产路径：与日更完全一致的 run_source（含重试、解析、过滤）
     t0 = time.time()
