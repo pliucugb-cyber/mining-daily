@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-22T08:58:34+08:00",
-  "count": 305,
+  "updated_at": "2026-12-22T19:30:38+08:00",
+  "count": 318,
   "news": [
     {
       "id": "e6dfbfa1cca6",
@@ -22,8 +22,8 @@
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "orig_category": "并购与投资",
-      "region": "国内"
+      "region": "国内",
+      "orig_category": "并购与投资"
     },
     {
       "id": "e5114fef3b96",
@@ -93,6 +93,48 @@
       "last_seen": "2026-12-22"
     },
     {
+      "id": "b8a92b88661d",
+      "title": "丹尼尔·马斯全权负责智利矿业部",
+      "url": "https://geoglobal.mnr.gov.cn/zx/kczygl/jgbg/202612/t20261222_10405601.htm",
+      "source": "全球矿产资源信息系统",
+      "orig_date": "12-22",
+      "orig_date_full": "2026-12-22",
+      "report_date": "2026-12-22",
+      "category": "企业经营",
+      "is_new": true,
+      "summary": "智利总统卡斯特进行任职9个月来第四次内阁改组，任命丹尼尔·马斯全权负责矿业部。卡斯特警告今年智利铜产量或降至二十年来最低；Cochilco预测2026年产量490万吨、同比降8.4%，2027年回升3%至508.4万吨。",
+      "embed": "ok",
+      "tags": [
+        "铜",
+        "市场",
+        "国际"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "orig_category": "政策与监管",
+      "region": "国际"
+    },
+    {
+      "id": "aae17badd9f7",
+      "title": "升水3300元，沪期铜为何午后翻绿",
+      "url": "https://www.ccmn.cn/news/ZX003/202612/cf1bc68c1c244528b4bf14df938fe074.html",
+      "source": "长江有色网",
+      "orig_date": "12-22",
+      "orig_date_full": "2026-12-22",
+      "report_date": "2026-12-22",
+      "category": "市场与价格",
+      "is_new": true,
+      "summary": "12月22日长江市场1#电解铜现货均价97,590元/吨、微跌40元，现货升水再涨180元至3,300元/吨；沪铜2702合约收91,150元/吨、跌610元（-0.66%），伦铜三个月报11,928.5美元/吨、跌0.77%，现货强而期货弱凸显年末分歧。",
+      "embed": "ok",
+      "tags": [
+        "铜"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "orig_category": "市场与价格",
+      "region": "国内"
+    },
+    {
       "id": "a8e4179768eb",
       "title": "新疆哈密市黄山南一区铜镍多金属矿勘探探矿权转让公示",
       "url": "https://ky.mnr.gov.cn/zrgs/tkzrgs/202612/t20261222_10403563.htm",
@@ -109,6 +151,26 @@
         "镍",
         "政策",
         "找矿",
+        "矿权",
+        "市场"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "a88db314dc61",
+      "title": "鸡西市城海水泥有限责任公司双阳矿山采矿权转让公示",
+      "url": "https://ky.mnr.gov.cn/zrgs/ckzrgs/202612/t20261222_10403558.htm",
+      "source": "矿业权市场",
+      "orig_date": "12-22",
+      "orig_date_full": "2026-12-22",
+      "report_date": "2026-12-22",
+      "category": "矿权交易",
+      "is_new": true,
+      "summary": "鸡西市自然资源和规划局公示鸡西市城海水泥有限责任公司双阳矿山采矿权转让（鸡自然资采转字〔2026〕2号），受让人为鸡西市恒辉建材销售有限公司，开采矿种为水泥用大理石，面积0.2055平方千米，转让价格1580.2万元、方式为出售，公示期至2027年1月4日。",
+      "embed": "ok",
+      "tags": [
+        "政策",
         "矿权",
         "市场"
       ],
@@ -139,6 +201,28 @@
       "last_seen": "2026-12-22"
     },
     {
+      "id": "8e562434ae0a",
+      "title": "2026年再生铝合金价格大幅震荡 明年仍将面临多重不确定性",
+      "url": "https://news.smm.cn/news/SKTX6BI4TWI2SLDQIVKRN7DK6OC3ASD24FMXT6Q",
+      "source": "上海有色网",
+      "orig_date": "12-22",
+      "orig_date_full": "2026-12-22",
+      "report_date": "2026-12-22",
+      "category": "市场与价格",
+      "is_new": true,
+      "summary": "受供应扰动与地缘冲突影响，2026年欧洲再生铝合金价格大幅震荡。市场参与者预计2027年一季度改善空间有限，需求疲软与产能调整仍将压制价格，当前价格底部约2,500欧元/吨，多数生产商1月订单已售罄。",
+      "embed": "ok",
+      "tags": [
+        "铝",
+        "金",
+        "市场"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "orig_category": "行业动态",
+      "region": "国际"
+    },
+    {
       "id": "8a4458847fb4",
       "title": "LME金属期货涨跌不一 伦锡三连升报逾半个月高位",
       "url": "https://www.ccmn.cn/news/ZX003/202612/6b378b868b1f4e1eb89543a0e6b43687.html",
@@ -154,6 +238,49 @@
         "铝",
         "锡",
         "市场"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "region": "国际",
+      "orig_category": "市场与价格"
+    },
+    {
+      "id": "85ff2ebf01ac",
+      "title": "澳大利亚北领地首山钨矿钻探见富矿",
+      "url": "https://geoglobal.mnr.gov.cn/zx/kcykf/ztjz/202612/t20261222_10405602.htm",
+      "source": "全球矿产资源信息系统",
+      "orig_date": "12-22",
+      "orig_date_full": "2026-12-22",
+      "report_date": "2026-12-22",
+      "category": "技术与勘查",
+      "is_new": true,
+      "summary": "斯特拉金属公司在北领地首山钨矿项目钻探见厚富矿：多里亚探区18米深处见矿36米、钨品位0.44%，含1米厚、品位12.3%的特富矿；麦金森探区42米深处见矿35米、品位0.28%。公司计划明年圈定首个资源量。",
+      "embed": "ok",
+      "tags": [
+        "金",
+        "钨"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "orig_category": "找矿成果与勘查技术",
+      "region": "国际"
+    },
+    {
+      "id": "6ed351085e0f",
+      "title": "INSG：2026年世界镍过剩10.9万吨",
+      "url": "https://geoglobal.mnr.gov.cn/zx/kydt/hyyxdt/202612/t20261222_10405600.htm",
+      "source": "全球矿产资源信息系统",
+      "orig_date": "12-22",
+      "orig_date_full": "2026-12-22",
+      "report_date": "2026-12-22",
+      "category": "市场与价格",
+      "is_new": true,
+      "summary": "国际镍研究小组（INSG）初步数据显示，2026年前10个月世界原生镍市场过剩10.9万吨；受印度尼西亚产量下降影响，世界矿山镍产量同比下降2.3%，原镍产量同比下降0.2%，消费量增长4.0%。",
+      "embed": "ok",
+      "tags": [
+        "镍",
+        "市场",
+        "国际"
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
@@ -201,8 +328,115 @@
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
+      "region": "国内",
+      "orig_category": "市场与价格"
+    },
+    {
+      "id": "641d737edb32",
+      "title": "10年期美债站上5%，贵金属全线飘绿，沪金跌破780元，PCE前谁在主导定价？",
+      "url": "https://www.ccmn.cn/news/ZX003/202612/aee62f0f770b45859e29b4aaad1a6890.html",
+      "source": "长江有色网",
+      "orig_date": "12-22",
+      "orig_date_full": "2026-12-22",
+      "report_date": "2026-12-22",
+      "category": "市场与价格",
+      "is_new": true,
+      "summary": "12月22日10年期美债收益率站上5%，贵金属全线走弱，沪金跌破780元/克。机构判断在加息路径未松动前金价大概率延续偏弱震荡，参考运行区间沪金770—825元/克、沪银9300—11200元/千克。",
+      "embed": "ok",
+      "tags": [
+        "金",
+        "银"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "orig_category": "市场与价格",
       "region": "国内"
+    },
+    {
+      "id": "5ba28d29179c",
+      "title": "美国黑粉管制扩至整只退役锂电池，稀土出口管制1月10日扩围预期升温",
+      "url": "https://www.ccmn.cn/news/ZX006/202612/ed455645ed454d5486578be67918a67d.html",
+      "source": "长江有色网",
+      "orig_date": "12-22",
+      "orig_date_full": "2026-12-22",
+      "report_date": "2026-12-22",
+      "category": "政策与监管",
+      "is_new": true,
+      "summary": "美国BIS黑粉出口限制规则更正件拟于12月22日刊登，将“黑粉”定义由破碎锂电池废料扩展至整只退役锂离子电池（电池包、模组、电芯）及加工废料，新增15个出口编码并修订DPAS许可申请信息。",
+      "embed": "ok",
+      "tags": [
+        "稀土",
+        "锂"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "orig_category": "政策与监管",
+      "region": "国际"
+    },
+    {
+      "id": "35e3b19f98a8",
+      "title": "碳酸锂现货反弹1250元，期货冲高回落9万关口拉锯，期现背离待收敛",
+      "url": "https://www.ccmn.cn/news/ZX003/202612/5031f7ada8a64e649f91d256e4455eb8.html",
+      "source": "长江有色网",
+      "orig_date": "12-22",
+      "orig_date_full": "2026-12-22",
+      "report_date": "2026-12-22",
+      "category": "市场与价格",
+      "is_new": true,
+      "summary": "碳酸锂现货报价反弹1,250元/吨，期货冲高回落、围绕9万元/吨关口拉锯。长江有色指出本轮反弹是“政策预期与低库存”对“弱需求”的定价修正，并非趋势反转，短期关注津巴布韦政策落地及下游点价节奏。",
+      "embed": "ok",
+      "tags": [
+        "锂",
+        "政策",
+        "市场"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "orig_category": "市场与价格",
+      "region": "国内"
+    },
+    {
+      "id": "2973a1b422a1",
+      "title": "日本住友金属矿山将全资控股菲律宾镍业子公司",
+      "url": "https://news.smm.cn/news/FIJMJVN5T7ETKA327QXNQE4OSQGT6WTJMHR3OZA",
+      "source": "上海有色网",
+      "orig_date": "12-22",
+      "orig_date_full": "2026-12-22",
+      "report_date": "2026-12-22",
+      "category": "并购与投资",
+      "is_new": true,
+      "summary": "住友金属矿山12月22日表示，将收购菲律宾镍业子公司Taganito HPAL Nickel Corp剩余25%股份，交易金额未披露，从而使其成为全资子公司；其中分别从三井物产子公司和Nickel Asia收购15%和10%股份，交易预计2027年1月底前完成。",
+      "embed": "ok",
+      "tags": [
+        "镍",
+        "金"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "orig_category": "并购与投资",
+      "region": "国际"
+    },
+    {
+      "id": "25a2a68f8beb",
+      "title": "全球11月原铝产量同比下降0.2% 至609.2万吨",
+      "url": "https://news.smm.cn/news/VVU7IKGAWJWY26MZNYULQCG6Q52LYWZEV5HHCZY",
+      "source": "上海有色网",
+      "orig_date": "12-22",
+      "orig_date_full": "2026-12-22",
+      "report_date": "2026-12-22",
+      "category": "市场与价格",
+      "is_new": true,
+      "summary": "国际铝业协会（IAI）数据显示，11月全球原铝产量同比下降0.2%至609.2万吨，日均产量20.31万吨；除中国和未报告地区外产量210.9万吨，日均7.03万吨。",
+      "embed": "ok",
+      "tags": [
+        "铝",
+        "市场",
+        "国际"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "orig_category": "市场与价格",
+      "region": "国际"
     },
     {
       "id": "e3fcc1de185a",
@@ -223,8 +457,28 @@
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
+      "region": "国际",
+      "orig_category": "市场与价格"
+    },
+    {
+      "id": "ca377f4d5f79",
+      "title": "海关总署：中国11月铝矿砂及其精矿进口量同比上升13.70%",
+      "url": "https://news.smm.cn/news/FCZ3KQYI3EZMTF4SXVNNNQL34HK5GOGVH7WX5LY",
+      "source": "上海有色网",
+      "orig_date": "12-21",
+      "orig_date_full": "2026-12-21",
+      "report_date": "2026-12-22",
+      "category": "市场与价格",
+      "is_new": true,
+      "summary": "海关总署数据显示，中国11月铝矿砂及其精矿进口量1,710.01万吨，环比下降13.20%、同比上升13.70%；其中自几内亚进口1,227.39万吨，环比降19.45%、同比升15.32%，自澳大利亚进口424.29万吨，环比升8.48%、同比升24.42%。",
+      "embed": "ok",
+      "tags": [
+        "铝"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "orig_category": "市场与价格",
-      "region": "国际"
+      "region": "国内"
     },
     {
       "id": "b2c5c5957a61",
@@ -244,8 +498,8 @@
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "orig_category": "找矿成果与勘查技术",
-      "region": "国际"
+      "region": "国际",
+      "orig_category": "找矿成果与勘查技术"
     },
     {
       "id": "8fc6d67a7f1b",
@@ -264,8 +518,8 @@
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "orig_category": "国际矿业动态",
-      "region": "国际"
+      "region": "国际",
+      "orig_category": "国际矿业动态"
     },
     {
       "id": "881eaab6e23d",
@@ -326,8 +580,8 @@
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "orig_category": "市场与价格",
-      "region": "国内"
+      "region": "国内",
+      "orig_category": "市场与价格"
     },
     {
       "id": "63902a0353cf",
@@ -347,8 +601,8 @@
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "orig_category": "国际矿业动态",
-      "region": "国际"
+      "region": "国际",
+      "orig_category": "国际矿业动态"
     },
     {
       "id": "5905f129c498",
@@ -393,6 +647,26 @@
       "last_seen": "2026-12-22",
       "region": "国内",
       "orig_category": "市场与价格"
+    },
+    {
+      "id": "4064d79bb425",
+      "title": "Gem Diamonds续签莱特森钻石矿租约至2036年 并再融资5,460万美元",
+      "url": "https://www.mining.com/gem-diamonds-renews-letseng-mine-lease-through-2036",
+      "source": "MINING.COM",
+      "orig_date": "12-21",
+      "orig_date_full": "2026-12-21",
+      "report_date": "2026-12-22",
+      "category": "矿权出让",
+      "is_new": true,
+      "summary": "非洲钻石矿商Gem Diamonds将其位于莱索托的Letšeng钻石矿采矿租约续签至2036年12月，并与南非Nedbank、标准银行达成约5,460万美元循环信贷再融资，其中Gem Diamonds获2,250万美元、Letšeng Diamonds获3,210万美元，期限12个月并可申请延长两次。（原题：Gem Diamonds renews Letšeng mine lease through 2036）",
+      "embed": "ok",
+      "tags": [
+        "银"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "orig_category": "国际矿业动态",
+      "region": "国际"
     },
     {
       "id": "35b7b7dedef5",
@@ -481,8 +755,8 @@
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "orig_category": "国际矿业动态",
-      "region": "国际"
+      "region": "国际",
+      "orig_category": "国际矿业动态"
     },
     {
       "id": "1bb6db327877",
@@ -501,8 +775,8 @@
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "orig_category": "市场与价格",
-      "region": "国内"
+      "region": "国内",
+      "orig_category": "市场与价格"
     },
     {
       "id": "131313cd08d2",
@@ -522,8 +796,8 @@
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "orig_category": "市场与价格",
-      "region": "国内"
+      "region": "国内",
+      "orig_category": "市场与价格"
     },
     {
       "id": "112dae3fe382",
@@ -1248,8 +1522,8 @@
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "orig_category": "政策与监管",
-      "region": "国际"
+      "region": "国际",
+      "orig_category": "政策与监管"
     },
     {
       "id": "5df5f788a850",
@@ -2382,8 +2656,8 @@
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "orig_category": "行业动态",
-      "region": "国内"
+      "region": "国内",
+      "orig_category": "行业动态"
     },
     {
       "id": "61869c6c1be4",
@@ -2466,8 +2740,8 @@
       "tags": [],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "orig_category": "行业动态",
-      "region": "国内"
+      "region": "国内",
+      "orig_category": "行业动态"
     },
     {
       "id": "407c5167ee53",
