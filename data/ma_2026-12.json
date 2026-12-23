@@ -1,8 +1,25 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-18T09:28:00+08:00",
-  "count": 17,
+  "updated_at": "2026-12-23T09:03:49+08:00",
+  "count": 18,
   "news": [
+    {
+      "id": "36525e2063fb",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225739736.PDF",
+      "title": "盛和资源控股股份有限公司关于转让控股子公司部分股权签署《股权转让合作协议之补充协议》的公告",
+      "source": "巨潮资讯网·盛和资源",
+      "orig_date": "12-23",
+      "orig_date_full": "2026-12-23",
+      "report_date": "2026-12-23",
+      "category": "并购与投资",
+      "company": "盛和资源",
+      "sec_code": "600392",
+      "ma_type": "股权转让",
+      "summary": "盛和资源（600392）披露《盛和资源控股股份有限公司关于转让控股子公司部分股权签署《股权转让合作协议之补充协议》的公告》，涉及股权转让。",
+      "tags": [
+        "并购"
+      ]
+    },
     {
       "id": "a3f16e3e2f60",
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-18/1225732147.PDF",
