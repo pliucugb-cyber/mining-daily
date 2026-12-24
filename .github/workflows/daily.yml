@@ -186,8 +186,27 @@ jobs:
               print('✅ 全部启用源均有产出')
           PY
 
+      - name: 检查今日是否已由本机产出
+        # 混合模式核心闸门：GitHub 定时触发在本仓库经常延迟数小时，云端实际开跑时间
+        # 可能晚于本机 05:30 日更。若 gh-pages 顶端 index.html 的 build-version 已是
+        # 今日（= 本机已产出完整版），云端跳过生成与部署——云端是兜底，不是覆盖者。
+        id: chk
+        run: |
+          git fetch origin gh-pages --depth 1 || true
+          BV=$(git show FETCH_HEAD:index.html 2>/dev/null | grep -o 'build-version" content="[0-9-]*' | grep -o '[0-9-]*$' || echo "")
+          D=$(date +%Y%m%d)
+          echo "线上 build-version：${BV:-（无）}，今日：$D"
+          if [ -n "$BV" ] && [ "${BV#"$D"}" != "$BV" ]; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+            echo "⏭️ 今日日报已由本机产出（build $BV），云端跳过生成与部署（云端只兜底，不覆盖完整版）"
+          else
+            echo "skip=0" >> "$GITHUB_OUTPUT"
+            echo "✅ 线上尚无今日版本，云端将执行生成与部署（本机兜底缺位时的接管路径）"
+          fi
+
       - name: 补充抓取（公司动态/价格历史/并购/会议日程）
         # 与本机日更同源；单源失败不阻断（沿用仓库里已提交的数据兜底）
+        if: ${{ steps.chk.outputs.skip != '1' }}
         continue-on-error: true
         run: |
           python3 fetch_company.py || echo "(公司动态抓取失败，沿用仓库数据)"
@@ -196,18 +215,19 @@ jobs:
           python3 fetch_conferences.py || echo "(会议日程抓取失败，沿用仓库数据)"
 
       - name: 安装测试依赖（部署闸门 QUICK_TESTS 需要）
+        if: ${{ steps.chk.outputs.skip != '1' }}
         run: npm ci
 
       - name: 阶段二·LLM 生成整站
         # bprime.pipeline：候选 → DeepSeek 摘要 → judge/repair → generate_site 渲染
         # index.html（自动 bump build-version）→ 数字守门。失败则后续部署步骤跳过。
-        if: ${{ env.DEEPSEEK_API_KEY != '' }}
+        if: ${{ env.DEEPSEEK_API_KEY != '' && steps.chk.outputs.skip != '1' }}
         run: |
           D="${{ steps.date.outputs.report_date }}"
           python3 -m bprime.pipeline --report "$D"
 
       - name: 阶段二·导出数据与静态件
-        if: ${{ env.DEEPSEEK_API_KEY != '' }}
+        if: ${{ env.DEEPSEEK_API_KEY != '' && steps.chk.outputs.skip != '1' }}
         run: |
           python3 export_news_json.py
           python3 build_static.py
@@ -215,7 +235,7 @@ jobs:
       - name: 阶段二·部署 gh-pages
         # deploy_pages.py 自带：必需文件校验、*-data.js 语法闸门、QUICK_TESTS 测试闸门、
         # SW 缓存名同步、单一发布者检测；REMOTE 经 MD_DEPLOY_REMOTE 走 https+token。
-        if: ${{ env.DEEPSEEK_API_KEY != '' }}
+        if: ${{ env.DEEPSEEK_API_KEY != '' && steps.chk.outputs.skip != '1' }}
         env:
           MD_DEPLOY_REMOTE: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/pliucugb-cyber/mining-daily.git
         run: |
