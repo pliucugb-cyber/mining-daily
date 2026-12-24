@@ -23,6 +23,10 @@ on:
         description: '报告日期 YYYY-MM-DD（留空 = 今天）'
         required: false
         default: ''
+      force:
+        description: '强制生成并部署（忽略「本机已产出」闸门，演练兜底链路用）'
+        required: false
+        default: 'false'
   # 定时触发：每天北京时间 04:30
   schedule:
     - cron: '30 20 * * *'   # UTC 20:30 = 北京时间 04:30（次日）
@@ -187,6 +191,7 @@ jobs:
           PY
 
       - name: 检查今日是否已由本机产出
+        env:/n          FORCE: ${{ github.event.inputs.force }}
         # 混合模式核心闸门：GitHub 定时触发在本仓库经常延迟数小时，云端实际开跑时间
         # 可能晚于本机 05:30 日更。若 gh-pages 顶端 index.html 的 build-version 已是
         # 今日（= 本机已产出完整版），云端跳过生成与部署——云端是兜底，不是覆盖者。
@@ -196,7 +201,10 @@ jobs:
           BV=$(git show FETCH_HEAD:index.html 2>/dev/null | grep -o 'build-version" content="[0-9-]*' | grep -o '[0-9-]*$' || echo "")
           D=$(date +%Y%m%d)
           echo "线上 build-version：${BV:-（无）}，今日：$D"
-          if [ -n "$BV" ] && [ "${BV#"$D"}" != "$BV" ]; then
+          if [ "$FORCE" = "true" ]; then
+            echo "skip=0" >> "$GITHUB_OUTPUT"
+            echo "🔧 强制模式：忽略「本机已产出」闸门，演练完整兜底链路"
+          elif [ -n "$BV" ] && [ "${BV#"$D"}" != "$BV" ]; then
             echo "skip=1" >> "$GITHUB_OUTPUT"
             echo "⏭️ 今日日报已由本机产出（build $BV），云端跳过生成与部署（云端只兜底，不覆盖完整版）"
           else
