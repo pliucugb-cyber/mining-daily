@@ -1,8 +1,98 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-23T09:03:49+08:00",
-  "count": 18,
+  "updated_at": "2026-12-24T09:46:11+08:00",
+  "count": 23,
   "news": [
+    {
+      "id": "7b8e18eab11b",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741209.PDF",
+      "title": "北京市嘉源律师事务所关于五矿集团湖南金属矿产有限公司收购中钨高新材料股份有限公司免于发出要约的法律意见书",
+      "source": "巨潮资讯网·中钨高新",
+      "orig_date": "12-24",
+      "orig_date_full": "2026-12-24",
+      "report_date": "2026-12-24",
+      "category": "并购与投资",
+      "company": "中钨高新",
+      "sec_code": "000657",
+      "ma_type": "股权/资产收购",
+      "summary": "中钨高新（000657）披露《北京市嘉源律师事务所关于五矿集团湖南金属矿产有限公司收购中钨高新材料股份有限公司免于发出要约的法律意见书》，涉及股权/资产收购。",
+      "tags": [
+        "并购",
+        "金",
+        "钨"
+      ]
+    },
+    {
+      "id": "55c2bbb5ffd3",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741210.PDF",
+      "title": "中钨高新材料股份有限公司收购报告书摘要",
+      "source": "巨潮资讯网·中钨高新",
+      "orig_date": "12-24",
+      "orig_date_full": "2026-12-24",
+      "report_date": "2026-12-24",
+      "category": "并购与投资",
+      "company": "中钨高新",
+      "sec_code": "000657",
+      "ma_type": "股权/资产收购",
+      "summary": "中钨高新（000657）披露《中钨高新材料股份有限公司收购报告书摘要》，涉及股权/资产收购。",
+      "tags": [
+        "并购",
+        "钨"
+      ]
+    },
+    {
+      "id": "414c40eba98e",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741495.PDF",
+      "title": "关于巨龙铜业矿区新增资源储量通过评审备案的公告",
+      "source": "巨潮资讯网·藏格矿业",
+      "orig_date": "12-24",
+      "orig_date_full": "2026-12-24",
+      "report_date": "2026-12-24",
+      "category": "并购与投资",
+      "company": "藏格矿业",
+      "sec_code": "000408",
+      "ma_type": "增资/认购",
+      "summary": "藏格矿业（000408）披露《关于巨龙铜业矿区新增资源储量通过评审备案的公告》，涉及增资/认购。",
+      "tags": [
+        "并购",
+        "铜"
+      ]
+    },
+    {
+      "id": "30c1e9b7b3ca",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741351.PDF",
+      "title": "紫金矿业集团股份有限公司关于巨龙矿区新增资源储量通过评审备案的公告",
+      "source": "巨潮资讯网·紫金矿业",
+      "orig_date": "12-24",
+      "orig_date_full": "2026-12-24",
+      "report_date": "2026-12-24",
+      "category": "并购与投资",
+      "company": "紫金矿业",
+      "sec_code": "601899",
+      "ma_type": "增资/认购",
+      "summary": "紫金矿业（601899）披露《紫金矿业集团股份有限公司关于巨龙矿区新增资源储量通过评审备案的公告》，涉及增资/认购。",
+      "tags": [
+        "并购",
+        "金"
+      ]
+    },
+    {
+      "id": "15c414942624",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741449.PDF",
+      "title": "株冶集团收购报告书摘要",
+      "source": "巨潮资讯网·株冶集团",
+      "orig_date": "12-24",
+      "orig_date_full": "2026-12-24",
+      "report_date": "2026-12-24",
+      "category": "并购与投资",
+      "company": "株冶集团",
+      "sec_code": "600961",
+      "ma_type": "股权/资产收购",
+      "summary": "株冶集团（600961）披露《株冶集团收购报告书摘要》，涉及股权/资产收购。",
+      "tags": [
+        "并购"
+      ]
+    },
     {
       "id": "36525e2063fb",
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225739736.PDF",
