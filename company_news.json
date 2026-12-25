@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24",
+ "updated_at": "2026-12-25",
  "companies": [
   {
    "name": "紫金矿业",
@@ -407,7 +407,7 @@
    "origin": "official",
    "home": "https://www.chalco.com.cn/",
    "news_url": "https://www.chalco.com.cn/",
-   "method": "html",
+   "method": "chrome",
    "unreach": "spa",
    "stale": true,
    "rank": 2,
@@ -2769,6 +2769,15 @@
    "rank": 99,
    "items": [
     {
+     "t": "嘉能可首席执行官对2027年与力拓达成交易持开放态度",
+     "d": "2026-12-24",
+     "u": "https://www.mining.com/glencore-ceo-keeps-door-open-to-a-deal-with-rio-tinto-in-2027/",
+     "s": "随着大宗商品交易利润有望创下接近历史纪录的一年，铜业务的扩张和潜在的刚果股权出售成为关注焦点。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Glencore CEO keeps door open to a deal with Rio Tinto in 2027"
+    },
+    {
      "t": "力拓以2.28亿美元的交易将McEwen Copper的持股翻倍",
      "d": "2026-12-22",
      "u": "https://www.mining.com/rio-tinto-doubles-mcewen-copper-stake-in-228-million-deal/",
@@ -2884,15 +2893,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Rio Tinto pumps $1.4 billion into lithium projects in Argentina"
-    },
-    {
-     "t": "力拓（ Rio Tinto ）在人才短缺的情况下关注56 ％的首席执行官加薪",
-     "d": "2026-10-28",
-     "u": "https://www.mining.com/rio-tinto-eyes-56-ceo-pay-hike-amid-talent-crunch/",
-     "s": "根据德勤4月份的一份报告，富时100指数公司的首席执行官薪酬中位数在2025年同比增长18% ，达到589万英镑。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Rio Tinto eyes 56% CEO pay hike amid talent crunch"
     }
    ]
   },
@@ -3192,6 +3192,24 @@
    "rank": 99,
    "items": [
     {
+     "t": "消息人士称，物流公司Access World的所有权将归还给嘉能可",
+     "d": "2026-12-24",
+     "u": "https://www.mining.com/web/ownership-of-logistics-firm-access-world-reverts-to-glencore-sources-say/",
+     "s": "总部位于英属维尔京群岛的Global Capital Merchants于2022年以1.76亿美元的企业价值从嘉能可手中收购了Access World。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Ownership of logistics firm Access World reverts to Glencore, sources say"
+    },
+    {
+     "t": "嘉能可首席执行官对2027年与力拓达成交易持开放态度",
+     "d": "2026-12-24",
+     "u": "https://www.mining.com/glencore-ceo-keeps-door-open-to-a-deal-with-rio-tinto-in-2027/",
+     "s": "随着大宗商品交易利润有望创下接近历史纪录的年度业绩，铜业务的扩张和潜在的刚果股权出售成为关注焦点。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Glencore CEO keeps door open to a deal with Rio Tinto in 2027"
+    },
+    {
      "t": "随着刚果限制出口，嘉能可研究钴金属冶炼厂",
      "d": "2026-12-23",
      "u": "https://www.mining.com/web/glencore-studies-cobalt-metal-plant-as-congo-restricts-exports/",
@@ -3262,24 +3280,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "US courts Glencore, First Quantum for new copper smelter"
-    },
-    {
-     "t": "嘉能可下调铜矿前景，但预计2027年产量将回升",
-     "d": "2026-12-07",
-     "u": "https://www.mining.com/glencore-trims-copper-outlook-but-eyes-output-rebound/",
-     "s": "今年早些时候，嘉能可与Orion CMC签署了一份谅解备忘录，涉及Mutanda Mining和Kamoto Copper Company的股权。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Glencore trims copper outlook but eyes output rebound in 2027"
-    },
-    {
-     "t": "赞助的问答视频：嘉能可技术公司瞄准尾矿中的铜",
-     "d": "2026-11-30",
-     "u": "https://www.mining.com/joint-venture/sponsored-qa-video-glencore-technology-targets-copper-in-tailings/",
-     "s": "TNM：我们通常认为尾矿是加工后留下的废弃物，但您认为其中仍有价值被浪费。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Sponsored Q&A video: Glencore Technology targets copper in tailings"
     }
    ]
   },
@@ -3299,6 +3299,15 @@
    "stale": false,
    "rank": 99,
    "items": [
+    {
+     "t": "英美资源集团将洛斯布龙塞斯铜矿的停产期延长15个工作日",
+     "d": "2026-12-24",
+     "u": "https://www.mining.com/anglo-american-extends-los-bronces-halt-for-15-business-days/",
+     "s": "重启将取决于阴极电解厂水系统的维修情况以及智利相关主管部门的批准。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Anglo American extends Los Bronces halt for 15 business days"
+    },
     {
      "t": "英美资源集团首席执行官因Los Bronces项目接受智利检察官的讯问",
      "d": "2026-12-23",
@@ -3379,15 +3388,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Anglo American sends accumulated water at Chile mine into nearby estuary"
-    },
-    {
-     "t": "英美资源集团完成39亿美元的澳大利亚炼焦煤业务交易",
-     "d": "2026-11-30",
-     "u": "https://www.mining.com/anglo-american-completes-3-9-billion-deal-for-steelmaking-coal-business-in-australia/",
-     "s": "英美资源集团（LON：AAL）已完成其澳大利亚炼焦煤矿的出售，交易金额高达30亿美元。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Anglo American completes $3.9 billion deal for steelmaking coal business in Australia"
     }
    ]
   },
