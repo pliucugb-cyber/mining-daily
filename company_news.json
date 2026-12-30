@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28",
+ "updated_at": "2026-12-30",
  "companies": [
   {
    "name": "紫金矿业",
@@ -18,6 +18,13 @@
    "rank": 1,
    "items": [
     {
+     "t": "一张5G专网 打造高原矿山的“最强大脑”",
+     "d": "2026-12-29",
+     "u": "https://www.zjky.cn/news/news-detail-123091.htm",
+     "s": "",
+     "k": "news"
+    },
+    {
      "t": "从受助到授业 织就锦绣生活",
      "d": "2026-12-23",
      "u": "https://www.zjky.cn/news/news-detail-123089.htm",
@@ -29,13 +36,6 @@
      "d": "2026-12-22",
      "u": "https://www.zjky.cn/news/news-detail-123088.htm",
      "s": "各方正协同推进，争取将博尔马拉松的级别持续提升，打造具有区域影响力的赛事品牌。塞紫铜还携手博尔市、马伊丹佩克市开展花园城市共建计划，以马拉松为窗口，向全球展示绿色矿业、花园城市的魅力。",
-     "k": "news"
-    },
-    {
-     "t": "一座矿，托起多种人生",
-     "d": "2026-12-22",
-     "u": "https://www.zjky.cn/news/news-detail-123086.htm",
-     "s": "",
      "k": "news"
     },
     {
@@ -77,6 +77,13 @@
    "stale": false,
    "rank": 6,
    "items": [
+    {
+     "t": "新华社《经济参考报》：江铜高精铜板带“借链研发”带动产品力跃升",
+     "d": "2026-12-28",
+     "u": "https://www.jxcc.com/news/details_474_7757.html",
+     "s": "12月24日，新华社《经济参考报》刊发文章《江铜高精铜板带：“借链研发”带动产品力跃升》，聚焦江铜高精铜板带公司以“借链研发”推动研发攻关与项目建设同步提速、以定制化技术方案实现从技术突破到市场订单转化的生动实践，展现该公司深耕高端铜基新材料、加快产品迭代升级、推进国产替代的强劲脉动。",
+     "k": "news"
+    },
     {
      "t": "铜行业、江西省首家！江铜贵冶入选国家领航级智能工厂培育名单",
      "d": "2026-11-23",
@@ -145,6 +152,34 @@
    "rank": 11,
    "items": [
     {
+     "t": "蒋培进到金冠铜业检查安全生产工作",
+     "d": "2026-12-30",
+     "u": "http://www.tlys.cn/news.aspx?cid=26883&classid=383",
+     "s": "12月28日下午，集团公司党委副书记、总经理蒋培进以“四不两直”方式到金冠铜业检查安全生产工作。股份公司党委书记、经理文燕陪同。",
+     "k": "news"
+    },
+    {
+     "t": "产业研究院抓好年末决算工作",
+     "d": "2026-12-30",
+     "u": "http://www.tlys.cn/news.aspx?cid=26882&classid=383",
+     "s": "日前，为高质量完成年度结账、真实反映全年经营成果，产业研究院深化业财融合，统筹推进各项结算任务。一是主动对接业务一线，及时掌握项目履约进度、合同执行和收支实现情况，共同核对业务数据，坚持预算刚性约束，确保结算与预算管理有效衔接。二是把会计信息质量和内控合规摆在重要位置，规范审批权限和核算口径。",
+     "k": "news"
+    },
+    {
+     "t": "米拉多铜矿强化铜精矿内陆运输安全管控",
+     "d": "2026-12-29",
+     "u": "http://www.tlys.cn/news.aspx?cid=26878&classid=383",
+     "s": "一是结合当地宵禁政策及高危区域情况，动态调整送货计划，优化路线及发车时间，加强行车安全管控。二是落实GPS全程监控、出车前车况及证件检查，及时跟踪车辆运行情况，发现异常立即启动应急程序核实处理。三是加强驾驶员安全培训及应急演练，严明行车纪律，提升防范意识与应急处突能力。",
+     "k": "news"
+    },
+    {
+     "t": "庐江矿业抓实岁末年初安全生产",
+     "d": "2026-12-29",
+     "u": "http://www.tlys.cn/news.aspx?cid=26877&classid=383",
+     "s": "一是强化设备防冻运维。聚焦提升、运输、给排水等核心设备及管路，健全检查维保机制，重点排查防冻、保温、部件磨损等，确保设备稳定运行。二是严把尾矿库安全关。严格落实冬季放矿要求，加密坝体、排水排洪构筑物巡查，依托在线监测系统实时管控设备状态，严防冻裂、漏水、淤塞等隐患。三是深化消防安全整治。",
+     "k": "news"
+    },
+    {
      "t": "庐江矿业一项目入选国家矿山机器人应用验证试点名单",
      "d": "2026-12-28",
      "u": "http://www.tlys.cn/news.aspx?cid=26875&classid=383",
@@ -191,34 +226,6 @@
      "d": "2026-12-23",
      "u": "http://www.tlys.cn/news.aspx?cid=26860&classid=383",
      "s": "日前，金新铜业广泛征集员工关于“民生、民情、民心、民智”方面的意见和建议，并召开专门会议逐条落实，对可立即解决的问题，制定解决方案，限时解决；对受客观条件限制暂时无法解决的诉求，主动与员工正面沟通解释。下一步，该公司将持续践行正确政绩观，以实际行动凝聚发展合力，推动人企共同发展。",
-     "k": "news"
-    },
-    {
-     "t": "金隆铜业智能运维中心项目入选省级拟支持名单",
-     "d": "2026-12-22",
-     "u": "http://www.tlys.cn/news.aspx?cid=26853&classid=383",
-     "s": "日前，省工信厅公示2026年制造强省建设系列政策、中小企业发展政策资金拟支持项目（第三批）名单。金隆铜业申报的“培育人工智能应用场景设备智能运维中心”项目成功入选。下一步，该公司将依托省级政策支持，进一步整合多源设备数据，优化模型迭代机制，构建覆盖冶炼核心装备的预测性维护闭环体系。",
-     "k": "news"
-    },
-    {
-     "t": "天马山矿、金威铜业等抓好防寒防冻工作",
-     "d": "2026-12-22",
-     "u": "http://www.tlys.cn/news.aspx?cid=26852&classid=383",
-     "s": "日前，天马山矿、金威铜业压实雨雪天气安全管理责任，深化安全宣教，严格落实24小时应急值守制度，加强易冻部位、关键设备保温和隐患排查整治，扎实开展除雪清障工作，确保生产生活平稳有序。",
-     "k": "news"
-    },
-    {
-     "t": "铜陵铜箔开展户外设备专项点检活动",
-     "d": "2026-12-21",
-     "u": "http://www.tlys.cn/news.aspx?cid=26849&classid=383",
-     "s": "一是抓实预防性维护，结合生产间隙组织点检人员摸排设备工况，提前做好低温防护，夯实设备运行基础。二是紧盯重点区域，对溶铜、水处理区域泵机、管道阀门、仪表等设施开展专项点检，核查防冻保温和设备运行状态。三是强化动态巡查。落实雪天巡检制度，持续关注户外设备运行情况，保障生产安全平稳有序。",
-     "k": "news"
-    },
-    {
-     "t": "庐江矿业积极应对雨雪恶劣天气",
-     "d": "2026-12-21",
-     "u": "http://www.tlys.cn/news.aspx?cid=26848&classid=383",
-     "s": "日前，庐江矿业坚持“机械为主、人工为辅”，迅速启动冬季除雪保通应急预案，第一时间组织清雪保畅作业。按照“铲车推雪、洒水车冲洗、人工补边”的作业流程，及时清除路面积雪结冰。同步加强陡坡弯道、井口厂区等重点部位巡查值守，落实防滑防冻措施，确保矿区道路畅通、车辆运输顺畅、职工通勤安全有序。",
      "k": "news"
     }
    ]
@@ -275,10 +282,17 @@
      "k": "news"
     },
     {
+     "t": "中铝集团第九届创新创意创效大赛决赛举行",
+     "d": "2026-12-08",
+     "u": "https://finance.sina.com.cn/money/future/wemedia/2026-12-08/doc-inkcmqtk6024127.shtml",
+     "s": "2026-12-08 17:03 云南铜业回购注销缩股本，溢价六成传递低估信号",
+     "k": "news"
+    },
+    {
      "t": "云南铜业回购注销缩股本，溢价六成传递低估信号",
      "d": "2026-12-08",
      "u": "https://finance.sina.com.cn/stock/bxjj/2026-12-08/doc-inkcmkmi3055610.shtml",
-     "s": "2026-12-08 09:16 云南铜业融资余额连续增加3天，占流通市值6.70%",
+     "s": "炒期货上新浪、实时行情信息全。云南铜业发布 《关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告》。查看公告ID原文&gt;&gt;回购执行与战略意图公司拟以1至2亿元集中竞价回购，预计占总股本0.21%至0.42%，回购股份全部注销并减少注册资本，核心意图...",
      "k": "news"
     }
    ]
@@ -752,13 +766,6 @@
      "k": "news"
     },
     {
-     "t": "中国黄金集团与常德市人民政府举行会谈并签署战略...",
-     "d": "2026-11-01",
-     "u": "https://www.chinagoldgroup.com/zghj/xwzx/jtyw/2026/11/I1571630280437923840.html",
-     "s": "11月14日，集团公司党委书记、董事长周洲与常德市委副书记、市长周振宇举行会谈，双方围绕矿产资源勘查开发、传统矿业产业转型升级、打造特色区域产业集群、辐照大健康产业建设等领域进行深入交流。集团公司党委副书记、董事、工会主席覃荆文，副总经理王佐满；常德市人民政府副市长唐慧、王先波出席会谈。",
-     "k": "news"
-    },
-    {
      "t": "央视财经| 博物馆内全方位体验黄金开采全流程",
      "d": "2026-09-01",
      "u": "https://www.chinagoldgroup.com/zghj/xwzx/mtgz/2026/9/I1551959640089034752.html",
@@ -1085,13 +1092,6 @@
      "u": "https://www.huayou.com/news/corporate-news/786",
      "s": "华友四维检测QC小组本次获奖课题聚焦成品主含量检测时效瓶颈，创新性开发“XRF压片技术”，在前驱体成品检测场景中替代传统“ICP+人工滴定联用测试技术”，实现检测效率提升76%，检测单价下降75%，同时有效减少酸雾及废水排放。",
      "k": "news"
-    },
-    {
-     "t": "合作共建 共赢未来——中国·华友第十一届国际年会开幕",
-     "d": "2026-11-26",
-     "u": "https://www.huayou.com/news/corporate-news/783",
-     "s": "11月25日下午，以“合作共建、共赢未来”为主题的中国·华友第十一届国际年会盛大开幕",
-     "k": "news"
     }
    ]
   },
@@ -1171,6 +1171,20 @@
    "stale": false,
    "rank": 3,
    "items": [
+    {
+     "t": "近3.5亿元！北方稀土并购重组双项目落子 全产业链布局再加码",
+     "d": "2026-12-30",
+     "u": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwiws0876483.shtml",
+     "s": "转自：内蒙古国资委为落实北方稀土“十五五”规划及“提质增效重回报”行动方案，近日，包钢集团所属北方稀土发布公告，累计出资近3.5亿元，并购重组金蒙汇磁成立北方稀土金蒙汇磁新材料（内蒙古）有限公司，并购重组江西奉兴成立北方稀土奉兴新材料（江西...",
+     "k": "news"
+    },
+    {
+     "t": "稀土行情再起，包钢拟增持北方稀土，配额倒逼行业整合提速",
+     "d": "2026-12-29",
+     "u": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvack1790779.shtml",
+     "s": "近日，摩根士丹利具身智能团队发布《2027 机器人 年鉴》，预测到2050年，减速器需求增长323倍，而稀土磁材需求增长502倍。高盛也在最新的研报中提到，2027年，全球氧化镨钕供应缺口预测由此前的约2400吨上调至6900吨。此外，高盛方面表示，稀土供应的瓶颈主要集中于冶炼分离环节。",
+     "k": "news"
+    },
     {
      "t": "【稀土要闻】十四阶段提出改善项目3093项 北方稀土2026年员工自主改善发布会举行",
      "d": "2026-12-25",
@@ -1653,6 +1667,15 @@
    "rank": 27,
    "items": [
     {
+     "t": "巴基斯坦因半岛电视台报道巴里克矿场袭击事件而关闭其业务",
+     "d": "2026-12-27",
+     "u": "https://www.mining.com/web/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage/",
+     "s": "针对半岛电视台的这一举措正值人们对巴基斯坦境内外媒的运营限制日益加剧感到担忧之际。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage"
+    },
+    {
      "t": "巴里克公司的Fourmile项目需要进行钻探，以释放42亿美元的价值",
      "d": "2026-12-21",
      "u": "https://www.mining.com/barricks-fourmile-needs-drilling-to-unlock-4-2-billion-value/",
@@ -1795,15 +1818,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Barrick gives mine managers more say on targets"
-    },
-    {
-     "t": "巴里克国际首席执行官在僵局后的首次访问中会晤马里总理",
-     "d": "2026-11-25",
-     "u": "https://www.mining.com/web/barrick-international-ceo-meets-mali-pm-in-first-visit-since-standoff/",
-     "s": "2023年至2025年间，马里政府与巴里克就黄金矿区的利润分配和控制权问题发生冲突。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Barrick International CEO meets Mali PM in first visit since standoff"
     }
    ]
   },
@@ -1823,6 +1837,15 @@
    "stale": false,
    "rank": 26,
    "items": [
+    {
+     "t": "PT Freeport Indonesia完成2027年到期的4.763%优先票据的赎回 | FCX股票新闻",
+     "d": "2026-12-29",
+     "u": "https://www.stocktitan.net/news/FCX/pt-freeport-indonesia-completes-redemption-of-4-763-senior-notes-due-8vs9j9exl7ah.html",
+     "s": "",
+     "k": "news",
+     "src": "agg",
+     "t_en": "PT Freeport Indonesia Completes Redemption of 4.763% Senior Notes Due 2027 | FCX Stock News"
+    },
     {
      "t": "Freeport宣布发放普通股季度现金股息| FCX股票新闻",
      "d": "2026-12-16",
@@ -1894,15 +1917,6 @@
      "src": "edgar",
      "k": "reg",
      "t_en": ""
-    },
-    {
-     "t": "Freeport宣布计划提高美国铜和钼产量| FCX股票新闻",
-     "d": "2026-11-04",
-     "u": "https://www.stocktitan.net/news/FCX/freeport-announces-plans-to-boost-u-s-copper-molybdenum-u9wh3s7sqygu.html",
-     "s": "",
-     "k": "news",
-     "src": "agg",
-     "t_en": "Freeport Announces Plans to Boost U.S. Copper & Molybdenum Production | FCX Stock News"
     },
     {
      "t": "图：格拉斯伯格斜坡加速延迟上的Freeport-McMoRan库存陨石坑",
@@ -2454,13 +2468,6 @@
      "k": "news"
     },
     {
-     "t": "白银有色集团股份有限公司供应链尽责管理进展报告2025—2026",
-     "d": "2026-12-24",
-     "u": "http://www.bynmc.com/touzizheguanxi/gonggaoxinxi/20261224/10564559800269113bf.htm",
-     "s": "",
-     "k": "news"
-    },
-    {
      "t": "甘肃省铜铅锌资源高值高效利用创新联合体理事会暨项目推进工作会在兰州召开",
      "d": "2026-12-08",
      "u": "http://www.bynmc.com/xinwenzhongxin/jituanxinwen/20261208/092302091f4d6a05533.htm",
@@ -2658,13 +2665,6 @@
      "d": "2026-12-03",
      "u": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkavqee6354837.shtml",
      "s": "（来源：环球豪源基金）12月2日，据Reuters报道，中国五矿旗下五矿资源（MMG）正在与欧盟委员会讨论新的并购补救方案，考虑出售巴西镍矿资产部分少数股权，并提供长期产品承购权，以推动其收购Anglo American巴西镍业务的交易获得...",
-     "k": "news"
-    },
-    {
-     "t": "五矿资源(01208)：重组董事委员会并成立两个委员会",
-     "d": "2026-12-01",
-     "u": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-01/doc-inkarsvy3002963.shtml",
-     "s": "五矿资源(01208)发布公告，董事会已批准重整及重组董事委员会，自2026年12月1日起生效：更新审核及风险管理委员会，由新委员会取代原有的审核及风险管理委员会;成立管治及可持续发展委员会及人事委员会，承接原管治、薪酬、提名及可持续发展委...",
      "k": "news"
     }
    ]
@@ -3242,6 +3242,15 @@
    "rank": 99,
    "items": [
     {
+     "t": "智利勒令英美资源集团清理已停产的洛斯布龙塞斯矿的泄漏残留物",
+     "d": "2026-12-29",
+     "u": "https://www.mining.com/web/chile-orders-anglo-american-to-clear-spill-residue-at-halted-los-bronces-mine/",
+     "s": "英美资源集团在周一晚间的报告中表示，“没有新的运营排放”。",
+     "k": "news",
+     "src": "mining",
+     "t_en": "Chile orders Anglo American to clear spill residue at halted Los Bronces mine"
+    },
+    {
      "t": "智利法院下令延长英美资源集团铜矿的停产期",
      "d": "2026-12-27",
      "u": "https://www.mining.com/web/chilean-court-orders-extension-of-shutdown-at-anglo-americans-copper-mine/",
@@ -3321,15 +3330,6 @@
      "k": "news",
      "src": "mining",
      "t_en": "Chile tightens oversight of Anglo American’s Los Bronces mine"
-    },
-    {
-     "t": "智利监管机构命令英美资源集团限制Los Bronces的排放，并传唤其高管",
-     "d": "2026-12-03",
-     "u": "https://www.mining.com/web/chile-regulator-orders-anglo-american-to-curb-los-bronces-discharges-summons-executives/",
-     "s": "在矿场一周内发生两起事故后，监管机构于周四召集三名公司高管出庭作证。",
-     "k": "news",
-     "src": "mining",
-     "t_en": "Chile regulator orders Anglo American to curb Los Bronces discharges, summons executives"
     }
    ]
   },
