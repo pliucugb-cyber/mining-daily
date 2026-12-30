@@ -1,8 +1,42 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-25T08:52:50+08:00",
-  "count": 24,
+  "updated_at": "2026-12-30T09:04:52+08:00",
+  "count": 26,
   "news": [
+    {
+      "id": "dee4ec002081",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225755784.PDF",
+      "title": "关于意向收购境外公司股权并签署《协议备忘录》的公告",
+      "source": "巨潮资讯网·力勤资源",
+      "orig_date": "12-30",
+      "orig_date_full": "2026-12-30",
+      "report_date": "2026-12-30",
+      "category": "并购与投资",
+      "company": "力勤资源",
+      "sec_code": "001246",
+      "ma_type": "股权/资产收购",
+      "summary": "力勤资源（001246）披露《关于意向收购境外公司股权并签署《协议备忘录》的公告》，涉及股权/资产收购。",
+      "tags": [
+        "并购"
+      ]
+    },
+    {
+      "id": "19fd4b2b4445",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225755484.PDF",
+      "title": "关于拟以公开摘牌方式收购控股子公司少数股权的公告",
+      "source": "巨潮资讯网·国城矿业",
+      "orig_date": "12-30",
+      "orig_date_full": "2026-12-30",
+      "report_date": "2026-12-30",
+      "category": "并购与投资",
+      "company": "国城矿业",
+      "sec_code": "000688",
+      "ma_type": "股权/资产收购",
+      "summary": "国城矿业（000688）披露《关于拟以公开摘牌方式收购控股子公司少数股权的公告》，涉及股权/资产收购。",
+      "tags": [
+        "并购"
+      ]
+    },
     {
       "id": "ad790972e85d",
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225743860.PDF",
