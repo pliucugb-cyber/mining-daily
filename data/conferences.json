@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "note": "唯一数据源。manual=人工维护（fetch_conferences.py 永不覆盖/删除）；auto=自动抓取（脚本重写）。conference-data.js 由本文件生成，勿直接改。",
   "manual": [
     {
@@ -563,18 +563,6 @@
       "note": "有色行业会议/年会/展会预告，标题常自带日期与地点 · 原标题：第九届国际矿业权信息交流大会会议通知",
       "v": "tbd",
       "src": "cnmn_expo"
-    },
-    {
-      "t": "2026SMM铅锌年会",
-      "s": "",
-      "e": "",
-      "p": "",
-      "o": "中国有色金属报",
-      "tag": "会议",
-      "u": "https://www.cnmn.com.cn/ShowNews1.aspx?id=474575",
-      "note": "有色行业会议/年会/展会预告，标题常自带日期与地点",
-      "v": "tbd",
-      "src": "cnmn_expo"
     }
   ],
   "source_stats": [
@@ -596,7 +584,7 @@
     {
       "id": "cnmn_expo",
       "status": "OK",
-      "count": 14
+      "count": 13
     },
     {
       "id": "pdac_industry",
